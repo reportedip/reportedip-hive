@@ -1273,3 +1273,12 @@ code.ip-address {
 .rip-community-offer {
     margin: var(--rip-space-3) 0 var(--rip-space-4);
 }
+
+/* The list of sent data has items over two lines: the dot stays on the first. */
+.rip-community-offer__data li {
+    align-items: flex-start;
+}
+
+.rip-community-offer__data li::before {
+    margin-top: 0.55em;
+}
