@@ -230,7 +230,7 @@ Use a recovery code, or run `wp reportedip 2fa reset <user_id>` and `wp reported
 
 = 3.0.12 =
 * New: a Community Access Key taken over from the ReportedIP Malware Scanner is named as such on the Access Key tab and in the quickstart, with its last four characters and the plan.
-* New: with a key in Local Shield, the plugin pages offer the Community Network with a consent box and one button. The mode never changes on its own; each user can hide the card.
+* New: with a key in Local Shield, the plugin pages offer the Community Network: what it sends and when, a consent box and one button. The consent is kept with time and user. The mode never changes on its own; each user can hide the card.
 * Fix: the Expert mode tooltip closes with Escape.
 * Fix: higher text contrast, larger click targets and accessible names on the plugin pages (WCAG 2.2 AA).
 
