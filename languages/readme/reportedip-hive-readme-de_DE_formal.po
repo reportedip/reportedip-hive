@@ -1,7 +1,7 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: ReportedIP Hive readme 3.0.9\n"
+"Project-Id-Version: ReportedIP Hive readme 3.0.11\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/reportedip-hive\n"
 "POT-Creation-Date: 2026-10-16T09:32:19+00:00\n"
 "PO-Revision-Date: 2026-10-16T09:32:19+00:00\n"
@@ -263,10 +263,6 @@ msgid "A daily summary of blocked attacks and instant alerts when something got 
 msgstr "Eine tägliche Zusammenfassung abgewehrter Angriffe und Sofort-Alarme, wenn etwas durchgekommen ist, etwa ein neuer Administrator."
 
 #. Found in faq paragraph.
-msgid "The add-on adds SMS 2FA and a managed mail relay, WooCommerce storefront 2FA, adaptive 2FA policies, hardening mode, advanced security headers, a computation proof on forms, Tor blocking, group ban lists, protection for further form plugins, an audit trail, account blocking and fleet management. The list per plan is in the description above."
-msgstr "Das Add-on ergänzt 2FA per SMS und ein verwaltetes Mail-Relay, 2FA im WooCommerce-Shop, adaptive 2FA-Richtlinien, einen Härtungsmodus, erweiterte Sicherheits-Header, eine Rechenprüfung auf Formularen, die Sperrung von Tor-Exit-Nodes, Gruppen-Sperrlisten, Schutz für weitere Formular-Plugins, einen Audit-Trail, die Sperrung von Benutzerkonten und eine Flottenverwaltung. Welche Funktion zu welchem Tarif gehört, steht oben in der Beschreibung."
-
-#. Found in faq paragraph.
 msgid "Yes. The plugin is activated network-wide and keeps one set of tables for the whole network. Blocks and the whitelist apply to every site, and each site admin sees the activity of their own site."
 msgstr "Ja. Das Plugin wird netzwerkweit aktiviert und nutzt einen gemeinsamen Satz Tabellen für das ganze Netzwerk. Sperren und Whitelist gelten für jede Website, und jeder Website-Administrator sieht die Aktivität seiner eigenen Website."
 
@@ -347,10 +343,6 @@ msgid "Business plan, in addition:"
 msgstr "Business-Tarif, zusätzlich:"
 
 #. Found in description paragraph.
-msgid "Professional plan:"
-msgstr "Professional-Tarif:"
-
-#. Found in description paragraph.
 msgid "ReportedIP Hive Pro is a separate add-on for paid plans. It is not hosted on wordpress.org and adds new features on top of this plugin; nothing in the free plugin is held back for it."
 msgstr "ReportedIP Hive Pro ist ein separates Add-on für bezahlte Tarife. Es wird nicht auf wordpress.org gehostet und ergänzt dieses Plugin um neue Funktionen; im kostenlosen Plugin wird dafür nichts zurückgehalten."
 
@@ -411,20 +403,12 @@ msgid "<strong>Advanced security headers:</strong> Content Security Policy (CSP)
 msgstr "<strong>Erweiterte Sicherheits-Header:</strong> Baukasten für die Content Security Policy (CSP), HSTS mit Preload, Permissions-Policy und Cross-Origin-Header."
 
 #. Found in description list item.
-msgid "<strong>Hardening mode</strong> that tightens thresholds for one hour during a coordinated attack."
-msgstr "<strong>Härtungsmodus,</strong> der bei einem koordinierten Angriff die Schwellenwerte für eine Stunde verschärft."
-
-#. Found in description list item.
 msgid "<strong>Adaptive 2FA policies per role:</strong> ask again on a new device, IP address, network or country, every N days or sign-ins, or above a session limit."
 msgstr "<strong>Adaptive 2FA-Richtlinien pro Rolle:</strong> erneute Abfrage bei neuem Gerät, neuer IP-Adresse, neuem Netzwerk oder Land, alle N Tage oder Anmeldungen oder oberhalb eines Sitzungslimits."
 
 #. Found in description list item.
 msgid "<strong>WooCommerce two-factor authentication</strong> on My Account, the classic checkout and the WooCommerce Blocks login, inside the shop theme."
 msgstr "<strong>Zwei-Faktor-Authentifizierung für WooCommerce</strong> unter „Mein Konto“, im klassischen Checkout und beim Login von WooCommerce Blocks, im Theme des Shops."
-
-#. Found in description list item.
-msgid "<strong>Managed 2FA mail relay</strong> (500 mails per month) and <strong>SMS two-factor authentication</strong> through an EU SMS gateway (25 SMS per month)."
-msgstr "<strong>Verwaltetes Mail-Relay für 2FA</strong> (500 Mails pro Monat) und <strong>Zwei-Faktor-Authentifizierung per SMS</strong> über ein SMS-Gateway in der EU (25 SMS pro Monat)."
 
 #. Found in description list item.
 msgid "Made in Germany."
@@ -457,10 +441,6 @@ msgstr "Netzwerkweit aktiviert, ein gemeinsamer Satz Tabellen, IP-Sperren und Wh
 #. Found in description list item.
 msgid "Compatible with WP Rocket, W3 Total Cache, WP Super Cache and LiteSpeed Cache."
 msgstr "Kompatibel mit WP Rocket, W3 Total Cache, WP Super Cache und LiteSpeed Cache."
-
-#. Found in description list item.
-msgid "WP-CLI: <code>wp reportedip block</code>, <code>unblock</code>, <code>whitelist</code>, <code>lookup</code>, <code>status</code> and <code>2fa</code>."
-msgstr "WP-CLI: <code>wp reportedip block</code>, <code>unblock</code>, <code>whitelist</code>, <code>lookup</code>, <code>status</code> und <code>2fa</code>."
 
 #. Found in description list item.
 msgid "Settings import and export."
@@ -761,3 +741,95 @@ msgstr "Unter Apache leitet die .htaccess im Wurzelverzeichnis diese Anfragen an
 #. Found in changelog list item.
 msgid "Security: the firewall blocks requests for PHP files in the core updater's staging folders (WordPress updater race fixed in 7.1.4) and bans the source on the first hit."
 msgstr "Sicherheit: Die Firewall blockiert Anfragen auf PHP-Dateien in den Staging-Ordnern des Core-Updaters (Race Condition im WordPress-Updater, behoben in 7.1.4) und sperrt die Quelle beim ersten Treffer."
+
+#. Found in faq paragraph.
+msgid "On the Pro plan: 2FA codes by mail that reach the inbox and by SMS, WooCommerce storefront 2FA, adaptive 2FA policies, an automatic lockdown during attacks, advanced security headers, a computation proof on forms, Tor blocking and group ban lists. On the Business plan, in addition: protection for further form plugins, an audit trail, account blocking and fleet management. The full list per plan is in the description above."
+msgstr "Im Pro-Tarif: 2FA-Codes per Mail, die im Posteingang ankommen, und per SMS, 2FA im WooCommerce-Shop, adaptive 2FA-Richtlinien, eine automatische Abriegelung bei Angriffen, erweiterte Security-Header, ein Rechennachweis in Formularen, Tor-Sperre und Gruppen-Sperrlisten. Im Business-Tarif zusätzlich: Schutz für weitere Formular-Plugins, ein Audit-Protokoll, Kontosperren und die Verwaltung mehrerer Websites. Die vollständige Liste je Tarif steht oben in der Beschreibung."
+
+#. Found in description paragraph.
+msgid "Pro plan:"
+msgstr "Pro-Tarif:"
+
+#. Found in description list item.
+msgid "<strong>One Linux server licence</strong> for the ReportedIP Agent and email support with a reply within two working days."
+msgstr "<strong>Eine Linux-Serverlizenz</strong> für den ReportedIP Agent und E-Mail-Support mit Antwort innerhalb von zwei Werktagen."
+
+#. Found in description list item.
+msgid "<strong>Daily, deeper firewall rule sets</strong> through Priority Sync."
+msgstr "<strong>Tägliche, tiefere Firewall-Regelsätze</strong> über Priority Sync."
+
+#. Found in description list item.
+msgid "<strong>Automatic lockdown during a coordinated attack:</strong> for one hour, 2 failed logins instead of 5 and a block threshold of 60 percent instead of 75."
+msgstr "<strong>Automatische Abriegelung bei einem koordinierten Angriff:</strong> eine Stunde lang 2 fehlgeschlagene Anmeldungen statt 5 und eine Sperrschwelle von 60 Prozent statt 75."
+
+#. Found in description list item.
+msgid "<strong>SMS two-factor authentication</strong> through an EU SMS gateway (25 SMS per month), no contract with an SMS provider."
+msgstr "<strong>SMS-Zwei-Faktor-Authentifizierung</strong> über ein EU-SMS-Gateway (25 SMS pro Monat), ohne Vertrag mit einem SMS-Anbieter."
+
+#. Found in description list item.
+msgid "<strong>2FA codes that reach the inbox:</strong> 500 mails per month from the EU mail relay with its own SPF, DKIM and DMARC, instead of your shared host."
+msgstr "<strong>2FA-Codes, die im Posteingang ankommen:</strong> 500 Mails pro Monat über das EU-Mail-Relay mit eigenem SPF, DKIM und DMARC statt über Ihren Shared Host."
+
+#. Found in description list item.
+msgid "WP-CLI: <code>wp reportedip block</code>, <code>unblock</code>, <code>whitelist</code>, <code>lookup</code>, <code>status</code>, <code>settings</code> and <code>2fa</code>."
+msgstr "WP-CLI: <code>wp reportedip block</code>, <code>unblock</code>, <code>whitelist</code>, <code>lookup</code>, <code>status</code>, <code>settings</code> und <code>2fa</code>."
+
+#. Found in changelog list item.
+msgid "Fix: two-factor sign-in and the two-factor step of a password reset no longer end in a 403 on hosts whose firewall refuses a POST to wp-login.php with an unknown query string (seen with ModSecurity at Infomaniak)."
+msgstr "Fix: Die Zwei-Faktor-Anmeldung und der Zwei-Faktor-Schritt beim Zurücksetzen des Passworts enden nicht mehr mit einem 403 auf Hosts, deren Firewall einen POST auf wp-login.php mit unbekanntem Query-String ablehnt (gesehen mit ModSecurity bei Infomaniak)."
+
+#. Found in changelog list item.
+msgid "Fix: switching on Extended Protection over WP-CLI no longer breaks a site whose PHP-FPM pool runs in a chroot."
+msgstr "Fix: Erweiterter Schutz, über WP-CLI eingeschaltet, legt keine Website mehr lahm, deren PHP-FPM-Pool in einem chroot läuft."
+
+#. Found in changelog list item.
+msgid "Fix: link previews in iMessage are no longer refused as a spoofed Meta crawler."
+msgstr "Fix: Linkvorschauen in iMessage werden nicht mehr als gefälschter Meta-Crawler abgewiesen."
+
+#. Found in changelog list item.
+msgid "Failed logins record the endpoint, failed mails the reason; the CSV export has ID, Site ID and Shared columns; less log noise."
+msgstr "Fehlgeschlagene Anmeldungen halten den Endpunkt fest, fehlgeschlagene Mails den Grund; der CSV-Export hat die Spalten ID, Site ID und Shared; weniger Einträge ohne Aussage im Protokoll."
+
+#. Found in changelog list item.
+msgid "Fix: the XML-RPC multicall switch really refuses multicall requests now, and each one is logged and counted like a failed login."
+msgstr "Fix: Der Schalter für XML-RPC-Multicall weist Multicall-Anfragen jetzt wirklich ab, und jede wird protokolliert und wie eine fehlgeschlagene Anmeldung gezählt."
+
+#. Found in changelog list item.
+msgid "The dashboard figures link to the matching attacks in the event log and to the block list. Thanks to Marcus Krämer (HostPress)."
+msgstr "Die Kennzahlen im Dashboard verlinken auf die passenden Angriffe im Ereignisprotokoll und auf die Sperrliste. Danke an Marcus Krämer (HostPress)."
+
+#. Found in changelog list item.
+msgid "The next step \"Switch on Extended Protection\" works in one click, with a check of the home page that switches it off again on a server error."
+msgstr "Der nächste Schritt „Erweiterten Schutz einschalten“ geht mit einem Klick, mit einer Prüfung der Startseite, die ihn bei einem Serverfehler wieder ausschaltet."
+
+#. Found in changelog list item.
+msgid "New: <code>wp reportedip settings list</code>, <code>get</code> and <code>set</code> read and write the settings from WP-CLI."
+msgstr "Neu: <code>wp reportedip settings list</code>, <code>get</code> und <code>set</code> lesen und schreiben die Einstellungen über WP-CLI."
+
+#. Found in changelog list item.
+msgid "Links to reportedip.com in the admin open the page in the language of the admin (German, French, Spanish)."
+msgstr "Links zu reportedip.com im Admin öffnen die Seite in der Sprache des Admins (Deutsch, Französisch, Spanisch)."
+
+#. Found in changelog list item.
+msgid "The middle plan is called Pro in the tier badge and the plan labels."
+msgstr "Der mittlere Tarif heißt im Tarif-Badge und in den Tarif-Bezeichnungen Pro."
+
+#. Found in changelog list item.
+msgid "New hooks for add-ons: <code>reportedip_hive_fake_bot_detected</code>, <code>reportedip_hive_waf_would_block</code>, <code>reportedip_hive_protection_enum_label</code>, <code>reportedip_hive_mainwp_sync_data</code>."
+msgstr "Neue Hooks für Add-ons: <code>reportedip_hive_fake_bot_detected</code>, <code>reportedip_hive_waf_would_block</code>, <code>reportedip_hive_protection_enum_label</code>, <code>reportedip_hive_mainwp_sync_data</code>."
+
+#. Found in changelog list item.
+msgid "Extended Protection guard version 11 with hooks for add-on modules (<code>reportedip_hive_guard_modules</code>, <code>reportedip_hive_guard_rebake</code>, <code>reportedip_hive_guard_queue_entry</code>)."
+msgstr "Guard des Erweiterten Schutzes in Version 11 mit Hooks für Add-on-Module (<code>reportedip_hive_guard_modules</code>, <code>reportedip_hive_guard_rebake</code>, <code>reportedip_hive_guard_queue_entry</code>)."
+
+#. Found in changelog list item.
+msgid "Fix: on a multisite network the firewall before WordPress always uses the directory of the main site, so a block set from a subsite reaches it."
+msgstr "Fix: In einem Multisite-Netzwerk nutzt die Firewall vor WordPress immer das Verzeichnis der Hauptseite, eine auf einer Unterseite gesetzte Sperre kommt also an."
+
+#. Found in changelog list item.
+msgid "New: the security log shows a line for every report that reached the community."
+msgstr "Neu: Das Sicherheitsprotokoll zeigt eine Zeile für jede Meldung, die die Community erreicht hat."
+
+#. Found in changelog list item.
+msgid "Fix: the log export downloads every row the filtered table shows instead of stopping at 1000 rows."
+msgstr "Fix: Der Protokoll-Export lädt jede Zeile herunter, die die gefilterte Tabelle zeigt, statt bei 1000 Zeilen aufzuhören."
