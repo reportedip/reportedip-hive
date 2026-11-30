@@ -442,6 +442,9 @@ class ReportedIP_Hive {
 
 		if ( is_admin() ) {
 			require_once REPORTEDIP_HIVE_PLUGIN_DIR . 'includes/class-ajax-handler.php';
+			require_once REPORTEDIP_HIVE_PLUGIN_DIR . 'includes/class-key-origin.php';
+			require_once REPORTEDIP_HIVE_PLUGIN_DIR . 'admin/class-community-offer.php';
+			ReportedIP_Hive_Community_Offer::register();
 			require_once REPORTEDIP_HIVE_PLUGIN_DIR . 'admin/class-ip-cell.php';
 			require_once REPORTEDIP_HIVE_PLUGIN_DIR . 'admin/class-filter-bar.php';
 			require_once REPORTEDIP_HIVE_PLUGIN_DIR . 'admin/class-admin-settings.php';

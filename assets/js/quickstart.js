@@ -29,6 +29,7 @@
 			$(document).on('input', '#rip-api-key', function () {
 				Quickstart.validatedKey = '';
 				$('#rip-api-key-status').empty();
+				$('.rip-key-origin').remove();
 				$(this).removeClass('rip-input--valid rip-input--invalid');
 			});
 			$(document).on('click', '#rip-quickstart-activate', function (e) { e.preventDefault(); Quickstart.activate(false); });

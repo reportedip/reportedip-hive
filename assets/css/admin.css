@@ -1246,3 +1246,8 @@ code.ip-address {
         order: -1;
     }
 }
+
+/* Community Network offer: spaced like the in-page notices it stands between. */
+.rip-community-offer {
+    margin: var(--rip-space-3) 0 var(--rip-space-4);
+}
