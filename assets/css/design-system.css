@@ -36,6 +36,7 @@
     --rip-success: #10B981;
     --rip-success-light: #34D399;
     --rip-success-dark: #047857;
+    --rip-success-darker: #065F46;
     --rip-success-bg: rgba(16, 185, 129, 0.1);
 
     --rip-danger: #EF4444;
@@ -786,7 +787,7 @@ button.rip-tier-lock--mode:hover {
 }
 
 .rip-button--danger {
-    background: var(--rip-danger);
+    background: var(--rip-danger-dark);
     color: white;
 }
 
@@ -1182,7 +1183,7 @@ a.rip-button--ghost:hover {
 .rip-alert--success {
     background: var(--rip-success-bg);
     border: 1px solid rgba(16, 185, 129, 0.2);
-    color: var(--rip-success-dark);
+    color: var(--rip-success-darker);
 }
 
 .rip-alert--danger {
@@ -2167,7 +2168,7 @@ a.rip-button--ghost:hover {
 
 .rip-settings-section__desc {
     font-size: var(--rip-text-sm);
-    color: var(--rip-gray-500);
+    color: var(--rip-gray-600);
     margin: 0 0 var(--rip-space-4) 0;
 }
 
@@ -3252,7 +3253,7 @@ a.rip-button--ghost:hover {
 
 .rip-secured-by__text a {
     color: var(--rip-primary);
-    text-decoration: none;
+    text-decoration: underline;
 }
 
 .rip-secured-by__text a:hover {
@@ -3269,7 +3270,7 @@ a.rip-button--ghost:hover {
 }
 
 .rip-secured-by__links a {
-    color: var(--rip-gray-500);
+    color: var(--rip-gray-600);
     text-decoration: none;
 }
 
