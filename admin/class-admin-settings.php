@@ -1423,6 +1423,7 @@ class ReportedIP_Hive_Admin_Settings {
 		self::maybe_render_domain_limit_notice();
 		self::maybe_render_reputation_notice();
 		ReportedIP_Hive_Addon_Notice::render();
+		ReportedIP_Hive_Community_Offer::render();
 
 		/**
 		 * Print an in-page notice on the plugin pages, after the free
@@ -3884,6 +3885,10 @@ class ReportedIP_Hive_Admin_Settings {
 						<?php esc_html_e( 'You find the key in your reportedip.com account.', 'reportedip-hive' ); ?>
 						<a href="<?php echo esc_url( 'https://reportedip.com/dashboard/api-keys/?rc=hive-plugin' ); ?>" target="_blank" rel="noopener"><?php esc_html_e( 'Get a key', 'reportedip-hive' ); ?></a>
 					</p>
+					<?php $origin = ReportedIP_Hive_Key_Origin::sentence(); ?>
+					<?php if ( '' !== $origin ) : ?>
+						<p class="rip-help-text rip-key-origin"><?php echo esc_html( $origin ); ?></p>
+					<?php endif; ?>
 				</div>
 
 				<div class="rip-form-group">

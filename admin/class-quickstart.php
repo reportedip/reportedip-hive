@@ -473,6 +473,10 @@ class ReportedIP_Hive_Quickstart {
 						<button type="button" id="rip-validate-key" class="rip-button rip-button--secondary"><?php esc_html_e( 'Check', 'reportedip-hive' ); ?></button>
 					</div>
 					<div id="rip-api-key-status" class="rip-input-status"></div>
+					<?php $origin = ReportedIP_Hive_Key_Origin::sentence(); ?>
+					<?php if ( '' !== $origin ) : ?>
+						<p class="rip-input-help rip-key-origin"><?php echo esc_html( $origin ); ?></p>
+					<?php endif; ?>
 					<p class="rip-input-help">
 						<?php esc_html_e( 'No key yet?', 'reportedip-hive' ); ?>
 						<a href="<?php echo esc_url( $register_url ); ?>" target="_blank" rel="noopener noreferrer"><?php esc_html_e( 'Create a free account', 'reportedip-hive' ); ?> →</a>
