@@ -2,10 +2,16 @@
 
 All changes to ReportedIP Hive are documented here.
 
-## [Unreleased]
+## [3.0.12] - 2026-11-30
 
 ### Fixed
 - The admin pages meet the WCAG 2.2 AA contrast minimum in five more places of the shared design system: danger buttons (Block IP, Remove, Reset All Data) use the darker red with white text and an even darker red on hover, success notices a darker green text, section descriptions and the links in the page footer a darker grey, and the reportedip.com link in the footer text is underlined.
+- The plugin pages pass an automated WCAG 2.2 AA check (axe): darker text for help texts, times in the activity list, empty charts, severity labels, operations events, status pills, prices and the greyed-out plan features of the quickstart; the badge and button of a field that needs a higher plan are no longer faded with the field; the IP actions (copy, look up, open) and the select boxes of the tables offer a 24 pixel target; every select box of the tables and the import file field have an accessible name; scrolling code blocks can be reached with the keyboard.
+- The tooltip of the Expert mode switch closes with Escape and stays closed until the pointer or the focus leaves it (WCAG 1.4.13).
+
+### New
+- A Community Access Key that the ReportedIP Malware Scanner handed over is named as such on the Access Key tab, in the quickstart and on the offer card, with its last four characters and the plan. The scanner leaves a marker with the SHA-256 fingerprint of the key (option `reportedip_hive_api_key_origin`); once the key in Hive changes, the origin is no longer shown.
+- With a stored key in Local Shield, the plugin pages offer the Community Network in one card: what the mode does, the data it sends (the wording of the quickstart), a consent box and one button. Without the ticked box the mode stays Local Shield. Hive never switches the mode by itself, also not for a key taken over from the scanner. Each user can hide the card.
 
 ## [3.0.11] - 2026-11-19
 
