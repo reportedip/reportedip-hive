@@ -4,7 +4,7 @@ Tags: security, firewall, brute-force, 2fa, anti-spam
 Requires at least: 5.9
 Tested up to: 7.1
 Requires PHP: 8.1
-Stable tag: 3.0.11
+Stable tag: 3.0.12
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -227,6 +227,12 @@ Use a recovery code, or run `wp reportedip 2fa reset <user_id>` and `wp reported
 9. Site view on a multisite network: local activity, protection managed centrally by the network admin.
 
 == Changelog ==
+
+= 3.0.12 =
+* New: a Community Access Key taken over from the ReportedIP Malware Scanner is named as such on the Access Key tab and in the quickstart, with its last four characters and the plan.
+* New: with a key in Local Shield, the plugin pages offer the Community Network with a consent box and one button. The mode never changes on its own; each user can hide the card.
+* Fix: the Expert mode tooltip closes with Escape.
+* Fix: higher text contrast, larger click targets and accessible names on the plugin pages (WCAG 2.2 AA).
 
 = 3.0.11 =
 * Fix: two-factor sign-in and the two-factor step of a password reset no longer end in a 403 on hosts whose firewall refuses a POST to wp-login.php with an unknown query string (seen with ModSecurity at Infomaniak).
