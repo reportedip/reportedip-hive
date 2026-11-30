@@ -240,7 +240,7 @@ class ReportedIP_Hive_Settings_Import_Export {
 						<p class="rip-mb-3"><?php esc_html_e( 'Upload a previously exported JSON file. We show a preview of every change before anything is written.', 'reportedip-hive' ); ?></p>
 						<form method="post" enctype="multipart/form-data" id="rip-import-form" class="rip-stack">
 							<?php wp_nonce_field( 'reportedip_hive_settings_import', '_rip_ie_nonce' ); ?>
-							<input type="file" name="settings_file" accept="application/json,.json" id="rip-import-file" required />
+							<input type="file" name="settings_file" accept="application/json,.json" id="rip-import-file" aria-label="<?php esc_attr_e( 'Settings file (JSON)', 'reportedip-hive' ); ?>" required />
 							<button type="submit" class="rip-button rip-button--secondary rip-mt-3">
 								<?php esc_html_e( 'Preview changes', 'reportedip-hive' ); ?>
 							</button>

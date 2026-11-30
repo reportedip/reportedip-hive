@@ -1571,7 +1571,7 @@ class ReportedIP_Hive_Protection_Page {
 			) as $server => $label ) {
 				$id    = 'rip-headers-conf-' . $server;
 				$body .= sprintf(
-					'<div class="rip-protection__snippet"><div class="rip-protection__snippet-head"><strong>%1$s</strong><button type="button" class="rip-button rip-button--secondary rip-button--sm" data-rip-copy-target="%2$s" data-copied="%4$s">%3$s</button></div><pre class="rip-code-snippet" id="%2$s"><code>%5$s</code></pre></div>',
+					'<div class="rip-protection__snippet"><div class="rip-protection__snippet-head"><strong>%1$s</strong><button type="button" class="rip-button rip-button--secondary rip-button--sm" data-rip-copy-target="%2$s" data-copied="%4$s">%3$s</button></div><pre class="rip-code-snippet" id="%2$s" tabindex="0"><code>%5$s</code></pre></div>',
 					esc_html( $label ),
 					esc_attr( $id ),
 					esc_html__( 'Copy', 'reportedip-hive' ),

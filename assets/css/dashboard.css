@@ -72,7 +72,7 @@
 }
 
 .rip-stat-card--accent .rip-stat-card__value {
-    color: var(--rip-success);
+    color: var(--rip-success-dark);
 }
 
 .rip-chart-card {
@@ -253,7 +253,7 @@
 
 .rip-activity-item__time {
     white-space: nowrap;
-    color: var(--rip-gray-400);
+    color: var(--rip-gray-500);
     font-size: var(--rip-text-sm);
 }
 
@@ -551,7 +551,7 @@
 
 .rip-score-verify__label {
     font-size: var(--rip-text-sm);
-    color: var(--rip-gray-500);
+    color: var(--rip-gray-600);
 }
 
 @media (max-width: 782px) {

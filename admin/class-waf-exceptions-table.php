@@ -98,8 +98,10 @@ class ReportedIP_Hive_WAF_Exceptions_Table extends WP_List_Table {
 	 */
 	protected function column_cb( $item ) {
 		return sprintf(
-			'<input type="checkbox" name="exception_ids[]" value="%d" />',
-			(int) $item->id
+			'<input type="checkbox" name="exception_ids[]" value="%1$d" aria-label="%2$s" />',
+			(int) $item->id,
+			/* translators: %s: identifier of the table row (an IP address or a number) */
+			esc_attr( sprintf( __( 'Select %s', 'reportedip-hive' ), '#' . (int) $item->id ) )
 		);
 	}
 

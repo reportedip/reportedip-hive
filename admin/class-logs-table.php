@@ -88,8 +88,10 @@ class ReportedIP_Hive_Logs_Table extends WP_List_Table {
 	 */
 	protected function column_cb( $item ) {
 		return sprintf(
-			'<input type="checkbox" name="log_ids[]" value="%s" />',
-			$item->id
+			'<input type="checkbox" name="log_ids[]" value="%1$s" aria-label="%2$s" />',
+			esc_attr( (string) $item->id ),
+			/* translators: %s: identifier of the table row (an IP address or a number) */
+			esc_attr( sprintf( __( 'Select %s', 'reportedip-hive' ), '#' . $item->id ) )
 		);
 	}
 

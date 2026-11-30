@@ -4340,10 +4340,10 @@ class ReportedIP_Hive_Admin_Settings {
 				</p>
 
 				<p class="rip-label rip-mt-3"><?php esc_html_e( 'Standard crontab', 'reportedip-hive' ); ?></p>
-				<pre class="rip-code-block" style="overflow-x:auto;padding:var(--rip-space-3);background:var(--rip-gray-50);font-size:var(--rip-text-xs);line-height:1.4;"><?php echo esc_html( $snippet ); ?></pre>
+				<pre class="rip-code-block" tabindex="0" style="overflow-x:auto;padding:var(--rip-space-3);background:var(--rip-gray-50);font-size:var(--rip-text-xs);line-height:1.4;"><?php echo esc_html( $snippet ); ?></pre>
 
 				<p class="rip-label rip-mt-3"><?php esc_html_e( 'ISPConfig template (uses {SITE_PHP} and {DOCROOT_CLIENT} variables)', 'reportedip-hive' ); ?></p>
-				<pre class="rip-code-block" style="overflow-x:auto;padding:var(--rip-space-3);background:var(--rip-gray-50);font-size:var(--rip-text-xs);line-height:1.4;"><?php echo esc_html( $ispconfig ); ?></pre>
+				<pre class="rip-code-block" tabindex="0" style="overflow-x:auto;padding:var(--rip-space-3);background:var(--rip-gray-50);font-size:var(--rip-text-xs);line-height:1.4;"><?php echo esc_html( $ispconfig ); ?></pre>
 
 				<p class="rip-help-text rip-mt-3">
 					<strong><?php esc_html_e( 'Optional:', 'reportedip-hive' ); ?></strong>

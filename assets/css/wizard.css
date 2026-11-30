@@ -1314,7 +1314,7 @@ body.rip-wizard-page select.rip-select option {
 }
 
 .rip-quickstart__feature--locked {
-    color: var(--rip-gray-400);
+    color: var(--rip-gray-500);
 }
 
 .rip-quickstart__feature--locked svg {
