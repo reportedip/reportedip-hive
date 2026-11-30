@@ -42,6 +42,7 @@
     --rip-danger: #EF4444;
     --rip-danger-light: #F87171;
     --rip-danger-dark: #B91C1C;
+    --rip-danger-darker: #991B1B;
     --rip-danger-bg: rgba(239, 68, 68, 0.1);
 
     --rip-warning: #F59E0B;
@@ -792,7 +793,7 @@ button.rip-tier-lock--mode:hover {
 }
 
 .rip-button--danger:hover:not(:disabled) {
-    background: var(--rip-danger-dark);
+    background: var(--rip-danger-darker);
     box-shadow: var(--rip-shadow-md), var(--rip-shadow-glow-danger);
 }
 
