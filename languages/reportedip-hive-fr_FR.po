@@ -1,7 +1,7 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: ReportedIP Hive 3.0.11\n"
+"Project-Id-Version: ReportedIP Hive 3.0.12\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/reportedip-hive\n"
 "POT-Creation-Date: 2026-10-16T09:32:19+00:00\n"
 "PO-Revision-Date: 2026-11-18T18:06:31+00:00\n"
@@ -579,15 +579,15 @@ msgstr "Community Network"
 msgid "Join thousands of sites sharing threat intelligence. Collective protection powered by community."
 msgstr "Rejoignez des milliers de sites qui partagent leurs données sur les menaces. Une protection collective portée par la communauté."
 
-#: admin/class-admin-settings.php:653 admin/class-community-offer.php:108
+#: admin/class-admin-settings.php:653
 msgid "Real-time threat data"
 msgstr "Données sur les menaces en temps réel"
 
-#: admin/class-admin-settings.php:654 admin/class-community-offer.php:109
+#: admin/class-admin-settings.php:654
 msgid "Community blocklists"
 msgstr "Listes de blocage de la communauté"
 
-#: admin/class-admin-settings.php:655 admin/class-community-offer.php:110
+#: admin/class-admin-settings.php:655
 msgid "GDPR compliant"
 msgstr "Conforme au RGPD"
 
@@ -797,7 +797,7 @@ msgstr "GDPR Compliant"
 msgid "Made in Germany"
 msgstr "Made in Germany"
 
-#: admin/class-admin-settings.php:1243 admin/class-community-offer.php:135 admin/class-dashboard-next-steps.php:519 admin/class-protection-page.php:1843 admin/class-protection-page.php:1904 admin/class-protection-page.php:1967 includes/class-readiness.php:720 includes/class-two-factor-recommend.php:354 includes/class-two-factor-recommend.php:381
+#: admin/class-admin-settings.php:1243 admin/class-community-offer.php:157 admin/class-dashboard-next-steps.php:519 admin/class-protection-page.php:1843 admin/class-protection-page.php:1904 admin/class-protection-page.php:1967 includes/class-readiness.php:720 includes/class-two-factor-recommend.php:354 includes/class-two-factor-recommend.php:381
 msgid "Permission denied."
 msgstr "Autorisation refusée."
 
@@ -2020,7 +2020,7 @@ msgstr "Le statut a été actualisé."
 msgid "Running locally, shared reports and the account quota are off. Join the Community Network for shared threat intelligence."
 msgstr "Fonctionnement en local : les signalements partagés et le quota du compte sont désactivés. Rejoignez le Community Network pour partager les informations sur les menaces."
 
-#: admin/class-admin-settings.php:4957 admin/class-admin-settings.php:5772 admin/class-community-offer.php:118
+#: admin/class-admin-settings.php:4957 admin/class-admin-settings.php:5772 admin/class-community-offer.php:140
 msgid "Switch to Community"
 msgstr "Passer en mode Community"
 
@@ -3722,7 +3722,7 @@ msgstr "Pas encore de clé ?"
 msgid "Create a free account"
 msgstr "Créer un compte gratuit"
 
-#: admin/class-community-offer.php:112 admin/class-quickstart.php:484
+#: admin/class-quickstart.php:484
 msgid "In Community mode every request identifies this installation by its address and plugin version. Visitor data stays limited to the IP address and event type of detected threats."
 msgstr "En mode Community, chaque requête identifie cette installation par son adresse et la version de l’extension. Les données des visiteurs se limitent à l’adresse IP et au type d’événement des menaces détectées."
 
@@ -4706,12 +4706,12 @@ msgid "Invalid mode specified."
 msgstr "Mode spécifié non valide."
 
 #. translators: %s: mode label
-#: admin/class-community-offer.php:172 includes/class-ajax-handler.php:260
+#: admin/class-community-offer.php:209 includes/class-ajax-handler.php:260
 #, php-format
 msgid "Mode changed to %s"
 msgstr "Mode changé en %s"
 
-#: admin/class-community-offer.php:165 includes/class-ajax-handler.php:270
+#: admin/class-community-offer.php:190 includes/class-ajax-handler.php:270
 msgid "Failed to change mode. Please try again."
 msgstr "Impossible de changer de mode. Veuillez réessayer."
 
@@ -6492,7 +6492,7 @@ msgstr "Un cache de pages livre les pages avant que WordPress n’ajoute les en-
 msgid "A page cache delivers pages before WordPress adds the headers. Copy the generated web server configuration into nginx or Apache, then they reach every page."
 msgstr "Un cache de pages livre les pages avant que WordPress n’ajoute les en-têtes. Copiez la configuration générée dans nginx ou Apache, elles atteindront alors chaque page."
 
-#: admin/class-community-offer.php:98 includes/class-readiness.php:337
+#: admin/class-community-offer.php:115 includes/class-readiness.php:337
 msgid "Join the community network"
 msgstr "Rejoindre le réseau communautaire"
 
@@ -9906,19 +9906,19 @@ msgstr "Cette page est protégée par %1$sReportedIP%2$s, une initiative communa
 msgid "Select %s"
 msgstr "Sélectionner %s"
 
-#: admin/class-community-offer.php:100
+#: admin/class-community-offer.php:117
 msgid "Hide this card"
 msgstr "Masquer cette carte"
 
-#: admin/class-community-offer.php:106
+#: admin/class-community-offer.php:123
 msgid "This site runs in Local Shield and blocks only what it sees itself. In the Community Network it also refuses addresses the network already knows and reports the attacks it blocks, so every member is warned."
 msgstr "Ce site fonctionne en mode Local Shield et ne bloque que ce qu’il voit lui-même. Dans le Community Network, il refuse aussi les adresses que le réseau connaît déjà et signale les attaques qu’il bloque, afin que chaque membre soit averti."
 
-#: admin/class-community-offer.php:115
+#: admin/class-community-offer.php:137
 msgid "I agree that this site sends this data to reportedip.com."
 msgstr "J’accepte que ce site envoie ces données à reportedip.com."
 
-#: admin/class-community-offer.php:159
+#: admin/class-community-offer.php:183
 msgid "Tick the box to agree before switching. The mode stays Local Shield."
 msgstr "Cochez la case pour donner votre accord avant le changement. Le mode reste Local Shield."
 
@@ -9926,8 +9926,36 @@ msgstr "Cochez la case pour donner votre accord avant le changement. Le mode res
 msgid "Settings file (JSON)"
 msgstr "Fichier de réglages (JSON)"
 
+#: admin/class-community-offer.php:124
+msgid "What the site sends to reportedip.com in Community mode:"
+msgstr "Ce que le site envoie à reportedip.com en mode Community :"
+
+#: admin/class-community-offer.php:126
+msgid "Reports of the attacks it blocks: IP address, type of attack, number of attempts and the name and address of this site."
+msgstr "Les signalements des attaques qu’il bloque : adresse IP, type d’attaque, nombre de tentatives ainsi que le nom et l’adresse de ce site."
+
+#: admin/class-community-offer.php:127
+msgid "Reputation lookups: the IP address of every sign-in attempt and of every submission of a public form."
+msgstr "Les vérifications de réputation : l’adresse IP de chaque tentative de connexion et de chaque envoi d’un formulaire public."
+
+#: admin/class-community-offer.php:128
+msgid "Addresses you add to the whitelist, as feedback to the network."
+msgstr "Les adresses que vous ajoutez à la liste blanche, comme retour pour le réseau."
+
+#: admin/class-community-offer.php:129
+msgid "With every request, including the key check and the rule download every six hours: the Community Access Key, the address of this site and the versions of Hive and WordPress."
+msgstr "Avec chaque requête, y compris la vérification de la clé et le téléchargement des règles toutes les six heures : la Community Access Key, l’adresse de ce site et les versions de Hive et de WordPress."
+
+#: admin/class-community-offer.php:132
+msgid "Never user names, passwords, the content of comments or forms, or full user agents."
+msgstr "Jamais les noms d’utilisateur, les mots de passe, le contenu des commentaires ou des formulaires, ni les user agents complets."
+
+#: admin/class-community-offer.php:133
+msgid "Privacy policy of reportedip.com"
+msgstr "Politique de confidentialité de reportedip.com"
+
 #. translators: 1: plugin name, 2: last four characters of the key, 3: plan name
-#: includes/class-key-origin.php:83
+#: includes/class-key-origin.php:86
 #, php-format
-msgid "Key taken over from %1$s, ending in %2$s, %3$s plan."
-msgstr "Clé reprise de %1$s, se terminant par %2$s, offre %3$s."
+msgid "Key taken over from %1$s, ending in %2$s. reportedip.com confirmed the %3$s plan for this key; Hive applies it in Community mode."
+msgstr "Clé reprise de %1$s, se terminant par %2$s. reportedip.com a confirmé l’offre %3$s pour cette clé ; Hive l’applique en mode Community."
