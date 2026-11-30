@@ -51,7 +51,7 @@ class KeyOriginTest extends TestCase {
 
 		$this->assertSame( 'reportedip_hive_api_key_origin', \ReportedIP_Hive_Key_Origin::OPTION );
 		$this->assertSame( 'ReportedIP Malware Scanner', \ReportedIP_Hive_Key_Origin::source_name() );
-		$this->assertSame( 'Key taken over from ReportedIP Malware Scanner, ending in c5d6, Business plan.', \ReportedIP_Hive_Key_Origin::sentence() );
+		$this->assertSame( 'Key taken over from ReportedIP Malware Scanner, ending in c5d6. reportedip.com confirmed the Business plan for this key; Hive applies it in Community mode.', \ReportedIP_Hive_Key_Origin::sentence() );
 		$this->assertStringNotContainsString( self::KEY, \ReportedIP_Hive_Key_Origin::sentence(), 'only the last four characters' );
 	}
 
@@ -89,6 +89,6 @@ class KeyOriginTest extends TestCase {
 		$this->set_mocked_option( \ReportedIP_Hive_Key_Origin::OPTION, $this->marker( self::KEY ) );
 		$this->set_mocked_option( 'reportedip_hive_known_tier', 'professional' );
 
-		$this->assertSame( 'Key taken over from ReportedIP Malware Scanner, ending in c5d6, Pro plan.', \ReportedIP_Hive_Key_Origin::sentence() );
+		$this->assertSame( 'Key taken over from ReportedIP Malware Scanner, ending in c5d6. reportedip.com confirmed the Pro plan for this key; Hive applies it in Community mode.', \ReportedIP_Hive_Key_Origin::sentence() );
 	}
 }

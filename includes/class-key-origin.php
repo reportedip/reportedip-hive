@@ -62,9 +62,12 @@ final class ReportedIP_Hive_Key_Origin {
 	}
 
 	/**
-	 * One sentence naming the origin, the last four characters of the key and
-	 * the plan, or empty without an origin. The plan Hive checked itself wins;
-	 * in Local Shield Hive never asks, so the plan of the marker stands in.
+	 * Two sentences naming the origin, the last four characters of the key and
+	 * the plan reportedip.com confirmed for that key, or empty without an
+	 * origin. The sentence names the plan as one of the key, not as Hive's
+	 * state: Hive applies it only in Community mode. The plan Hive checked
+	 * itself wins; in Local Shield Hive never asks, so the plan of the marker
+	 * stands in. Never feeds the plan gate.
 	 *
 	 * @return string Plain text.
 	 */
@@ -80,7 +83,7 @@ final class ReportedIP_Hive_Key_Origin {
 		}
 		return sprintf(
 			/* translators: 1: plugin name, 2: last four characters of the key, 3: plan name */
-			__( 'Key taken over from %1$s, ending in %2$s, %3$s plan.', 'reportedip-hive' ),
+			__( 'Key taken over from %1$s, ending in %2$s. reportedip.com confirmed the %3$s plan for this key; Hive applies it in Community mode.', 'reportedip-hive' ),
 			$name,
 			substr( (string) ReportedIP_Hive_Option_Routing::get( 'reportedip_hive_api_key', '' ), -4 ),
 			ReportedIP_Hive_Mode_Manager::get_instance()->get_tier_info( '' === $tier ? null : $tier )['label']
