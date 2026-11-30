@@ -2,14 +2,14 @@
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: ReportedIP Hive: Firewall, Brute Force Protection, 2FA and Anti-Spam 3.0.11\n"
+"Project-Id-Version: ReportedIP Hive: Firewall, Brute Force Protection, 2FA and Anti-Spam 3.0.12\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/reportedip-hive\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-30T13:48:19+00:00\n"
+"POT-Creation-Date: 2026-11-30T16:06:19+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: reportedip-hive\n"
@@ -624,17 +624,14 @@ msgid "Join thousands of sites sharing threat intelligence. Collective protectio
 msgstr ""
 
 #: admin/class-admin-settings.php:653
-#: admin/class-community-offer.php:108
 msgid "Real-time threat data"
 msgstr ""
 
 #: admin/class-admin-settings.php:654
-#: admin/class-community-offer.php:109
 msgid "Community blocklists"
 msgstr ""
 
 #: admin/class-admin-settings.php:655
-#: admin/class-community-offer.php:110
 msgid "GDPR compliant"
 msgstr ""
 
@@ -885,7 +882,7 @@ msgid "Made in Germany"
 msgstr ""
 
 #: admin/class-admin-settings.php:1243
-#: admin/class-community-offer.php:135
+#: admin/class-community-offer.php:157
 #: admin/class-dashboard-next-steps.php:519
 #: admin/class-protection-page.php:1843
 #: admin/class-protection-page.php:1904
@@ -2207,7 +2204,7 @@ msgstr ""
 
 #: admin/class-admin-settings.php:4957
 #: admin/class-admin-settings.php:5772
-#: admin/class-community-offer.php:118
+#: admin/class-community-offer.php:140
 msgid "Switch to Community"
 msgstr ""
 
@@ -3121,39 +3118,62 @@ msgstr ""
 msgid "No blocked IPs found."
 msgstr ""
 
-#: admin/class-community-offer.php:98
+#: admin/class-community-offer.php:115
 #: includes/class-readiness.php:337
 msgid "Join the community network"
 msgstr ""
 
-#: admin/class-community-offer.php:100
+#: admin/class-community-offer.php:117
 msgid "Hide this card"
 msgstr ""
 
-#: admin/class-community-offer.php:106
+#: admin/class-community-offer.php:123
 msgid "This site runs in Local Shield and blocks only what it sees itself. In the Community Network it also refuses addresses the network already knows and reports the attacks it blocks, so every member is warned."
 msgstr ""
 
-#: admin/class-community-offer.php:112
-#: admin/class-quickstart.php:484
-msgid "In Community mode every request identifies this installation by its address and plugin version. Visitor data stays limited to the IP address and event type of detected threats."
+#: admin/class-community-offer.php:124
+msgid "What the site sends to reportedip.com in Community mode:"
 msgstr ""
 
-#: admin/class-community-offer.php:115
+#: admin/class-community-offer.php:126
+msgid "Reports of the attacks it blocks: IP address, type of attack, number of attempts and the name and address of this site."
+msgstr ""
+
+#: admin/class-community-offer.php:127
+msgid "Reputation lookups: the IP address of every sign-in attempt and of every submission of a public form."
+msgstr ""
+
+#: admin/class-community-offer.php:128
+msgid "Addresses you add to the whitelist, as feedback to the network."
+msgstr ""
+
+#: admin/class-community-offer.php:129
+msgid "With every request, including the key check and the rule download every six hours: the Community Access Key, the address of this site and the versions of Hive and WordPress."
+msgstr ""
+
+#: admin/class-community-offer.php:132
+msgid "Never user names, passwords, the content of comments or forms, or full user agents."
+msgstr ""
+
+#: admin/class-community-offer.php:133
+msgid "Privacy policy of reportedip.com"
+msgstr ""
+
+#: admin/class-community-offer.php:137
 msgid "I agree that this site sends this data to reportedip.com."
 msgstr ""
 
-#: admin/class-community-offer.php:159
+#: admin/class-community-offer.php:183
 msgid "Tick the box to agree before switching. The mode stays Local Shield."
 msgstr ""
 
-#: admin/class-community-offer.php:165
+#: admin/class-community-offer.php:190
 #: includes/class-ajax-handler.php:270
 msgid "Failed to change mode. Please try again."
 msgstr ""
 
 #. translators: %s: mode label
-#: admin/class-community-offer.php:172
+#: admin/class-community-offer.php:209
 #: includes/class-ajax-handler.php:260
 #, php-format
 msgid "Mode changed to %s"
@@ -4061,6 +4081,10 @@ msgstr ""
 
 #: admin/class-quickstart.php:482
 msgid "Create a free account"
+msgstr ""
+
+#: admin/class-quickstart.php:484
+msgid "In Community mode every request identifies this installation by its address and plugin version. Visitor data stays limited to the IP address and event type of detected threats."
 msgstr ""
 
 #: admin/class-quickstart.php:491
@@ -6486,9 +6510,9 @@ msgid "Line %1$d: Failed to import IP \"%2$s\""
 msgstr ""
 
 #. translators: 1: plugin name, 2: last four characters of the key, 3: plan name
-#: includes/class-key-origin.php:83
+#: includes/class-key-origin.php:86
 #, php-format
-msgid "Key taken over from %1$s, ending in %2$s, %3$s plan."
+msgid "Key taken over from %1$s, ending in %2$s. reportedip.com confirmed the %3$s plan for this key; Hive applies it in Community mode."
 msgstr ""
 
 #: includes/class-legacy-data.php:233
