@@ -403,7 +403,7 @@
             var emptyDiv = document.createElement('div');
             emptyDiv.className = 'rip-chart-empty';
             emptyDiv.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="width:48px;height:48px;margin-bottom:12px;opacity:0.3"><path d="M3 3v18h18"/><path d="M7 16l4-4 4 4 5-5"/></svg>' +
-                '<p style="margin:0;color:var(--rip-gray-400,#9CA3AF);font-size:14px;">' + message + '</p>';
+                '<p style="margin:0;color:var(--rip-gray-500,#6B7280);font-size:14px;">' + message + '</p>';
             emptyDiv.style.cssText = 'display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;min-height:200px;';
             container.appendChild(emptyDiv);
         },

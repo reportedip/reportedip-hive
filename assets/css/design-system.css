@@ -432,7 +432,7 @@ button.rip-tier-lock:hover {
 
 .rip-tier-lock--mode {
     background: rgba(16, 185, 129, 0.1);
-    color: #047857;
+    color: var(--rip-success-darker);
     border-color: rgba(16, 185, 129, 0.3);
 }
 
@@ -1004,7 +1004,7 @@ a.rip-button--ghost:hover {
 
 .rip-help-text {
     font-size: var(--rip-text-xs);
-    color: var(--rip-gray-500);
+    color: var(--rip-gray-600);
     margin-top: var(--rip-space-1);
 }
 
@@ -1893,11 +1893,8 @@ a.rip-button--ghost:hover {
 .rip-protection__field--off {
     display: none;
 }
-.rip-protection__field--locked .rip-protection__control {
+.rip-protection__field--locked .rip-protection__control > :not(.rip-protection__plan) {
     opacity: 0.6;
-}
-.rip-protection__field--locked .rip-protection__plan {
-    opacity: 1;
 }
 .rip-protection__details > summary {
     list-style: none;
@@ -2617,17 +2614,17 @@ a.rip-button--ghost:hover {
 
 .rip-status-pill--success {
     background: var(--rip-success-bg);
-    color: var(--rip-success);
+    color: var(--rip-success-darker);
 }
 
 .rip-status-pill--warning {
     background: var(--rip-warning-bg);
-    color: var(--rip-warning);
+    color: var(--rip-warning-dark);
 }
 
 .rip-status-pill--danger {
     background: var(--rip-danger-bg);
-    color: var(--rip-danger);
+    color: var(--rip-danger-darker);
 }
 
 /**
@@ -3010,7 +3007,7 @@ a.rip-button--ghost:hover {
 .rip-pricing-card__subprice {
     margin: 0 0 var(--rip-space-3) 0;
     font-size: var(--rip-text-sm);
-    color: var(--rip-gray-500);
+    color: var(--rip-gray-600);
 }
 
 .rip-pricing-card .rip-button {
@@ -3034,7 +3031,7 @@ a.rip-button--ghost:hover {
 .rip-pricing-card__price small {
     font-size: var(--rip-text-sm);
     font-weight: 400;
-    color: var(--rip-gray-500);
+    color: var(--rip-gray-600);
 }
 
 .rip-pricing-card__features {
@@ -3117,11 +3114,11 @@ a.rip-button--ghost:hover {
 }
 
 .rip-activity-stat__value--warning {
-    color: var(--rip-warning);
+    color: var(--rip-warning-dark);
 }
 
 .rip-activity-stat__value--success {
-    color: var(--rip-success);
+    color: var(--rip-success-dark);
 }
 
 .rip-activity-stat__label {
@@ -3141,7 +3138,7 @@ a.rip-button--ghost:hover {
 
 .rip-button--disabled {
     cursor: default;
-    opacity: 0.7;
+    opacity: 0.85;
 }
 
 /* ==========================================================================

@@ -157,7 +157,7 @@ class ReportedIP_Hive_Admin_Firewall {
 		if ( '' !== $note ) {
 			echo '<p class="rip-help-text">' . esc_html( $note ) . '</p>';
 		}
-		echo '<pre class="rip-code-snippet" id="' . esc_attr( $id ) . '"><code>' . esc_html( $code ) . '</code></pre>';
+		echo '<pre class="rip-code-snippet" id="' . esc_attr( $id ) . '" tabindex="0"><code>' . esc_html( $code ) . '</code></pre>';
 	}
 
 	/**

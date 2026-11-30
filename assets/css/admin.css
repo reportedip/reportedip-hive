@@ -28,12 +28,12 @@
    ========================================================================== */
 
 .severity-low {
-    color: var(--rip-success, #10B981);
+    color: var(--rip-success-dark, #047857);
     font-weight: 600;
 }
 
 .severity-medium {
-    color: var(--rip-warning, #F59E0B);
+    color: var(--rip-warning-dark, #92400E);
     font-weight: 600;
 }
 
@@ -686,6 +686,22 @@ code.ip-address {
     margin-left: 0;
 }
 
+/* WCAG 2.5.8: the select boxes keep 6 px to the first sortable header, so their 24 px target area stays free. */
+.rip-wrap .wp-list-table .check-column input[type="checkbox"] {
+    margin-right: 6px;
+}
+
+/* WCAG 2.5.8: every icon action of the IP cell offers at least 24 by 24 px. */
+.rip-ip-cell .copy-ip,
+.rip-ip-cell .lookup-ip,
+.rip-ip-cell__external {
+    min-width: 24px;
+    min-height: 24px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
 .rip-ip-cell__external {
     cursor: pointer;
     vertical-align: middle;
@@ -822,7 +838,7 @@ code.ip-address {
 .event-type-badge.rip-event--other,
 .event-type-badge.rip-event--ops {
     background: var(--rip-gray-100);
-    color: var(--rip-gray-500);
+    color: var(--rip-gray-600);
 }
 
 /* IP Type badges */

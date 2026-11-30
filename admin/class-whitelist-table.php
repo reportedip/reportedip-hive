@@ -87,11 +87,14 @@ class ReportedIP_Hive_Whitelist_Table extends WP_List_Table {
 	 */
 	protected function column_cb( $item ) {
 		if ( 'manual' !== (string) ( $item->source ?? 'manual' ) ) {
-			return '<input type="checkbox" disabled="disabled" />';
+			/* translators: %s: identifier of the table row (an IP address or a number) */
+			return '<input type="checkbox" disabled="disabled" aria-label="' . esc_attr( sprintf( __( 'Select %s', 'reportedip-hive' ), $item->ip_address ) ) . '" />';
 		}
 		return sprintf(
-			'<input type="checkbox" name="ip_addresses[]" value="%s" />',
-			esc_attr( $item->ip_address )
+			'<input type="checkbox" name="ip_addresses[]" value="%1$s" aria-label="%2$s" />',
+			esc_attr( $item->ip_address ),
+			/* translators: %s: identifier of the table row (an IP address or a number) */
+			esc_attr( sprintf( __( 'Select %s', 'reportedip-hive' ), $item->ip_address ) )
 		);
 	}
 
