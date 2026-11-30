@@ -1427,4 +1427,21 @@
         });
     });
 
+    /*
+     * WCAG 1.4.13: Escape closes the tooltip of the expert mode switch under
+     * the pointer or with the focus, until the pointer or the focus leaves it.
+     */
+    $(document).on('keydown', function (e) {
+        if (e.key === 'Escape') {
+            $('.rip-expert-toggle__info').each(function () {
+                if (this.matches(':hover, :focus-within')) {
+                    $(this).addClass('rip-expert-toggle__info--closed');
+                }
+            });
+        }
+    });
+    $(document).on('mouseleave focusout', '.rip-expert-toggle__info', function () {
+        $(this).removeClass('rip-expert-toggle__info--closed');
+    });
+
 })(jQuery);

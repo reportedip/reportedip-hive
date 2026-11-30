@@ -1247,6 +1247,12 @@ code.ip-address {
     }
 }
 
+/* Closed with Escape (WCAG 1.4.13) until pointer or focus leave the icon, see admin.js. */
+.rip-expert-toggle__info.rip-expert-toggle__info--closed > .rip-tooltip {
+    opacity: 0;
+    visibility: hidden;
+}
+
 /* Community Network offer: spaced like the in-page notices it stands between. */
 .rip-community-offer {
     margin: var(--rip-space-3) 0 var(--rip-space-4);
