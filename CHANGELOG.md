@@ -2,6 +2,11 @@
 
 All changes to ReportedIP Hive are documented here.
 
+## [Unreleased]
+
+### Fixed
+- The admin pages meet the WCAG 2.2 AA contrast minimum in five more places of the shared design system: danger buttons (Block IP, Remove, Reset All Data) use the darker red with white text, success notices a darker green text, section descriptions and the links in the page footer a darker grey, and the reportedip.com link in the footer text is underlined.
+
 ## [3.0.11] - 2026-11-19
 
 ### Fixed
