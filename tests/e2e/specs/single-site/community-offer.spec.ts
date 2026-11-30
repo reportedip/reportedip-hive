@@ -103,6 +103,8 @@ test.describe.serial('key from the scanner and the community offer', () => {
 	});
 
 	test('only the scanner has a key, Hive activated later names it and switches only with consent', async ({ page }) => {
+		test.skip('yes' !== php("echo class_exists( 'ReportedIP_Scanner_Pro_License' ) ? 'yes' : 'no';"), 'needs ReportedIP Malware Scanner Pro in the stack');
+		const addOn = 'active' === php("echo in_array( 'reportedip-hive-pro/reportedip-hive-pro.php', (array) get_option( 'active_plugins' ), true ) ? 'active' : 'off';");
 		wp('plugin', 'deactivate', 'reportedip-hive-pro', 'reportedip-hive');
 		php(
 			`foreach ( array( 'reportedip_hive_api_key', 'reportedip_hive_api_key_origin', 'reportedip_hive_known_tier', 'reportedip_hive_wizard_completed', 'reportedip_scanner_key_shared_hive', 'reportedip_scanner_key_rejected' ) as $o ) { delete_site_option( $o ); }
@@ -113,7 +115,7 @@ test.describe.serial('key from the scanner and the community offer', () => {
 			update_site_option( 'reportedip_scanner_key_fingerprint', hash( 'sha256', '${KEY}' ) );
 			update_site_option( 'reportedip_scanner_key_checked', time() );`,
 		);
-		wp('plugin', 'activate', 'reportedip-hive', 'reportedip-hive-pro');
+		wp('plugin', 'activate', 'reportedip-hive', ...(addOn ? ['reportedip-hive-pro'] : []));
 		expect(php("echo '' === (string) get_site_option( 'reportedip_hive_api_key', '' ) ? 'none' : 'set';"), 'Hive starts without a key').toBe('none');
 
 		await loginAsAdmin(page);
@@ -150,7 +152,7 @@ test.describe.serial('key from the scanner and the community offer', () => {
 	});
 
 	test('hiding the card holds for this user and changes nothing', async ({ page }) => {
-		php("update_site_option( 'reportedip_hive_operation_mode', 'local' );");
+		php(`ReportedIP_Hive_Option_Routing::set( 'reportedip_hive_api_key', '${KEY}' ); update_site_option( 'reportedip_hive_operation_mode', 'local' );`);
 		await loginAsAdmin(page);
 		await page.goto('/wp-admin/admin.php?page=reportedip-hive-community&tab=community');
 		await page.locator('#rip-community-offer').getByRole('button', { name: 'Hide this card' }).click();
