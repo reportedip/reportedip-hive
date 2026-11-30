@@ -26,13 +26,15 @@ import { workspaceRoot } from '../../fixtures/workspace';
 
 const KEY = 'e2eh1scannerkey000000000000000c5d6';
 const SHOTS = join(workspaceRoot(), 'reports', 'design-review', 'h1');
-const ORIGIN = 'Key taken over from ReportedIP Malware Scanner, ending in c5d6, Business plan.';
+const ORIGIN = 'Key taken over from ReportedIP Malware Scanner, ending in c5d6. reportedip.com confirmed the Business plan for this key; Hive applies it in Community mode.';
+const MARKER = `ReportedIP_Hive_Option_Routing::set( 'reportedip_hive_api_key_origin', array( 'source' => 'reportedip-malware-scanner', 'fingerprint' => hash( 'sha256', '${KEY}' ), 'tier' => 'business' ) );`;
 const OPTIONS = [
 	'reportedip_hive_api_key',
 	'reportedip_hive_api_key_origin',
 	'reportedip_hive_operation_mode',
 	'reportedip_hive_wizard_completed',
 	'reportedip_hive_known_tier',
+	'reportedip_hive_community_consent',
 	'reportedip_scanner_api_key',
 	'reportedip_scanner_known_tier',
 	'reportedip_scanner_can_use_scanner',
@@ -68,7 +70,8 @@ async function expectNoAxeViolations(page: Page, label: string): Promise<void> {
 async function shot(page: Page, name: string): Promise<void> {
 	const file = join(SHOTS, `${name}.png`);
 	mkdirSync(dirname(file), { recursive: true });
-	await page.mouse.move(1, 1);
+	const { width, height } = page.viewportSize() ?? { width: 1280, height: 720 };
+	await page.mouse.move(width - 1, height - 1);
 	await page.screenshot({ path: file, fullPage: true });
 }
 
@@ -98,6 +101,8 @@ test.describe.serial('key from the scanner and the community offer', () => {
 					null === $v ? delete_site_option( $o ) : update_site_option( $o, $v );
 				}
 				delete_option( 'rip_e2e_h1_keep' );
+				delete_transient( 'reportedip_hive_api_status' );
+				delete_transient( 'reportedip_hive_api_quota' );
 			}`,
 		);
 	});
@@ -109,6 +114,8 @@ test.describe.serial('key from the scanner and the community offer', () => {
 		php(
 			`foreach ( array( 'reportedip_hive_api_key', 'reportedip_hive_api_key_origin', 'reportedip_hive_known_tier', 'reportedip_hive_wizard_completed', 'reportedip_scanner_key_shared_hive', 'reportedip_scanner_key_rejected' ) as $o ) { delete_site_option( $o ); }
 			update_site_option( 'reportedip_hive_operation_mode', 'local' );
+			delete_transient( 'reportedip_hive_api_status' );
+			delete_transient( 'reportedip_hive_api_quota' );
 			update_site_option( 'reportedip_scanner_api_key', '${KEY}' );
 			update_site_option( 'reportedip_scanner_known_tier', 'business' );
 			update_site_option( 'reportedip_scanner_can_use_scanner', '1' );
@@ -133,7 +140,8 @@ test.describe.serial('key from the scanner and the community offer', () => {
 		const card = page.locator('#rip-community-offer');
 		await expect(card).toBeVisible();
 		await expect(card.locator('.rip-community-offer__origin')).toHaveText(ORIGIN);
-		await expect(card).toContainText('Visitor data stays limited to the IP address and event type of detected threats.');
+		await expect(card).toContainText('Reputation lookups: the IP address of every sign-in attempt and of every submission of a public form.');
+		await expect(card).toContainText('the versions of Hive and WordPress');
 		await expect(card.getByRole('checkbox', { name: 'I agree that this site sends this data to reportedip.com.' })).not.toBeChecked();
 		await shot(page, '3-dashboard-offer');
 		await expectNoAxeViolations(page, 'dashboard with the offer');
@@ -147,8 +155,13 @@ test.describe.serial('key from the scanner and the community offer', () => {
 		await expect(page.locator('.rip-alert--success[role="status"]')).toHaveText('Mode changed to Community Network');
 		await expect(page.locator('#rip-community-offer')).toHaveCount(0);
 		expect(mode()).toBe('community');
+		expect(php("$c = get_site_option( 'reportedip_hive_community_consent' ); echo is_array( $c ) && 1 === (int) $c['user_id'] && 1 === (int) $c['version'] && $c['time'] > time() - 300 ? 'recorded' : 'missing';"), 'the consent is recorded').toBe('recorded');
 		await shot(page, '4-dashboard-after-consent');
 		await expectNoAxeViolations(page, 'dashboard after the switch');
+		for (const tab of ['settings', 'community']) {
+			await page.goto(`/wp-admin/admin.php?page=reportedip-hive-community&tab=${tab}`);
+			await expectNoAxeViolations(page, `community page ${tab} in Community mode`);
+		}
 	});
 
 	test('hiding the card holds for this user and changes nothing', async ({ page }) => {
@@ -161,19 +174,26 @@ test.describe.serial('key from the scanner and the community offer', () => {
 		expect(php("echo get_user_meta( 1, 'reportedip_dismissed_community_offer', true ) ? 'hidden' : 'shown';")).toBe('hidden');
 	});
 
-	test('a key entered in Hive has no origin', async ({ page }) => {
-		php("ReportedIP_Hive_Option_Routing::set( 'reportedip_hive_api_key', 'e2eh1typedkey00000000000000000a1b2' );");
+	test('a key entered in Hive has no origin, also with a marker for another key', async ({ page }) => {
+		php(`${MARKER} ReportedIP_Hive_Option_Routing::set( 'reportedip_hive_api_key', '${KEY}' ); delete_site_option( 'reportedip_hive_known_tier' );`);
 		await loginAsAdmin(page);
 		await page.goto('/wp-admin/admin.php?page=reportedip-hive-community&tab=settings');
+		await expect(page.locator('.rip-key-origin'), 'the marker matches the key').toHaveText(ORIGIN);
+
+		php("ReportedIP_Hive_Option_Routing::set( 'reportedip_hive_api_key', 'e2eh1typedkey00000000000000000a1b2' );");
+		await page.goto('/wp-admin/admin.php?page=reportedip-hive-community&tab=settings');
 		await expect(page.locator('#reportedip_hive_api_key')).toBeVisible();
-		await expect(page.locator('.rip-key-origin')).toHaveCount(0);
+		await expect(page.locator('.rip-key-origin'), 'the marker belongs to another key').toHaveCount(0);
 	});
 
 	test('the German admin reads the card and the origin in German', async ({ page }) => {
 		php(
-			`ReportedIP_Hive_Option_Routing::set( 'reportedip_hive_api_key', '${KEY}' );
+			`ReportedIP_Hive_Option_Routing::set( 'reportedip_hive_api_key', '${KEY}' ); ${MARKER}
 			update_site_option( 'reportedip_hive_operation_mode', 'local' );
 			delete_user_meta( 1, 'reportedip_dismissed_community_offer' );
+			delete_site_option( 'reportedip_hive_known_tier' );
+			delete_transient( 'reportedip_hive_api_status' );
+			delete_transient( 'reportedip_hive_api_quota' );
 			update_user_meta( 1, 'locale', 'de_DE' );`,
 		);
 		await loginAsAdmin(page);
@@ -218,10 +238,25 @@ test.describe('expert mode tooltip', () => {
 });
 
 test.describe('design system on the plugin pages', () => {
+	test.afterAll(() => {
+		php("global $wpdb; $wpdb->query( $wpdb->prepare( 'DELETE FROM ' . ReportedIP_Hive_Schema::table( 'reportedip_hive_logs' ) . ' WHERE ip_address IN (%s, %s, %s)', '203.0.113.250', '203.0.113.251', '203.0.113.252' ) );");
+	});
+
 	for (const [name, path] of PAGES) {
 		test(`${name} passes axe`, async ({ page }) => {
+			if ('activity' === name) {
+				php(
+					`$log = ReportedIP_Hive_Logger::get_instance();
+					$log->log_security_event( 'critical', '203.0.113.250', array( 'message' => 'e2e critical row' ), 'critical' );
+					$log->log_security_event( 'critical', '203.0.113.251', array( 'message' => 'e2e high row' ), 'high' );
+					$log->log_security_event( 'critical', '203.0.113.252', array( 'message' => 'e2e medium row' ), 'medium' );`,
+				);
+			}
 			await loginAsAdmin(page);
 			await page.goto(path);
+			if ('activity' === name) {
+				await expect(page.locator('.severity-critical').first(), 'a critical row is on the page').toBeVisible();
+			}
 			await expect(page.locator('.rip-wrap')).toBeVisible();
 			await shot(page, `pages/${name}`);
 			await expectNoAxeViolations(page, name);
