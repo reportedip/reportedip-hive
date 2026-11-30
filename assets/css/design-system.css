@@ -681,7 +681,7 @@ button.rip-tier-lock--mode:hover {
 }
 
 .rip-stat-card__hint--stale {
-    color: var(--rip-warning);
+    color: var(--rip-warning-dark);
 }
 
 .rip-stat-card__hint--bundle {

@@ -32,18 +32,19 @@
     font-weight: 600;
 }
 
+/* Four distinct hues, each at least 5.6:1 on its tint over a plain, striped or hovered table row. */
 .severity-medium {
-    color: var(--rip-warning-dark, #92400E);
+    color: #854D0E;
     font-weight: 600;
 }
 
 .severity-high {
-    color: var(--rip-warning-dark, #92400E);
+    color: #9A3412;
     font-weight: 600;
 }
 
 .severity-critical {
-    color: var(--rip-danger, #EF4444);
+    color: var(--rip-danger-darker, #991B1B);
     font-weight: 600;
 }
 
