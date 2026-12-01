@@ -2,6 +2,11 @@
 
 All changes to ReportedIP Hive are documented here.
 
+## [Unreleased]
+
+### Fixed
+- A brute-force lockout in another plugin (seen with Advanced Access Manager) no longer shows up as "Successful Login" from the attacking address. Such a plugin hands WordPress an empty account, WordPress fires the sign-in hook for it, and Hive logged a success and reset the failed-login counter of the address. Hive now ignores a sign-in without a real account.
+
 ## [3.0.12] - 2026-11-30
 
 ### Fixed

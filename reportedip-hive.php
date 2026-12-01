@@ -1724,9 +1724,20 @@ class ReportedIP_Hive {
 	}
 
 	/**
-	 * Handle successful login
+	 * Handle successful login.
+	 *
+	 * A lockout in another plugin can hand core an empty `WP_User(0)`; core
+	 * then fires `wp_login` without a real account. That is no sign-in, so it
+	 * neither logs a success nor resets the failed-login counter of the IP.
+	 *
+	 * @param string       $user_login Login name.
+	 * @param WP_User|null $user       Signed-in user.
 	 */
 	public function handle_successful_login( $user_login, $user ) {
+		if ( ! $user instanceof WP_User || ! $user->exists() ) {
+			return;
+		}
+
 		$ip_address = $this->get_client_ip();
 
 		$this->security_monitor->reset_failed_login_counter( $ip_address );
