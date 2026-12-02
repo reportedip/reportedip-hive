@@ -2757,7 +2757,7 @@ class ReportedIP_Hive_Admin_Settings {
 		$value = esc_url_raw( $value ?? '' );
 
 		if ( empty( $value ) ) {
-			return 'https://reportedip.com/wp-json/reportedip/v2/';
+			return ReportedIP_Hive_Defaults::API_ENDPOINT;
 		}
 
 		if ( ! filter_var( $value, FILTER_VALIDATE_URL ) ) {
@@ -2767,7 +2767,7 @@ class ReportedIP_Hive_Admin_Settings {
 				__( 'API endpoint must be a valid URL.', 'reportedip-hive' ),
 				'error'
 			);
-			return ReportedIP_Hive_Option_Routing::get( 'reportedip_hive_api_endpoint', 'https://reportedip.com/wp-json/reportedip/v2/' );
+			return ReportedIP_Hive_Option_Routing::get( 'reportedip_hive_api_endpoint', ReportedIP_Hive_Defaults::API_ENDPOINT );
 		}
 
 		if ( strpos( $value, 'https://' ) !== 0 ) {
@@ -2777,7 +2777,7 @@ class ReportedIP_Hive_Admin_Settings {
 				__( 'API endpoint must use HTTPS for security.', 'reportedip-hive' ),
 				'error'
 			);
-			return ReportedIP_Hive_Option_Routing::get( 'reportedip_hive_api_endpoint', 'https://reportedip.com/wp-json/reportedip/v2/' );
+			return ReportedIP_Hive_Option_Routing::get( 'reportedip_hive_api_endpoint', ReportedIP_Hive_Defaults::API_ENDPOINT );
 		}
 
 		return trailingslashit( $value );
@@ -3893,7 +3893,7 @@ class ReportedIP_Hive_Admin_Settings {
 
 				<div class="rip-form-group">
 					<label class="rip-label" for="reportedip_hive_api_endpoint"><?php esc_html_e( 'API Endpoint', 'reportedip-hive' ); ?></label>
-					<input type="url" id="reportedip_hive_api_endpoint" name="reportedip_hive_api_endpoint" value="<?php echo esc_attr( ReportedIP_Hive_Option_Routing::get( 'reportedip_hive_api_endpoint', 'https://reportedip.com/wp-json/reportedip/v2/' ) ); ?>" class="rip-input" />
+					<input type="url" id="reportedip_hive_api_endpoint" name="reportedip_hive_api_endpoint" value="<?php echo esc_attr( ReportedIP_Hive_Option_Routing::get( 'reportedip_hive_api_endpoint', ReportedIP_Hive_Defaults::API_ENDPOINT ) ); ?>" class="rip-input" />
 					<p class="rip-help-text"><?php esc_html_e( 'The reportedip.com API endpoint URL.', 'reportedip-hive' ); ?></p>
 				</div>
 

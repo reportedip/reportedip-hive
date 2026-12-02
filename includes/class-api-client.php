@@ -57,7 +57,10 @@ class ReportedIP_Hive_API {
 
 	public function __construct() {
 		$this->api_key      = ReportedIP_Hive_Option_Routing::get( 'reportedip_hive_api_key', '' );
-		$this->api_endpoint = ReportedIP_Hive_Option_Routing::get( 'reportedip_hive_api_endpoint', 'https://reportedip.com/wp-json/reportedip/v2/' );
+		$this->api_endpoint = (string) ReportedIP_Hive_Option_Routing::get( 'reportedip_hive_api_endpoint', '' );
+		if ( '' === $this->api_endpoint ) {
+			$this->api_endpoint = ReportedIP_Hive_Defaults::API_ENDPOINT;
+		}
 		$this->timeout      = 30;
 		$this->cache        = ReportedIP_Hive_Cache::get_instance();
 		$this->logger       = ReportedIP_Hive_Logger::get_instance();
