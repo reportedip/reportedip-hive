@@ -175,4 +175,75 @@ class ReportedIP_Hive_Attempt_Window_Multisite_Test extends WP_UnitTestCase {
 		$this->assertIsArray( $envelope );
 		$this->assertTrue( $envelope['data']['isWhitelisted'] );
 	}
+
+	/**
+	 * Count the detections the generic tracker fires for the test address
+	 * across a series of calls above the threshold.
+	 *
+	 * @param int $calls Number of tracker calls.
+	 * @return int Fired `reportedip_hive_threshold_exceeded` actions.
+	 */
+	private function detections_over( $calls ) {
+		$fired   = 0;
+		$counter = static function () use ( &$fired ) {
+			++$fired;
+		};
+		add_action( 'reportedip_hive_threshold_exceeded', $counter );
+
+		$monitor = new ReportedIP_Hive_Security_Monitor();
+		for ( $i = 0; $i < $calls; $i++ ) {
+			$this->assertTrue( $monitor->track_generic_attempt( $this->ip, 'rest_abuse', 'rest_abuse', 240, 5 ) );
+		}
+
+		remove_action( 'reportedip_hive_threshold_exceeded', $counter );
+		return $fired;
+	}
+
+	/**
+	 * Remove the block row and the detection gate of the test address.
+	 */
+	private function clear_block_state() {
+		global $wpdb;
+		$wpdb->delete( $wpdb->base_prefix . 'reportedip_hive_blocked', array( 'ip_address' => $this->ip ) );
+		ReportedIP_Hive_Database::flush_ip_state_caches();
+		delete_site_transient( 'reportedip_hive_thr_' . md5( $this->ip . '|rest_abuse' ) );
+		ReportedIP_Hive_Option_Routing::delete( 'reportedip_hive_auto_block' );
+	}
+
+	/**
+	 * An address above the threshold that stays unblocked fires one
+	 * detection per window, not one per request.
+	 */
+	public function test_an_unblocked_address_fires_once_per_window() {
+		$this->clear_block_state();
+		ReportedIP_Hive_Option_Routing::set( 'reportedip_hive_auto_block', 0 );
+		$this->seed( 250, 2, 0 );
+
+		try {
+			$this->assertSame( 1, $this->detections_over( 3 ), 'Further hits inside the window must not fire again.' );
+
+			delete_site_transient( 'reportedip_hive_thr_' . md5( $this->ip . '|rest_abuse' ) );
+			$this->assertSame( 1, $this->detections_over( 1 ), 'A new window fires again.' );
+		} finally {
+			$this->clear_block_state();
+		}
+	}
+
+	/**
+	 * A blocked address never sets the gate, so the escalation ladder re-arms
+	 * as soon as the block runs out.
+	 */
+	public function test_a_blocked_address_leaves_the_gate_open() {
+		$this->clear_block_state();
+		ReportedIP_Hive_Option_Routing::set( 'reportedip_hive_auto_block', 1 );
+		$this->seed( 250, 2, 0 );
+
+		try {
+			$this->assertSame( 1, $this->detections_over( 1 ) );
+			$this->assertTrue( ( new ReportedIP_Hive_Database() )->is_blocked( $this->ip ) );
+			$this->assertFalse( get_site_transient( 'reportedip_hive_thr_' . md5( $this->ip . '|rest_abuse' ) ) );
+		} finally {
+			$this->clear_block_state();
+		}
+	}
 }

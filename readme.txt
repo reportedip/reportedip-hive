@@ -233,6 +233,8 @@ Use a recovery code, or run `wp reportedip 2fa reset <user_id>` and `wp reported
 * New: with a key in Local Shield, the plugin pages offer the Community Network: what it sends and when, a consent box and one button. The consent is kept with time and user. The mode never changes on its own; each user can hide the card.
 * Fix: the Expert mode tooltip closes with Escape.
 * Fix: higher text contrast, larger click targets and accessible names on the plugin pages (WCAG 2.2 AA).
+* Fix: the ruleset sync keeps working when a persistent object cache hides the API endpoint option; "Last Rule Sync" only moves when the service answered.
+* Fix: an address above a threshold that is not blocked fires one detection per window instead of one per request.
 
 = 3.0.11 =
 * Fix: two-factor sign-in and the two-factor step of a password reset no longer end in a 403 on hosts whose firewall refuses a POST to wp-login.php with an unknown query string (seen with ModSecurity at Infomaniak).
