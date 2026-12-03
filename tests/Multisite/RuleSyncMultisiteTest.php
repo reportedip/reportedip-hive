@@ -109,4 +109,67 @@ class ReportedIP_Hive_Rule_Sync_Multisite_Test extends WP_UnitTestCase {
 		$this->assertSame( '__gone__', get_site_option( 'reportedip_hive_ruleset_waf', '__gone__' ), 'Uninstall must remove the stored ruleset option.' );
 		$this->assertFalse( get_site_transient( 'reportedip_hive_ruleset_etag_waf' ), 'Uninstall must remove the ruleset ETag transient.' );
 	}
+
+	/**
+	 * Put the install into an eligible community state without a stored
+	 * endpoint, the state a stale `notoptions` cache entry produces.
+	 *
+	 * @return void
+	 */
+	private function eligible_without_endpoint() {
+		ReportedIP_Hive_Option_Routing::set( 'reportedip_hive_rule_sync_enabled', 1 );
+		ReportedIP_Hive_Option_Routing::set( 'reportedip_hive_api_key', 'test-rule-sync-key' );
+		ReportedIP_Hive_Option_Routing::set( 'reportedip_hive_operation_mode', 'community' );
+		ReportedIP_Hive_Option_Routing::delete( 'reportedip_hive_api_endpoint' );
+		ReportedIP_Hive_Option_Routing::set( 'reportedip_hive_rule_sync_last_run', 0 );
+		delete_site_transient( ReportedIP_Hive_Rule_Sync::SYNC_LOCK_TRANSIENT );
+
+		$cached = new ReflectionProperty( ReportedIP_Hive_Mode_Manager::class, 'cached_mode' );
+		$cached->setValue( ReportedIP_Hive_Mode_Manager::get_instance(), null );
+	}
+
+	/**
+	 * Without a stored endpoint the sync still asks the default endpoint, and
+	 * a run the service never answered leaves the last-run stamp alone.
+	 */
+	public function test_sync_uses_default_endpoint_and_stamps_only_on_answer() {
+		$this->eligible_without_endpoint();
+
+		$urls   = array();
+		$answer = new WP_Error( 'http_request_failed', 'offline' );
+		$filter = static function ( $pre, $args, $url ) use ( &$urls, &$answer ) {
+			$urls[] = $url;
+			return $answer;
+		};
+		add_filter( 'pre_http_request', $filter, 10, 3 );
+
+		try {
+			ReportedIP_Hive_Rule_Sync::get_instance()->sync_all();
+			$failed_run = (int) ReportedIP_Hive_Option_Routing::get( 'reportedip_hive_rule_sync_last_run', 0 );
+
+			$answer = array(
+				'headers'  => array(),
+				'body'     => '',
+				'response' => array(
+					'code'    => 304,
+					'message' => 'Not Modified',
+				),
+				'cookies'  => array(),
+			);
+			ReportedIP_Hive_Rule_Sync::get_instance()->sync_all();
+			$answered_run = (int) ReportedIP_Hive_Option_Routing::get( 'reportedip_hive_rule_sync_last_run', 0 );
+		} finally {
+			remove_filter( 'pre_http_request', $filter, 10 );
+			foreach ( array( 'reportedip_hive_api_key', 'reportedip_hive_operation_mode', 'reportedip_hive_rule_sync_last_run' ) as $option ) {
+				ReportedIP_Hive_Option_Routing::delete( $option );
+			}
+			$cached = new ReflectionProperty( ReportedIP_Hive_Mode_Manager::class, 'cached_mode' );
+			$cached->setValue( ReportedIP_Hive_Mode_Manager::get_instance(), null );
+		}
+
+		$this->assertNotEmpty( $urls, 'An empty endpoint option must not switch the sync off.' );
+		$this->assertStringStartsWith( ReportedIP_Hive_Defaults::API_ENDPOINT . 'rules/', $urls[0] );
+		$this->assertSame( 0, $failed_run, 'A run without any answer must not look like a sync.' );
+		$this->assertGreaterThan( 0, $answered_run, 'A 304 is an answer and moves the stamp.' );
+	}
 }

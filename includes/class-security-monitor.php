@@ -379,6 +379,19 @@ class ReportedIP_Hive_Security_Monitor {
 			return true;
 		}
 
+		/*
+		 * An address that crossed the threshold but stays unblocked (spared
+		 * infrastructure, auto-block off, report-only) would otherwise re-run
+		 * every consequence on each further request: one log row, one queue
+		 * attempt and one action per hit. One detection per window is enough.
+		 * A blocked address never sets the gate, so an expired block still
+		 * re-arms the escalation ladder on the next hit.
+		 */
+		$gate = 'reportedip_hive_thr_' . md5( $ip_address . '|' . $event_type );
+		if ( false !== get_site_transient( $gate ) ) {
+			return true;
+		}
+
 		$details = array_merge(
 			array(
 				'attempts'  => $count,
@@ -389,6 +402,10 @@ class ReportedIP_Hive_Security_Monitor {
 		);
 
 		$this->handle_threshold_exceeded( $ip_address, $event_type, $details );
+
+		if ( ! $this->database->is_blocked( $ip_address ) ) {
+			set_site_transient( $gate, 1, $timeframe * MINUTE_IN_SECONDS );
+		}
 
 		return true;
 	}
