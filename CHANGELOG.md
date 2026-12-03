@@ -4,6 +4,9 @@ All changes to ReportedIP Hive are documented here.
 
 ## [Unreleased]
 
+### Changed
+- The readme lists Bricks among the form plugins the Business plan protects.
+
 ## [3.0.12] - 2026-11-30
 
 ### Fixed

@@ -62,6 +62,7 @@ const ADAPTER_OPTIONS = [
 	'reportedip_hive_form_proof_forminator',
 	'reportedip_hive_form_proof_eu_owb',
 	'reportedip_hive_form_proof_divi',
+	'reportedip_hive_form_proof_bricks',
 ];
 
 /**
