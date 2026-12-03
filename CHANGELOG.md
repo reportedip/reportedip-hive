@@ -4,12 +4,11 @@ All changes to ReportedIP Hive are documented here.
 
 ## [Unreleased]
 
-### Fixed
-- A brute-force lockout in another plugin (seen with Advanced Access Manager) no longer shows up as "Successful Login" from the attacking address. Such a plugin hands WordPress an empty account, WordPress fires the sign-in hook for it, and Hive logged a success and reset the failed-login counter of the address. Hive now ignores a sign-in without a real account.
-
 ## [3.0.12] - 2026-11-30
 
 ### Fixed
+- A brute-force lockout in another plugin (seen with Advanced Access Manager) no longer shows up as "Successful Login" from the attacking address. Such a plugin hands WordPress an empty account, WordPress fires the sign-in hook for it, and Hive logged a success and reset the failed-login counter of the address. Hive now ignores a sign-in without a real account.
+- In the admin, a link to the site's own host is no longer given a language prefix. On a site that runs on reportedip.com itself, the wp-admin links turned into /de/wp-admin/ and broke the menu.
 - The admin pages meet the WCAG 2.2 AA contrast minimum in five more places of the shared design system: danger buttons (Block IP, Remove, Reset All Data) use the darker red with white text and an even darker red on hover, success notices a darker green text, section descriptions and the links in the page footer a darker grey, and the reportedip.com link in the footer text is underlined.
 - The plugin pages pass an automated WCAG 2.2 AA check (axe): darker text for help texts, times in the activity list, empty charts, operations events, status pills, prices, the "Current plan" label of the plan cards and the greyed-out plan features of the quickstart; the severity labels low, medium, high and critical keep four distinct colours with enough contrast; the badge and button of a field that needs a higher plan are no longer faded with the field; the IP actions (copy, look up, open) and the select boxes of the tables offer a 24 pixel target; every select box of the tables and the import file field have an accessible name; scrolling code blocks can be reached with the keyboard.
 - The tooltip of the Expert mode switch closes with Escape and stays closed until the pointer or the focus leaves it (WCAG 1.4.13).

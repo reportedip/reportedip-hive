@@ -235,6 +235,7 @@ Use a recovery code, or run `wp reportedip 2fa reset <user_id>` and `wp reported
 * Fix: higher text contrast, larger click targets and accessible names on the plugin pages (WCAG 2.2 AA).
 * Fix: the ruleset sync keeps working when a persistent object cache hides the API endpoint option; "Last Rule Sync" only moves when the service answered.
 * Fix: an address above a threshold that is not blocked fires one detection per window instead of one per request.
+* Fix: a lockout in another plugin no longer shows up as a successful login of the attacking address.
 
 = 3.0.11 =
 * Fix: two-factor sign-in and the two-factor step of a password reset no longer end in a 403 on hosts whose firewall refuses a POST to wp-login.php with an unknown query string (seen with ModSecurity at Infomaniak).
