@@ -9,7 +9,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-30T16:06:19+00:00\n"
+"POT-Creation-Date: 2026-12-03T11:35:37+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: reportedip-hive\n"
@@ -1076,8 +1076,8 @@ msgstr ""
 #: admin/class-admin-settings.php:1675
 #: admin/class-admin-settings.php:1742
 #: includes/class-legacy-data.php:241
-#: includes/class-security-monitor.php:995
-#: includes/class-security-monitor.php:1576
+#: includes/class-security-monitor.php:1012
+#: includes/class-security-monitor.php:1593
 #: reportedip-hive.php:1146
 msgid "Event"
 msgstr ""
@@ -2149,7 +2149,7 @@ msgid "Local Shield mode active"
 msgstr ""
 
 #: admin/class-admin-settings.php:4710
-#: includes/class-api-client.php:386
+#: includes/class-api-client.php:389
 msgid "API not configured"
 msgstr ""
 
@@ -2871,7 +2871,7 @@ msgstr ""
 
 #: admin/class-api-queue-table.php:55
 #: includes/class-privacy.php:160
-#: includes/class-security-monitor.php:1582
+#: includes/class-security-monitor.php:1599
 msgid "Attempts"
 msgstr ""
 
@@ -2985,8 +2985,8 @@ msgstr ""
 #: includes/class-privacy.php:152
 #: includes/class-privacy.php:189
 #: includes/class-privacy.php:240
-#: includes/class-security-monitor.php:994
-#: includes/class-security-monitor.php:1577
+#: includes/class-security-monitor.php:1011
+#: includes/class-security-monitor.php:1594
 #: includes/class-two-factor-notifications.php:99
 #: includes/class-two-factor-notifications.php:314
 #: includes/class-two-factor-notifications.php:328
@@ -3366,7 +3366,7 @@ msgstr ""
 #: includes/class-ajax-handler.php:364
 #: includes/class-alerts.php:203
 #: includes/class-legacy-data.php:237
-#: includes/class-security-monitor.php:1578
+#: includes/class-security-monitor.php:1595
 #: includes/class-two-factor-notifications.php:98
 #: includes/class-two-factor-notifications.php:313
 #: includes/class-two-factor-notifications.php:327
@@ -5514,58 +5514,58 @@ msgstr ""
 msgid "You get these alerts at once. Switch them off under ReportedIP Hive > Protection Settings > Operations > Notifications."
 msgstr ""
 
-#: includes/class-api-client.php:147
+#: includes/class-api-client.php:150
 msgid "API key or endpoint not configured."
 msgstr ""
 
-#: includes/class-api-client.php:178
+#: includes/class-api-client.php:181
 msgid "API key verified successfully!"
 msgstr ""
 
-#: includes/class-api-client.php:191
+#: includes/class-api-client.php:194
 msgid "Your API key currently has no report permission. Security events will be logged locally but not reported to the service. Report permission comes with a Contributor account; see your account on reportedip.com."
 msgstr ""
 
-#: includes/class-api-client.php:199
+#: includes/class-api-client.php:202
 msgid "API key is invalid or expired."
 msgstr ""
 
-#: includes/class-api-client.php:205
+#: includes/class-api-client.php:208
 msgid "API key authentication failed. Please check your API key."
 msgstr ""
 
-#: includes/class-api-client.php:210
+#: includes/class-api-client.php:213
 msgid "API rate limit exceeded. Please try again later."
 msgstr ""
 
-#: includes/class-api-client.php:216
+#: includes/class-api-client.php:219
 msgid "Invalid API response or server error."
 msgstr ""
 
-#: includes/class-api-client.php:380
+#: includes/class-api-client.php:383
 msgid "API reports disabled in Local Mode"
 msgstr ""
 
-#: includes/class-api-client.php:1393
+#: includes/class-api-client.php:1396
 msgid "Quota status unknown, API calls will still be attempted"
 msgstr ""
 
-#: includes/class-api-client.php:1417
+#: includes/class-api-client.php:1420
 msgid "Your API key currently has no report permission. Report permission comes with a Contributor account; see your account on reportedip.com."
 msgstr ""
 
 #. translators: 1: current usage, 2: daily limit, 3: reset time
-#: includes/class-api-client.php:1438
+#: includes/class-api-client.php:1441
 #, php-format
 msgid "Daily report limit reached (%1$d/%2$d). Resets at %3$s UTC."
 msgstr ""
 
-#: includes/class-api-client.php:1457
+#: includes/class-api-client.php:1460
 msgid "Unlimited reports on this tier."
 msgstr ""
 
 #. translators: %d: remaining reports
-#: includes/class-api-client.php:1460
+#: includes/class-api-client.php:1463
 #, php-format
 msgid "%d reports remaining today."
 msgstr ""
@@ -5582,139 +5582,139 @@ msgstr ""
 msgid "XML-RPC is switched off under Firewall → Hardening, so this setting has no effect right now."
 msgstr ""
 
-#: includes/class-catalog.php:195
+#: includes/class-catalog.php:200
 msgid "Mail relay via reportedip.com"
 msgstr ""
 
-#: includes/class-catalog.php:196
+#: includes/class-catalog.php:201
 msgid "Sends 2FA mails and alerts through a managed EU relay with its own sender reputation."
 msgstr ""
 
-#: includes/class-catalog.php:203
+#: includes/class-catalog.php:208
 msgid "SMS codes via the managed relay"
 msgstr ""
 
-#: includes/class-catalog.php:204
+#: includes/class-catalog.php:209
 msgid "A second factor by text message, delivered through the EU gateway, no contract with an SMS provider."
 msgstr ""
 
-#: includes/class-catalog.php:211
+#: includes/class-catalog.php:216
 msgid "Storefront 2FA for WooCommerce"
 msgstr ""
 
-#: includes/class-catalog.php:212
+#: includes/class-catalog.php:217
 msgid "The second factor on My Account, checkout and the WooCommerce blocks, inside the theme instead of wp-login.php."
 msgstr ""
 
-#: includes/class-catalog.php:218
+#: includes/class-catalog.php:223
 msgid "Adaptive 2FA policies per role"
 msgstr ""
 
-#: includes/class-catalog.php:219
+#: includes/class-catalog.php:224
 msgid "Ask for the second factor again on a new device, address, network or country, every N days or sign-ins."
 msgstr ""
 
-#: includes/class-catalog.php:225
+#: includes/class-catalog.php:230
 msgid "Hardening mode during attack waves"
 msgstr ""
 
-#: includes/class-catalog.php:226
+#: includes/class-catalog.php:231
 msgid "When a coordinated attack is detected, the limits tighten for an hour: 2 failed logins instead of 5 and a block threshold of 60 percent instead of 75."
 msgstr ""
 
-#: includes/class-catalog.php:232
+#: includes/class-catalog.php:237
 msgid "Computation check on forms"
 msgstr ""
 
-#: includes/class-catalog.php:233
+#: includes/class-catalog.php:238
 msgid "A small sum the browser works out in the background, so a script that copies the hidden field no longer passes."
 msgstr ""
 
-#: includes/class-catalog.php:239
+#: includes/class-catalog.php:244
 msgid "Load shield"
 msgstr ""
 
-#: includes/class-catalog.php:240
+#: includes/class-catalog.php:245
 msgid "Answers floods of uncached requests before WordPress loads, so crawlers cannot fill the PHP workers. Needs Extended Protection."
 msgstr ""
 
-#: includes/class-catalog.php:246
+#: includes/class-catalog.php:251
 msgid "Tor exit node blocking"
 msgstr ""
 
-#: includes/class-catalog.php:247
+#: includes/class-catalog.php:252
 msgid "Refuses sign-in attempts from known Tor exit nodes using a signed list refreshed twice a day."
 msgstr ""
 
-#: includes/class-catalog.php:254
+#: includes/class-catalog.php:259
 msgid "Advanced security headers"
 msgstr ""
 
-#: includes/class-catalog.php:255
+#: includes/class-catalog.php:260
 msgid "HSTS with preload, a Content-Security-Policy builder, Permissions-Policy and the cross-origin trio."
 msgstr ""
 
-#: includes/class-catalog.php:261
+#: includes/class-catalog.php:266
 msgid "Unlimited registration rules"
 msgstr ""
 
-#: includes/class-catalog.php:262
+#: includes/class-catalog.php:267
 msgid "Unlimited username and e-mail rules, regular expressions and registration restricted to allowlisted IP addresses."
 msgstr ""
 
-#: includes/class-catalog.php:268
+#: includes/class-catalog.php:273
 msgid "Advanced security keys"
 msgstr ""
 
-#: includes/class-catalog.php:269
+#: includes/class-catalog.php:274
 msgid "Several keys per account with a backup key, model detection and key lifecycle mails."
 msgstr ""
 
-#: includes/class-catalog.php:275
+#: includes/class-catalog.php:280
 msgid "Advanced form protection"
 msgstr ""
 
-#: includes/class-catalog.php:276
-msgid "The execution proof on WPForms, Gravity Forms, Forminator, Formidable, Elementor Forms, Divi, Ultimate Member and the EU Order Withdrawal Button form."
+#: includes/class-catalog.php:281
+msgid "The execution proof on WPForms, Gravity Forms, Forminator, Formidable, Elementor Forms, Divi, Bricks, Ultimate Member and the EU Order Withdrawal Button form."
 msgstr ""
 
-#: includes/class-catalog.php:282
+#: includes/class-catalog.php:287
 msgid "Audit event trail"
 msgstr ""
 
-#: includes/class-catalog.php:283
+#: includes/class-catalog.php:288
 msgid "Who changed what: settings with old and new value, plugins, themes, pages, menus, files and accounts."
 msgstr ""
 
-#: includes/class-catalog.php:289
+#: includes/class-catalog.php:294
 msgid "Cloud fleet management"
 msgstr ""
 
-#: includes/class-catalog.php:290
+#: includes/class-catalog.php:295
 msgid "Manage this site from the reportedip.com dashboard: policies, per-site overrides and drift detection."
 msgstr ""
 
-#: includes/class-catalog.php:297
+#: includes/class-catalog.php:302
 msgid "User account control"
 msgstr ""
 
-#: includes/class-catalog.php:298
+#: includes/class-catalog.php:303
 msgid "Block accounts with a message, end their sessions and password resets, review active sessions."
 msgstr ""
 
-#: includes/class-catalog.php:318
+#: includes/class-catalog.php:323
 msgid "Attack Response"
 msgstr ""
 
-#: includes/class-catalog.php:319
+#: includes/class-catalog.php:324
 msgid "What changes while a coordinated attack is running."
 msgstr ""
 
-#: includes/class-catalog.php:323
+#: includes/class-catalog.php:328
 msgid "Adaptive Step-Up"
 msgstr ""
 
-#: includes/class-catalog.php:324
+#: includes/class-catalog.php:329
 msgid "When a user who already passed the second factor is asked for it again."
 msgstr ""
 
@@ -7272,97 +7272,97 @@ msgstr ""
 msgid "Only needed for special browser features such as precise timers. It makes every embedded file from another domain confirm the embedding."
 msgstr ""
 
-#: includes/class-security-monitor.php:992
+#: includes/class-security-monitor.php:1009
 msgid "Protection failed: an attacker could not be blocked"
 msgstr ""
 
-#: includes/class-security-monitor.php:996
+#: includes/class-security-monitor.php:1013
 msgid "Problem"
 msgstr ""
 
-#: includes/class-security-monitor.php:996
+#: includes/class-security-monitor.php:1013
 msgid "The block could not be written to the database."
 msgstr ""
 
 #. translators: 1: site name, 2: event label
-#: includes/class-security-monitor.php:1437
+#: includes/class-security-monitor.php:1454
 #, php-format
 msgid "[%1$s] Warning: %2$s blocked"
 msgstr ""
 
-#: includes/class-security-monitor.php:1449
+#: includes/class-security-monitor.php:1466
 msgid "Heads-up: a security threshold was reached on your site. ReportedIP Hive has already handled it according to your settings, details below for your records."
 msgstr ""
 
-#: includes/class-security-monitor.php:1456
+#: includes/class-security-monitor.php:1473
 msgid "No action required if this matches your expectations. You can switch to a daily summary under ReportedIP Hive > Protection Settings > Operations > Notifications."
 msgstr ""
 
-#: includes/class-security-monitor.php:1586
+#: includes/class-security-monitor.php:1603
 msgid "Timeframe"
 msgstr ""
 
 #. translators: %d: minutes
-#: includes/class-security-monitor.php:1589
+#: includes/class-security-monitor.php:1606
 #, php-format
 msgid "%d minutes"
 msgstr ""
 
-#: includes/class-security-monitor.php:1595
+#: includes/class-security-monitor.php:1612
 msgid "Username"
 msgstr ""
 
-#: includes/class-security-monitor.php:1611
+#: includes/class-security-monitor.php:1628
 msgid "Action taken"
 msgstr ""
 
 #. translators: %d: hours
-#: includes/class-security-monitor.php:1615
+#: includes/class-security-monitor.php:1632
 #, php-format
 msgid "IP address has been automatically blocked for %d hours."
 msgstr ""
 
-#: includes/class-security-monitor.php:1630
+#: includes/class-security-monitor.php:1647
 msgid "Burst suppression"
 msgstr ""
 
 #. translators: 1: number of suppressed alerts, 2: number of unique IPs, 3: ISO timestamp
-#: includes/class-security-monitor.php:1635
+#: includes/class-security-monitor.php:1652
 #, php-format
 msgid "%1$d additional alert of this type was suppressed since %3$s (from %2$d distinct IP)."
 msgid_plural "%1$d additional alerts of this type were suppressed since %3$s (from %2$d distinct IPs)."
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/class-security-monitor.php:1649
-#: includes/class-security-monitor.php:1691
+#: includes/class-security-monitor.php:1666
+#: includes/class-security-monitor.php:1708
 msgid "Top offenders:"
 msgstr ""
 
-#: includes/class-security-monitor.php:1655
+#: includes/class-security-monitor.php:1672
 msgid "Optional next steps"
 msgstr ""
 
-#: includes/class-security-monitor.php:1657
+#: includes/class-security-monitor.php:1674
 msgid "Open the ReportedIP Hive dashboard if you want a full timeline of recent events."
 msgstr ""
 
-#: includes/class-security-monitor.php:1658
+#: includes/class-security-monitor.php:1675
 msgid "If this IP belongs to a legitimate user (e.g. office router, monitoring service), add it to your whitelist."
 msgstr ""
 
-#: includes/class-security-monitor.php:1659
+#: includes/class-security-monitor.php:1676
 msgid "No further action is needed if the automatic block above matches your expectations."
 msgstr ""
 
 #. translators: %d: hours
-#: includes/class-security-monitor.php:1671
+#: includes/class-security-monitor.php:1688
 #, php-format
 msgid "Action: IP has been automatically blocked for %d hours."
 msgstr ""
 
 #. translators: 1: number of suppressed alerts, 2: number of unique IPs, 3: ISO timestamp
-#: includes/class-security-monitor.php:1680
+#: includes/class-security-monitor.php:1697
 #, php-format
 msgid "Burst suppression: %1$d additional alert of this type was suppressed since %3$s (from %2$d distinct IP)."
 msgid_plural "Burst suppression: %1$d additional alerts of this type were suppressed since %3$s (from %2$d distinct IPs)."
@@ -7370,7 +7370,7 @@ msgstr[0] ""
 msgstr[1] ""
 
 #. translators: 1: window start datetime, 2: window end time, 3: window length in minutes
-#: includes/class-security-monitor.php:2035
+#: includes/class-security-monitor.php:2052
 #, php-format
 msgid "%1$s to %2$s (%3$d min rolling window)"
 msgstr ""
@@ -7408,7 +7408,7 @@ msgid "Form Protection"
 msgstr ""
 
 #: includes/class-settings-registry.php:93
-msgid "Keeps spam bots out of your forms: comments, sign-up, password reset and the forms of Contact Form 7, WPForms, Gravity Forms, Forminator, Formidable Forms, Elementor and Ultimate Member. A visitor sees none of it, and nobody has to read a distorted image."
+msgid "Keeps spam bots out of your forms: comments, sign-up, password reset and the forms of Contact Form 7, WPForms, Gravity Forms, Forminator, Formidable Forms, Elementor, Divi, Bricks, Ultimate Member and the EU Order Withdrawal Button. A visitor sees none of it, and nobody has to read a distorted image."
 msgstr ""
 
 #: includes/class-settings-registry.php:96
@@ -9870,66 +9870,66 @@ msgstr ""
 msgid "Access denied due to IP reputation."
 msgstr ""
 
-#: reportedip-hive.php:1796
-#: reportedip-hive.php:2136
+#: reportedip-hive.php:1807
+#: reportedip-hive.php:2147
 msgid "Access denied. Your IP address has been blocked due to suspicious activity."
 msgstr ""
 
-#: reportedip-hive.php:1865
-#: reportedip-hive.php:1918
-#: reportedip-hive.php:1944
+#: reportedip-hive.php:1876
+#: reportedip-hive.php:1929
+#: reportedip-hive.php:1955
 msgid "ReportedIP Hive:"
 msgstr ""
 
 #. translators: %1$d: number of failed reports, %2$s: link to queue page
-#: reportedip-hive.php:1868
+#: reportedip-hive.php:1879
 #, php-format
 msgid "%1$d API reports failed. %2$s"
 msgstr ""
 
-#: reportedip-hive.php:1870
+#: reportedip-hive.php:1881
 msgid "View queue"
 msgstr ""
 
-#: reportedip-hive.php:1881
+#: reportedip-hive.php:1892
 msgid "Retry all"
 msgstr ""
 
-#: reportedip-hive.php:1900
+#: reportedip-hive.php:1911
 msgid "ReportedIP Hive, queue critical:"
 msgstr ""
 
 #. translators: %1$d: number of pending reports, %2$s: link to community page, %3$s: link to queue page
-#: reportedip-hive.php:1903
+#: reportedip-hive.php:1914
 #, php-format
 msgid "%1$d reports pending processing. Your API quota may not be sufficient. %2$s or %3$s."
 msgstr ""
 
-#: reportedip-hive.php:1905
+#: reportedip-hive.php:1916
 msgid "See the quota of your account"
 msgstr ""
 
-#: reportedip-hive.php:1906
+#: reportedip-hive.php:1917
 msgid "Manage queue"
 msgstr ""
 
 #. translators: %1$d: number of pending reports, %2$s: link to community page
-#: reportedip-hive.php:1921
+#: reportedip-hive.php:1932
 #, php-format
 msgid "%1$d reports pending processing. %2$s"
 msgstr ""
 
-#: reportedip-hive.php:1923
+#: reportedip-hive.php:1934
 msgid "See the quota of your account."
 msgstr ""
 
 #. translators: %s: link to settings page
-#: reportedip-hive.php:1947
+#: reportedip-hive.php:1958
 #, php-format
 msgid "No API key configured. %s"
 msgstr ""
 
-#: reportedip-hive.php:1948
+#: reportedip-hive.php:1959
 msgid "Configure now"
 msgstr ""
 
