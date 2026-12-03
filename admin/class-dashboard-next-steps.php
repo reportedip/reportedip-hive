@@ -371,6 +371,29 @@ class ReportedIP_Hive_Dashboard_Next_Steps {
 	}
 
 	/**
+	 * Advisories with the unprotected form plugins in front, otherwise in
+	 * their order. An active form plugin without its switch takes spam right
+	 * now and costs one click, so it must not fall behind the card limit.
+	 * Pure.
+	 *
+	 * @param array<int,array<string,mixed>> $advisories Advisory issues.
+	 * @return array<int,array<string,mixed>>
+	 * @since  3.0.13
+	 */
+	public static function forms_first( array $advisories ) {
+		$forms = array();
+		$rest  = array();
+		foreach ( $advisories as $issue ) {
+			if ( 0 === strpos( (string) ( $issue['key'] ?? '' ), 'form_adapter_' ) ) {
+				$forms[] = $issue;
+			} else {
+				$rest[] = $issue;
+			}
+		}
+		return array_merge( $forms, $rest );
+	}
+
+	/**
 	 * The next-step cards, at most {@see self::MAX_STEPS}, with a line on
 	 * where the suggestions come from.
 	 *
@@ -379,13 +402,14 @@ class ReportedIP_Hive_Dashboard_Next_Steps {
 	 * @return void
 	 */
 	private static function render_next_steps( array $current, $user_id ) {
-		$actions = self::step_actions();
-		$issues  = ReportedIP_Hive_Readiness::user_issues( $user_id );
+		$actions    = self::step_actions();
+		$advisories = array();
 		foreach ( ReportedIP_Hive_Readiness::open_issues() as $issue ) {
 			if ( ReportedIP_Hive_Readiness::SEV_ADVISORY === (string) $issue['severity'] && isset( $actions[ (string) $issue['key'] ] ) ) {
-				$issues[] = $issue;
+				$advisories[] = $issue;
 			}
 		}
+		$issues = array_merge( ReportedIP_Hive_Readiness::user_issues( $user_id ), self::forms_first( $advisories ) );
 		if ( array() === $issues ) {
 			return;
 		}

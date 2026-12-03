@@ -175,5 +175,28 @@ namespace ReportedIP\Hive\Tests\Unit {
 			$this->assertStringNotContainsString( 'How groups work', $source, 'The documentation label travels with the action.' );
 			$this->assertStringContainsString( "! empty( \$action['doc'] ) && ! empty( \$action['doc_label'] )", $source );
 		}
+
+		/**
+		 * An unprotected form plugin comes first among the advisories, the
+		 * rest keep their order, so it stays inside the card limit.
+		 */
+		public function test_form_adapter_advisories_come_first(): void {
+			$keys = static fn( array $issues ): array => array_column( $issues, 'key' );
+			$in   = array(
+				array( 'key' => 'hide_login_off' ),
+				array( 'key' => 'community_pending' ),
+				array( 'key' => 'score_twofa_enforce' ),
+				array( 'key' => 'score_security_headers' ),
+				array( 'key' => 'form_adapter_bricks' ),
+				array( 'key' => 'form_adapter_divi' ),
+			);
+
+			$this->assertSame(
+				array( 'form_adapter_bricks', 'form_adapter_divi', 'hide_login_off', 'community_pending', 'score_twofa_enforce', 'score_security_headers' ),
+				$keys( ReportedIP_Hive_Dashboard_Next_Steps::forms_first( $in ) )
+			);
+			$this->assertSame( array(), ReportedIP_Hive_Dashboard_Next_Steps::forms_first( array() ) );
+			$this->assertSame( array( 'hide_login_off' ), $keys( ReportedIP_Hive_Dashboard_Next_Steps::forms_first( array( array( 'key' => 'hide_login_off' ) ) ) ) );
+		}
 	}
 }

@@ -5,7 +5,8 @@ All changes to ReportedIP Hive are documented here.
 ## [Unreleased]
 
 ### Changed
-- The readme lists Bricks among the form plugins the Business plan protects.
+- The readme, the feature catalog and the form protection section list Bricks among the form plugins the Business plan protects.
+- Next steps on the dashboard show an active form plugin without its protection first. The card limit of four had pushed these one-click steps out of sight behind general advice.
 
 ## [3.0.12] - 2026-11-30
 
