@@ -270,6 +270,9 @@
 	 * is remembered per form, so the clock picks up where it left off rather
 	 * than starting over.
 	 *
+	 * Gravity Forms announces a form rendered again with `gform/post_render`,
+	 * Bricks a popup loaded over AJAX with `bricks/ajax/popup/loaded`.
+	 *
 	 * @since 2.1.63
 	 */
 	function rearm() {
@@ -294,6 +297,7 @@
 	);
 
 	document.addEventListener( 'gform/post_render', rearm );
+	document.addEventListener( 'bricks/ajax/popup/loaded', rearm );
 
 	if ( 'loading' === document.readyState ) {
 		document.addEventListener( 'DOMContentLoaded', rearm );

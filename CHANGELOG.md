@@ -7,6 +7,7 @@ All changes to ReportedIP Hive are documented here.
 ### Changed
 - The readme, the feature catalog and the form protection section list Bricks among the form plugins the Business plan protects.
 - Next steps on the dashboard show an active form plugin without its protection first. The card limit of four had pushed these one-click steps out of sight behind general advice.
+- The form script re-arms a Bricks popup that loads its content over AJAX, the same way it re-arms a Gravity Forms form rendered again.
 
 ## [3.0.12] - 2026-11-30
 
