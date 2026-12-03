@@ -64,6 +64,13 @@ final class ReportedIP_Hive_Rule_Sync {
 	private static $instance = null;
 
 	/**
+	 * Whether a request of the current run got a 200 or 304 from the service.
+	 *
+	 * @var bool
+	 */
+	private $reached = false;
+
+	/**
 	 * @return self
 	 * @since  2.1.2
 	 */
@@ -219,7 +226,9 @@ final class ReportedIP_Hive_Rule_Sync {
 
 	/**
 	 * Sync all rulesets, guarded by a 5-minute lock and the opt-in eligibility
-	 * check. Safe to call from cron and from the self-heal path.
+	 * check. Safe to call from cron and from the self-heal path. The last-run
+	 * stamp moves only when the service answered at least once, so the status
+	 * page never reports a sync that never reached it.
 	 *
 	 * @return void
 	 * @since  2.1.2
@@ -232,11 +241,14 @@ final class ReportedIP_Hive_Rule_Sync {
 			return;
 		}
 		set_site_transient( self::SYNC_LOCK_TRANSIENT, 1, 5 * MINUTE_IN_SECONDS );
+		$this->reached = false;
 		try {
 			foreach ( ReportedIP_Hive_Rule_Store::keys() as $key ) {
 				$this->sync_ruleset( $key );
 			}
-			ReportedIP_Hive_Option_Routing::set( 'reportedip_hive_rule_sync_last_run', time() );
+			if ( $this->reached ) {
+				ReportedIP_Hive_Option_Routing::set( 'reportedip_hive_rule_sync_last_run', time() );
+			}
 		} finally {
 			delete_site_transient( self::SYNC_LOCK_TRANSIENT );
 		}
@@ -249,6 +261,7 @@ final class ReportedIP_Hive_Rule_Sync {
 	 * @param string $key Ruleset key.
 	 * @return bool True when a fresh ruleset was applied.
 	 * @since  2.1.2
+	 * @phpstan-impure
 	 */
 	public function sync_ruleset( $key ) {
 		if ( ! ReportedIP_Hive_Rule_Store::is_valid_key( $key ) ) {
@@ -259,6 +272,9 @@ final class ReportedIP_Hive_Rule_Sync {
 		$response = $this->fetch_remote( $url, (string) get_site_transient( $etag_key ) );
 		if ( ! is_array( $response ) ) {
 			return false;
+		}
+		if ( 304 === $response['code'] || 200 === $response['code'] ) {
+			$this->reached = true;
 		}
 		if ( 304 === $response['code'] ) {
 			return false;
@@ -325,13 +341,14 @@ final class ReportedIP_Hive_Rule_Sync {
 	 * Build the rules endpoint URL for a key from the configured API endpoint.
 	 *
 	 * @param string $key Ruleset key.
-	 * @return string Endpoint URL, or '' when no API endpoint is configured.
+	 * @return string Endpoint URL; an empty or unreadable option falls back to
+	 *                {@see ReportedIP_Hive_Defaults::API_ENDPOINT}.
 	 * @since  2.1.2
 	 */
 	protected function endpoint_for( $key ) {
 		$base = (string) ReportedIP_Hive_Option_Routing::get( 'reportedip_hive_api_endpoint', '' );
 		if ( '' === $base ) {
-			return '';
+			$base = ReportedIP_Hive_Defaults::API_ENDPOINT;
 		}
 		return rtrim( $base, '/' ) . '/rules/' . rawurlencode( $key );
 	}

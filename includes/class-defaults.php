@@ -65,6 +65,17 @@ final class ReportedIP_Hive_Defaults {
 	public const OPERATOR_EFFECTS = array( 'htaccess_consent' );
 
 	/**
+	 * Default community API endpoint. Every reader of
+	 * `reportedip_hive_api_endpoint` falls back to it, so a lost or empty
+	 * option (a stale `notoptions` entry in a persistent object cache was
+	 * seen in the wild) never silently switches off a sync.
+	 *
+	 * @since 3.0.12
+	 * @var string
+	 */
+	public const API_ENDPOINT = 'https://reportedip.com/wp-json/reportedip/v2/';
+
+	/**
 	 * True while {@see seed_missing()} writes defaults, so the option
 	 * watchers of `ReportedIP_Hive_Settings_Effects` can drop the
 	 * {@see OPERATOR_EFFECTS} a seeded write would otherwise queue.
@@ -98,7 +109,7 @@ final class ReportedIP_Hive_Defaults {
 	private const SAFE_OPTIONS = array(
 		'reportedip_hive_operation_mode'                  => 'local',
 		'reportedip_hive_api_key'                         => '',
-		'reportedip_hive_api_endpoint'                    => 'https://reportedip.com/wp-json/reportedip/v2/',
+		'reportedip_hive_api_endpoint'                    => self::API_ENDPOINT,
 		'reportedip_hive_trusted_ip_header'               => '',
 		'reportedip_hive_trusted_proxy_ranges'            => '',
 		'reportedip_hive_max_api_calls_per_hour'          => 0,
