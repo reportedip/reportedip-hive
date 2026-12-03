@@ -108,7 +108,9 @@ final class ReportedIP_Hive_Catalog {
 
 	/**
 	 * `clean_url` callback: every reportedip.com link printed through esc_url()
-	 * in the admin goes to the page in the admin's language.
+	 * in the admin goes to the page in the admin's language. Links to the
+	 * site's own host stay untouched: on reportedip.com itself the wp-admin
+	 * links would otherwise turn into /de/wp-admin/ and break the menu.
 	 *
 	 * @param string $good_url Escaped URL.
 	 * @return string
@@ -116,6 +118,9 @@ final class ReportedIP_Hive_Catalog {
 	 */
 	public static function localize_clean_url( $good_url ) {
 		if ( ! is_admin() || false === strpos( (string) $good_url, 'reportedip.com' ) ) {
+			return $good_url;
+		}
+		if ( strtolower( (string) wp_parse_url( $good_url, PHP_URL_HOST ) ) === strtolower( (string) wp_parse_url( home_url(), PHP_URL_HOST ) ) ) {
 			return $good_url;
 		}
 		return self::localize_url( (string) $good_url );
