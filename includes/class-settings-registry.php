@@ -90,7 +90,7 @@ final class ReportedIP_Hive_Settings_Registry {
 			),
 			'forms'            => array(
 				'label'       => __( 'Form Protection', 'reportedip-hive' ),
-				'description' => __( 'Keeps spam bots out of your forms: comments, sign-up, password reset and the forms of Contact Form 7, WPForms, Gravity Forms, Forminator, Formidable Forms, Elementor and Ultimate Member. A visitor sees none of it, and nobody has to read a distorted image.', 'reportedip-hive' ),
+				'description' => __( 'Keeps spam bots out of your forms: comments, sign-up, password reset and the forms of Contact Form 7, WPForms, Gravity Forms, Forminator, Formidable Forms, Elementor, Divi, Bricks, Ultimate Member and the EU Order Withdrawal Button. A visitor sees none of it, and nobody has to read a distorted image.', 'reportedip-hive' ),
 			),
 			'hide_login'       => array(
 				'label'       => __( 'Hide Login', 'reportedip-hive' ),

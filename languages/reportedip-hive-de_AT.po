@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: ReportedIP Hive 3.0.12\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/reportedip-hive\n"
 "POT-Creation-Date: 2026-10-16T09:32:19+00:00\n"
-"PO-Revision-Date: 2026-11-18T18:06:31+00:00\n"
+"PO-Revision-Date: 2026-12-03T11:35:38+00:00\n"
 "Last-Translator: Patrick Schlesinger <1@reportedip.com>\n"
 "Language-Team: de_AT\n"
 "Language: de_AT\n"
@@ -959,7 +959,7 @@ msgstr "Noch keine Ereignisse aufgezeichnet."
 msgid "When"
 msgstr "Wann"
 
-#: admin/class-admin-settings.php:1675 admin/class-admin-settings.php:1742 includes/class-legacy-data.php:241 includes/class-security-monitor.php:995 includes/class-security-monitor.php:1576 reportedip-hive.php:1146
+#: admin/class-admin-settings.php:1675 admin/class-admin-settings.php:1742 includes/class-legacy-data.php:241 includes/class-security-monitor.php:1012 includes/class-security-monitor.php:1593 reportedip-hive.php:1146
 msgid "Event"
 msgstr "Ereignis"
 
@@ -1968,7 +1968,7 @@ msgstr "Datenbankfehler"
 msgid "Local Shield mode active"
 msgstr "Lokaler Schutz aktiv"
 
-#: admin/class-admin-settings.php:4710 includes/class-api-client.php:386
+#: admin/class-admin-settings.php:4710 includes/class-api-client.php:389
 msgid "API not configured"
 msgstr "API nicht konfiguriert"
 
@@ -2642,7 +2642,7 @@ msgstr "Kategorien"
 msgid "Priority"
 msgstr "Priorität"
 
-#: admin/class-api-queue-table.php:55 includes/class-privacy.php:160 includes/class-security-monitor.php:1582
+#: admin/class-api-queue-table.php:55 includes/class-privacy.php:160 includes/class-security-monitor.php:1599
 msgid "Attempts"
 msgstr "Versuche"
 
@@ -2669,6 +2669,12 @@ msgstr "Löschen"
 #: admin/class-api-queue-table.php:84
 msgid "Delete All Failed"
 msgstr "Alle fehlgeschlagenen löschen"
+
+#. translators: %s: identifier of the table row (an IP address or a number)
+#: admin/class-api-queue-table.php:99 admin/class-blocked-ips-table.php:93 admin/class-logs-table.php:94 admin/class-waf-exceptions-table.php:104 admin/class-whitelist-table.php:91 admin/class-whitelist-table.php:97
+#, php-format
+msgid "Select %s"
+msgstr "%s auswählen"
 
 #: admin/class-api-queue-table.php:146 admin/class-two-factor-admin.php:447 admin/class-whitelist-table.php:148
 msgid "Never"
@@ -2724,7 +2730,7 @@ msgstr "%d Warteschlangeneinträge gelöscht."
 msgid "Search"
 msgstr "Suchen"
 
-#: admin/class-api-queue-table.php:434 includes/class-alerts.php:168 includes/class-geo-anomaly.php:205 includes/class-legacy-data.php:249 includes/class-privacy.php:152 includes/class-privacy.php:189 includes/class-privacy.php:240 includes/class-security-monitor.php:994 includes/class-security-monitor.php:1577 includes/class-two-factor-notifications.php:99 includes/class-two-factor-notifications.php:314 includes/class-two-factor-notifications.php:328
+#: admin/class-api-queue-table.php:434 includes/class-alerts.php:168 includes/class-geo-anomaly.php:205 includes/class-legacy-data.php:249 includes/class-privacy.php:152 includes/class-privacy.php:189 includes/class-privacy.php:240 includes/class-security-monitor.php:1011 includes/class-security-monitor.php:1594 includes/class-two-factor-notifications.php:99 includes/class-two-factor-notifications.php:314 includes/class-two-factor-notifications.php:328
 msgid "IP address"
 msgstr "IP-Adresse"
 
@@ -2847,6 +2853,64 @@ msgstr "Alle Sperrtypen"
 #: admin/class-blocked-ips-table.php:339
 msgid "No blocked IPs found."
 msgstr "Keine gesperrten IPs gefunden."
+
+#: admin/class-community-offer.php:115 includes/class-readiness.php:337
+msgid "Join the community network"
+msgstr "Dem Community-Netzwerk beitreten"
+
+#: admin/class-community-offer.php:117
+msgid "Hide this card"
+msgstr "Diese Karte ausblenden"
+
+#: admin/class-community-offer.php:123
+msgid "This site runs in Local Shield and blocks only what it sees itself. In the Community Network it also refuses addresses the network already knows and reports the attacks it blocks, so every member is warned."
+msgstr "Diese Website läuft im Lokalen Schutz und sperrt nur, was sie selbst sieht. Im Community-Netzwerk weist sie auch Adressen ab, die das Netzwerk bereits kennt, und meldet die Angriffe, die sie sperrt, damit jedes Mitglied gewarnt ist."
+
+#: admin/class-community-offer.php:124
+msgid "What the site sends to reportedip.com in Community mode:"
+msgstr "Was die Website im Community-Modus an reportedip.com sendet:"
+
+#: admin/class-community-offer.php:126
+msgid "Reports of the attacks it blocks: IP address, type of attack, number of attempts and the name and address of this site."
+msgstr "Meldungen der Angriffe, die sie sperrt: IP-Adresse, Art des Angriffs, Zahl der Versuche sowie Name und Adresse dieser Website."
+
+#: admin/class-community-offer.php:127
+msgid "Reputation lookups: the IP address of every sign-in attempt and of every submission of a public form."
+msgstr "Reputationsprüfungen: die IP-Adresse jedes Anmeldeversuchs und jeder Übermittlung eines öffentlichen Formulars."
+
+#: admin/class-community-offer.php:128
+msgid "Addresses you add to the whitelist, as feedback to the network."
+msgstr "Adressen, die du auf die Whitelist setzt, als Rückmeldung an das Netzwerk."
+
+#: admin/class-community-offer.php:129
+msgid "With every request, including the key check and the rule download every six hours: the Community Access Key, the address of this site and the versions of Hive and WordPress."
+msgstr "Mit jeder Anfrage, auch bei der Schlüsselprüfung und dem Abruf der Regeln alle sechs Stunden: der Community-Zugangsschlüssel, die Adresse dieser Website und die Versionen von Hive und WordPress."
+
+#: admin/class-community-offer.php:132
+msgid "Never user names, passwords, the content of comments or forms, or full user agents."
+msgstr "Nie Benutzernamen, Passwörter, Inhalte von Kommentaren oder Formularen oder vollständige User-Agents."
+
+#: admin/class-community-offer.php:133
+msgid "Privacy policy of reportedip.com"
+msgstr "Datenschutzerklärung von reportedip.com"
+
+#: admin/class-community-offer.php:137
+msgid "I agree that this site sends this data to reportedip.com."
+msgstr "Ich bin einverstanden, dass diese Website diese Daten an reportedip.com sendet."
+
+#: admin/class-community-offer.php:183
+msgid "Tick the box to agree before switching. The mode stays Local Shield."
+msgstr "Setze vor dem Wechsel das Häkchen zur Zustimmung. Der Modus bleibt Lokaler Schutz."
+
+#: admin/class-community-offer.php:190 includes/class-ajax-handler.php:270
+msgid "Failed to change mode. Please try again."
+msgstr "Der Modus konnte nicht geändert werden. Bitte versuche es erneut."
+
+#. translators: %s: mode label
+#: admin/class-community-offer.php:209 includes/class-ajax-handler.php:260
+#, php-format
+msgid "Mode changed to %s"
+msgstr "Modus geändert zu %s"
 
 #: admin/class-dashboard-next-steps.php:153 admin/class-dashboard-next-steps.php:158 admin/class-dashboard-next-steps.php:185 admin/class-protection-page.php:1514
 msgid "Switch on"
@@ -3022,7 +3086,7 @@ msgstr "Protokolleintrag"
 msgid "Log Entries"
 msgstr "Protokolleinträge"
 
-#: admin/class-logs-table.php:51 includes/class-ajax-handler.php:328 includes/class-ajax-handler.php:364 includes/class-alerts.php:203 includes/class-legacy-data.php:237 includes/class-security-monitor.php:1578 includes/class-two-factor-notifications.php:98 includes/class-two-factor-notifications.php:313 includes/class-two-factor-notifications.php:327 reportedip-hive.php:1145
+#: admin/class-logs-table.php:51 includes/class-ajax-handler.php:328 includes/class-ajax-handler.php:364 includes/class-alerts.php:203 includes/class-legacy-data.php:237 includes/class-security-monitor.php:1595 includes/class-two-factor-notifications.php:98 includes/class-two-factor-notifications.php:313 includes/class-two-factor-notifications.php:327 reportedip-hive.php:1145
 msgid "Time"
 msgstr "Zeit"
 
@@ -3855,6 +3919,10 @@ msgstr "Importieren"
 #: admin/class-settings-import-export.php:240
 msgid "Upload a previously exported JSON file. We show a preview of every change before anything is written."
 msgstr "Lade eine zuvor exportierte JSON-Datei hoch. Wir zeigen dir eine Vorschau jeder Änderung an, bevor etwas geschrieben wird."
+
+#: admin/class-settings-import-export.php:243
+msgid "Settings file (JSON)"
+msgstr "Einstellungsdatei (JSON)"
 
 #: admin/class-settings-import-export.php:245
 msgid "Preview changes"
@@ -4705,16 +4773,6 @@ msgstr "Diese Option ist nicht Teil der Einstellungs-Registry."
 msgid "Invalid mode specified."
 msgstr "Ungültiger Modus angegeben."
 
-#. translators: %s: mode label
-#: admin/class-community-offer.php:209 includes/class-ajax-handler.php:260
-#, php-format
-msgid "Mode changed to %s"
-msgstr "Modus geändert zu %s"
-
-#: admin/class-community-offer.php:190 includes/class-ajax-handler.php:270
-msgid "Failed to change mode. Please try again."
-msgstr "Der Modus konnte nicht geändert werden. Bitte versuche es erneut."
-
 #: includes/class-ajax-handler.php:317
 msgid "No valid recipient address available."
 msgstr "Keine gültige Empfängeradresse verfügbar."
@@ -5081,58 +5139,58 @@ msgstr "Auf deiner Website wurde etwas geändert, das nur jemand mit Zugang tun 
 msgid "You get these alerts at once. Switch them off under ReportedIP Hive > Protection Settings > Operations > Notifications."
 msgstr "Diese Alarme kommen sofort. Abschalten kannst du sie unter ReportedIP Hive > Schutz-Einstellungen > Betrieb > Benachrichtigungen."
 
-#: includes/class-api-client.php:147
+#: includes/class-api-client.php:150
 msgid "API key or endpoint not configured."
 msgstr "API-Schlüssel oder Endpunkt nicht konfiguriert."
 
-#: includes/class-api-client.php:178
+#: includes/class-api-client.php:181
 msgid "API key verified successfully!"
 msgstr "API-Schlüssel erfolgreich verifiziert!"
 
-#: includes/class-api-client.php:191
+#: includes/class-api-client.php:194
 msgid "Your API key currently has no report permission. Security events will be logged locally but not reported to the service. Report permission comes with a Contributor account; see your account on reportedip.com."
 msgstr "Dein API-Schlüssel hat derzeit keine Meldeberechtigung. Sicherheitsereignisse werden lokal protokolliert, aber nicht an den Dienst gemeldet. Die Meldeberechtigung gehört zum Contributor-Konto; Details findest du in deinem Konto auf reportedip.com."
 
-#: includes/class-api-client.php:199
+#: includes/class-api-client.php:202
 msgid "API key is invalid or expired."
 msgstr "API-Schlüssel ist ungültig oder abgelaufen."
 
-#: includes/class-api-client.php:205
+#: includes/class-api-client.php:208
 msgid "API key authentication failed. Please check your API key."
 msgstr "Authentifizierung des API-Schlüssels fehlgeschlagen. Bitte überprüfe deinen API-Schlüssel."
 
-#: includes/class-api-client.php:210
+#: includes/class-api-client.php:213
 msgid "API rate limit exceeded. Please try again later."
 msgstr "API-Ratenbegrenzung überschritten. Bitte versuche es später erneut."
 
-#: includes/class-api-client.php:216
+#: includes/class-api-client.php:219
 msgid "Invalid API response or server error."
 msgstr "Ungültige API-Antwort oder Serverfehler."
 
-#: includes/class-api-client.php:380
+#: includes/class-api-client.php:383
 msgid "API reports disabled in Local Mode"
 msgstr "API-Meldungen im Lokalen Schutz deaktiviert"
 
-#: includes/class-api-client.php:1393
+#: includes/class-api-client.php:1396
 msgid "Quota status unknown, API calls will still be attempted"
 msgstr "Kontingentstatus unbekannt, API-Aufrufe werden trotzdem versucht"
 
-#: includes/class-api-client.php:1417
+#: includes/class-api-client.php:1420
 msgid "Your API key currently has no report permission. Report permission comes with a Contributor account; see your account on reportedip.com."
 msgstr "Dein API-Schlüssel hat derzeit keine Meldeberechtigung. Die Meldeberechtigung gehört zum Contributor-Konto; Details findest du in deinem Konto auf reportedip.com."
 
 #. translators: 1: current usage, 2: daily limit, 3: reset time
-#: includes/class-api-client.php:1438
+#: includes/class-api-client.php:1441
 #, php-format
 msgid "Daily report limit reached (%1$d/%2$d). Resets at %3$s UTC."
 msgstr "Tägliches Meldelimit erreicht (%1$d/%2$d). Wird um %3$s UTC zurückgesetzt."
 
-#: includes/class-api-client.php:1457
+#: includes/class-api-client.php:1460
 msgid "Unlimited reports on this tier."
 msgstr "Unbegrenzte Meldungen in dieser Stufe."
 
 #. translators: %d: remaining reports
-#: includes/class-api-client.php:1460
+#: includes/class-api-client.php:1463
 #, php-format
 msgid "%d reports remaining today."
 msgstr "%d Meldungen heute verbleibend."
@@ -5149,139 +5207,139 @@ msgstr "Deine Benutzerrolle darf die REST API auf dieser Website nicht nutzen."
 msgid "XML-RPC is switched off under Firewall → Hardening, so this setting has no effect right now."
 msgstr "XML-RPC ist unter Firewall → Härtung abgeschaltet, diese Einstellung hat deshalb gerade keine Wirkung."
 
-#: includes/class-catalog.php:195
+#: includes/class-catalog.php:200
 msgid "Mail relay via reportedip.com"
 msgstr "E-Mail-Relay über reportedip.com"
 
-#: includes/class-catalog.php:196
+#: includes/class-catalog.php:201
 msgid "Sends 2FA mails and alerts through a managed EU relay with its own sender reputation."
 msgstr "Versendet 2FA-Mails und Warnungen über ein verwaltetes EU-Relay mit eigener Absender-Reputation."
 
-#: includes/class-catalog.php:203
+#: includes/class-catalog.php:208
 msgid "SMS codes via the managed relay"
 msgstr "SMS-Codes über das verwaltete Relay"
 
-#: includes/class-catalog.php:204
+#: includes/class-catalog.php:209
 msgid "A second factor by text message, delivered through the EU gateway, no contract with an SMS provider."
 msgstr "Ein zweiter Faktor per SMS, zugestellt über das EU-Gateway, ohne Vertrag mit einem SMS-Anbieter."
 
-#: includes/class-catalog.php:211
+#: includes/class-catalog.php:216
 msgid "Storefront 2FA for WooCommerce"
 msgstr "Shop-2FA für WooCommerce"
 
-#: includes/class-catalog.php:212
+#: includes/class-catalog.php:217
 msgid "The second factor on My Account, checkout and the WooCommerce blocks, inside the theme instead of wp-login.php."
 msgstr "Der zweite Faktor bei „Mein Konto“, im Checkout und in den WooCommerce-Blöcken. Er erscheint direkt im Theme statt auf wp-login.php."
 
-#: includes/class-catalog.php:218
+#: includes/class-catalog.php:223
 msgid "Adaptive 2FA policies per role"
 msgstr "Adaptive 2FA-Richtlinien je Rolle"
 
-#: includes/class-catalog.php:219
+#: includes/class-catalog.php:224
 msgid "Ask for the second factor again on a new device, address, network or country, every N days or sign-ins."
 msgstr "Frage den zweiten Faktor erneut ab, sobald ein neues Gerät, eine neue Adresse, ein neues Netz oder ein neues Land auftaucht, außerdem alle N Tage oder nach N Anmeldungen."
 
-#: includes/class-catalog.php:225
+#: includes/class-catalog.php:230
 msgid "Hardening mode during attack waves"
 msgstr "Härtungsmodus bei Angriffswellen"
 
-#: includes/class-catalog.php:226
+#: includes/class-catalog.php:231
 msgid "When a coordinated attack is detected, the limits tighten for an hour: 2 failed logins instead of 5 and a block threshold of 60 percent instead of 75."
 msgstr "Wird ein koordinierter Angriff erkannt, werden die Grenzen eine Stunde lang verschärft: 2 Fehlversuche statt 5 und eine Sperrschwelle von 60 statt 75 Prozent."
 
-#: includes/class-catalog.php:232
+#: includes/class-catalog.php:237
 msgid "Computation check on forms"
 msgstr "Rechenprüfung auf Formularen"
 
-#: includes/class-catalog.php:233
+#: includes/class-catalog.php:238
 msgid "A small sum the browser works out in the background, so a script that copies the hidden field no longer passes."
 msgstr "Eine kleine Rechenaufgabe, die der Browser im Hintergrund löst. Ein Skript, das nur das versteckte Feld kopiert, kommt damit nicht mehr durch."
 
-#: includes/class-catalog.php:239
+#: includes/class-catalog.php:244
 msgid "Load shield"
 msgstr "Lastschutz"
 
-#: includes/class-catalog.php:240
+#: includes/class-catalog.php:245
 msgid "Answers floods of uncached requests before WordPress loads, so crawlers cannot fill the PHP workers. Needs Extended Protection."
 msgstr "Beantwortet Fluten ungecachter Anfragen, bevor WordPress lädt, damit Crawler die PHP-Worker nicht belegen. Braucht den Erweiterten Schutz."
 
-#: includes/class-catalog.php:246
+#: includes/class-catalog.php:251
 msgid "Tor exit node blocking"
 msgstr "Tor-Exit-Node-Sperrung"
 
-#: includes/class-catalog.php:247
+#: includes/class-catalog.php:252
 msgid "Refuses sign-in attempts from known Tor exit nodes using a signed list refreshed twice a day."
 msgstr "Weist Anmeldeversuche von bekannten Tor-Exit-Nodes anhand einer signierten Liste ab, die zweimal täglich aktualisiert wird."
 
-#: includes/class-catalog.php:254
+#: includes/class-catalog.php:259
 msgid "Advanced security headers"
 msgstr "Erweiterte Security-Header"
 
-#: includes/class-catalog.php:255
+#: includes/class-catalog.php:260
 msgid "HSTS with preload, a Content-Security-Policy builder, Permissions-Policy and the cross-origin trio."
 msgstr "HSTS mit Preload, ein CSP-Builder, die Permissions-Policy und die drei Cross-Origin-Header."
 
-#: includes/class-catalog.php:261
+#: includes/class-catalog.php:266
 msgid "Unlimited registration rules"
 msgstr "Unbegrenzte Registrierungsregeln"
 
-#: includes/class-catalog.php:262
+#: includes/class-catalog.php:267
 msgid "Unlimited username and e-mail rules, regular expressions and registration restricted to allowlisted IP addresses."
 msgstr "Beliebig viele Regeln für Benutzernamen und E-Mail-Adressen, reguläre Ausdrücke und Registrierung nur von erlaubten IP-Adressen."
 
-#: includes/class-catalog.php:268
+#: includes/class-catalog.php:273
 msgid "Advanced security keys"
 msgstr "Erweiterte Sicherheitsschlüssel"
 
-#: includes/class-catalog.php:269
+#: includes/class-catalog.php:274
 msgid "Several keys per account with a backup key, model detection and key lifecycle mails."
 msgstr "Mehrere Schlüssel pro Konto mit Ersatzschlüssel, Modellerkennung und E-Mails zum Lebenszyklus der Schlüssel."
 
-#: includes/class-catalog.php:275
+#: includes/class-catalog.php:280
 msgid "Advanced form protection"
 msgstr "Erweiterter Formularschutz"
 
-#: includes/class-catalog.php:276
-msgid "The execution proof on WPForms, Gravity Forms, Forminator, Formidable, Elementor Forms, Divi, Ultimate Member and the EU Order Withdrawal Button form."
-msgstr "Der Ausführungsnachweis auf WPForms, Gravity Forms, Forminator, Formidable, Elementor Forms, Divi, Ultimate Member und dem Formular von EU Order Withdrawal Button."
+#: includes/class-catalog.php:281
+msgid "The execution proof on WPForms, Gravity Forms, Forminator, Formidable, Elementor Forms, Divi, Bricks, Ultimate Member and the EU Order Withdrawal Button form."
+msgstr "Der Ausführungsnachweis auf WPForms, Gravity Forms, Forminator, Formidable, Elementor Forms, Divi, Bricks, Ultimate Member und dem Formular von EU Order Withdrawal Button."
 
-#: includes/class-catalog.php:282
+#: includes/class-catalog.php:287
 msgid "Audit event trail"
 msgstr "Audit-Trail"
 
-#: includes/class-catalog.php:283
+#: includes/class-catalog.php:288
 msgid "Who changed what: settings with old and new value, plugins, themes, pages, menus, files and accounts."
 msgstr "Wer hat was geändert: Einstellungen mit altem und neuem Wert, Plugins, Themes, Seiten, Menüs, Dateien und Konten."
 
-#: includes/class-catalog.php:289
+#: includes/class-catalog.php:294
 msgid "Cloud fleet management"
 msgstr "Cloud-Flottenverwaltung"
 
-#: includes/class-catalog.php:290
+#: includes/class-catalog.php:295
 msgid "Manage this site from the reportedip.com dashboard: policies, per-site overrides and drift detection."
 msgstr "Verwalte diese Website über das reportedip.com-Dashboard: Richtlinien, Overrides je Website und Abweichungserkennung."
 
-#: includes/class-catalog.php:297
+#: includes/class-catalog.php:302
 msgid "User account control"
 msgstr "Kontrolle über Benutzerkonten"
 
-#: includes/class-catalog.php:298
+#: includes/class-catalog.php:303
 msgid "Block accounts with a message, end their sessions and password resets, review active sessions."
 msgstr "Sperre Konten mit einer Meldung, beende deren Sitzungen, unterbinde Passwort-Zurücksetzungen und prüfe aktive Sitzungen."
 
-#: includes/class-catalog.php:318
+#: includes/class-catalog.php:323
 msgid "Attack Response"
 msgstr "Angriffsreaktion"
 
-#: includes/class-catalog.php:319
+#: includes/class-catalog.php:324
 msgid "What changes while a coordinated attack is running."
 msgstr "Was sich ändert, solange ein koordinierter Angriff läuft."
 
-#: includes/class-catalog.php:323
+#: includes/class-catalog.php:328
 msgid "Adaptive Step-Up"
 msgstr "Adaptive Nachabfrage"
 
-#: includes/class-catalog.php:324
+#: includes/class-catalog.php:329
 msgid "When a user who already passed the second factor is asked for it again."
 msgstr "Wann ein Nutzer, der den zweiten Faktor schon bestanden hat, erneut danach gefragt wird."
 
@@ -6073,6 +6131,12 @@ msgstr "Zeile %1$d: Ungültiges Ablaufdatum \"%2$s\""
 msgid "Line %1$d: Failed to import IP \"%2$s\""
 msgstr "Zeile %1$d: Import der IP \"%2$s\" fehlgeschlagen"
 
+#. translators: 1: plugin name, 2: last four characters of the key, 3: plan name
+#: includes/class-key-origin.php:86
+#, php-format
+msgid "Key taken over from %1$s, ending in %2$s. reportedip.com confirmed the %3$s plan for this key; Hive applies it in Community mode."
+msgstr "Schlüssel übernommen aus %1$s, endet auf %2$s. reportedip.com hat für diesen Schlüssel den Tarif %3$s bestätigt; Hive nutzt ihn im Community-Modus."
+
 #: includes/class-legacy-data.php:233
 msgid "ReportedIP Hive: audit trail"
 msgstr "ReportedIP Hive: Audit-Trail"
@@ -6492,10 +6556,6 @@ msgstr "Ein Seitencache liefert Seiten aus, bevor WordPress die Header setzt. Sc
 msgid "A page cache delivers pages before WordPress adds the headers. Copy the generated web server configuration into nginx or Apache, then they reach every page."
 msgstr "Ein Seitencache liefert Seiten aus, bevor WordPress die Header setzt. Übernimm die erzeugte Webserver-Konfiguration in nginx oder Apache, dann erreichen sie jede Seite."
 
-#: admin/class-community-offer.php:115 includes/class-readiness.php:337
-msgid "Join the community network"
-msgstr "Dem Community-Netzwerk beitreten"
-
 #: includes/class-readiness.php:338
 msgid "Local Shield blocks what it sees itself. With a free Community Access Key the site also refuses addresses the network already knows."
 msgstr "Local Shield sperrt, was es selbst sieht. Mit einem kostenlosen Community Access Key weist die Site auch Adressen ab, die das Netzwerk schon kennt."
@@ -6822,96 +6882,96 @@ msgstr "Ohne ihn kann jede Website deine Bilder und Dateien einbinden und für S
 msgid "Only needed for special browser features such as precise timers. It makes every embedded file from another domain confirm the embedding."
 msgstr "Nur für besondere Browserfunktionen wie genaue Zeitmesser nötig. Er verlangt, dass jede eingebundene Datei einer fremden Domain das Einbinden ausdrücklich erlaubt."
 
-#: includes/class-security-monitor.php:992
+#: includes/class-security-monitor.php:1009
 msgid "Protection failed: an attacker could not be blocked"
 msgstr "Schutz ausgefallen: ein Angreifer konnte nicht gesperrt werden"
 
-#: includes/class-security-monitor.php:996
+#: includes/class-security-monitor.php:1013
 msgid "Problem"
 msgstr "Problem"
 
-#: includes/class-security-monitor.php:996
+#: includes/class-security-monitor.php:1013
 msgid "The block could not be written to the database."
 msgstr "Die Sperre konnte nicht in die Datenbank geschrieben werden."
 
 #. translators: 1: site name, 2: event label
-#: includes/class-security-monitor.php:1437
+#: includes/class-security-monitor.php:1454
 #, php-format
 msgid "[%1$s] Warning: %2$s blocked"
 msgstr "[%1$s] Warnung: %2$s abgewehrt"
 
-#: includes/class-security-monitor.php:1449
+#: includes/class-security-monitor.php:1466
 msgid "Heads-up: a security threshold was reached on your site. ReportedIP Hive has already handled it according to your settings, details below for your records."
 msgstr "Hinweis: Auf deiner Website wurde ein Sicherheitsschwellenwert erreicht. ReportedIP Hive hat dies gemäß deinen Einstellungen bereits bearbeitet, die Details findest du unten für deine Unterlagen."
 
-#: includes/class-security-monitor.php:1456
+#: includes/class-security-monitor.php:1473
 msgid "No action required if this matches your expectations. You can switch to a daily summary under ReportedIP Hive > Protection Settings > Operations > Notifications."
 msgstr "Nichts zu tun, wenn das zu deinen Erwartungen passt. Auf eine tägliche Zusammenfassung umstellen kannst du unter ReportedIP Hive > Schutz-Einstellungen > Betrieb > Benachrichtigungen."
 
-#: includes/class-security-monitor.php:1586
+#: includes/class-security-monitor.php:1603
 msgid "Timeframe"
 msgstr "Zeitraum"
 
 #. translators: %d: minutes
-#: includes/class-security-monitor.php:1589
+#: includes/class-security-monitor.php:1606
 #, php-format
 msgid "%d minutes"
 msgstr "%d Minuten"
 
-#: includes/class-security-monitor.php:1595
+#: includes/class-security-monitor.php:1612
 msgid "Username"
 msgstr "Benutzername"
 
-#: includes/class-security-monitor.php:1611
+#: includes/class-security-monitor.php:1628
 msgid "Action taken"
 msgstr "Durchgeführte Maßnahme"
 
 #. translators: %d: hours
-#: includes/class-security-monitor.php:1615
+#: includes/class-security-monitor.php:1632
 #, php-format
 msgid "IP address has been automatically blocked for %d hours."
 msgstr "Die IP-Adresse wurde automatisch für %d Stunden gesperrt."
 
-#: includes/class-security-monitor.php:1630
+#: includes/class-security-monitor.php:1647
 msgid "Burst suppression"
 msgstr "Burst-Unterdrückung"
 
 #. translators: 1: number of suppressed alerts, 2: number of unique IPs, 3: ISO timestamp
-#: includes/class-security-monitor.php:1635
+#: includes/class-security-monitor.php:1652
 #, php-format
 msgid "%1$d additional alert of this type was suppressed since %3$s (from %2$d distinct IP)."
 msgid_plural "%1$d additional alerts of this type were suppressed since %3$s (from %2$d distinct IPs)."
 msgstr[0] "%1$d weitere Benachrichtigung dieses Typs wurde seit %3$s unterdrückt (von %2$d eindeutigen IP)."
 msgstr[1] "%1$d weitere Benachrichtigungen dieses Typs wurden seit %3$s unterdrückt (von %2$d eindeutigen IPs)."
 
-#: includes/class-security-monitor.php:1649 includes/class-security-monitor.php:1691
+#: includes/class-security-monitor.php:1666 includes/class-security-monitor.php:1708
 msgid "Top offenders:"
 msgstr "Häufigste Verursacher:"
 
-#: includes/class-security-monitor.php:1655
+#: includes/class-security-monitor.php:1672
 msgid "Optional next steps"
 msgstr "Optionale nächste Schritte"
 
-#: includes/class-security-monitor.php:1657
+#: includes/class-security-monitor.php:1674
 msgid "Open the ReportedIP Hive dashboard if you want a full timeline of recent events."
 msgstr "Öffne das ReportedIP Hive Dashboard, wenn du einen vollständigen zeitlichen Verlauf der jüngsten Ereignisse wünschst."
 
-#: includes/class-security-monitor.php:1658
+#: includes/class-security-monitor.php:1675
 msgid "If this IP belongs to a legitimate user (e.g. office router, monitoring service), add it to your whitelist."
 msgstr "Wenn diese IP zu einem legitimen Nutzer gehört (z. B. Büro-Router, Monitoring-Dienst), setze sie auf deine Whitelist."
 
-#: includes/class-security-monitor.php:1659
+#: includes/class-security-monitor.php:1676
 msgid "No further action is needed if the automatic block above matches your expectations."
 msgstr "Es ist keine weitere Aktion erforderlich, wenn die obige automatische Sperre deinen Erwartungen entspricht."
 
 #. translators: %d: hours
-#: includes/class-security-monitor.php:1671
+#: includes/class-security-monitor.php:1688
 #, php-format
 msgid "Action: IP has been automatically blocked for %d hours."
 msgstr "Maßnahme: Die IP wurde automatisch für %d Stunden gesperrt."
 
 #. translators: 1: number of suppressed alerts, 2: number of unique IPs, 3: ISO timestamp
-#: includes/class-security-monitor.php:1680
+#: includes/class-security-monitor.php:1697
 #, php-format
 msgid "Burst suppression: %1$d additional alert of this type was suppressed since %3$s (from %2$d distinct IP)."
 msgid_plural "Burst suppression: %1$d additional alerts of this type were suppressed since %3$s (from %2$d distinct IPs)."
@@ -6919,7 +6979,7 @@ msgstr[0] "Burst-Unterdrückung: %1$d weitere Benachrichtigung dieses Typs wurde
 msgstr[1] "Burst-Unterdrückung: %1$d weitere Benachrichtigungen dieses Typs wurden seit %3$s unterdrückt (von %2$d eindeutigen IPs)."
 
 #. translators: 1: window start datetime, 2: window end time, 3: window length in minutes
-#: includes/class-security-monitor.php:2035
+#: includes/class-security-monitor.php:2052
 #, php-format
 msgid "%1$s to %2$s (%3$d min rolling window)"
 msgstr "%1$s bis %2$s (gleitendes Fenster, %3$d Min.)"
@@ -6957,8 +7017,8 @@ msgid "Form Protection"
 msgstr "Formularschutz"
 
 #: includes/class-settings-registry.php:93
-msgid "Keeps spam bots out of your forms: comments, sign-up, password reset and the forms of Contact Form 7, WPForms, Gravity Forms, Forminator, Formidable Forms, Elementor and Ultimate Member. A visitor sees none of it, and nobody has to read a distorted image."
-msgstr "Hält Spam-Bots aus deinen Formularen fern: Kommentare, Registrierung, Passwort-Reset und die Formulare von Contact Form 7, WPForms, Gravity Forms, Forminator, Formidable Forms, Elementor und Ultimate Member. Besucher merken davon nichts, und niemand muss ein verzerrtes Bild entziffern."
+msgid "Keeps spam bots out of your forms: comments, sign-up, password reset and the forms of Contact Form 7, WPForms, Gravity Forms, Forminator, Formidable Forms, Elementor, Divi, Bricks, Ultimate Member and the EU Order Withdrawal Button. A visitor sees none of it, and nobody has to read a distorted image."
+msgstr "Hält Spam-Bots aus deinen Formularen fern: Kommentare, Registrierung, Passwort-Reset und die Formulare von Contact Form 7, WPForms, Gravity Forms, Forminator, Formidable Forms, Elementor, Divi, Bricks, Ultimate Member und EU Order Withdrawal Button. Besucher merken davon nichts, und niemand muss ein verzerrtes Bild entziffern."
 
 #: includes/class-settings-registry.php:96
 msgid "Hide Login"
@@ -9374,63 +9434,63 @@ msgstr "Deine IP-Adresse wurde aufgrund verdächtiger Aktivitäten gesperrt."
 msgid "Access denied due to IP reputation."
 msgstr "Zugriff aufgrund der IP-Reputation verweigert."
 
-#: reportedip-hive.php:1796 reportedip-hive.php:2136
+#: reportedip-hive.php:1807 reportedip-hive.php:2147
 msgid "Access denied. Your IP address has been blocked due to suspicious activity."
 msgstr "Zugriff verweigert. Deine IP-Adresse wurde aufgrund verdächtiger Aktivitäten gesperrt."
 
-#: reportedip-hive.php:1865 reportedip-hive.php:1918 reportedip-hive.php:1944
+#: reportedip-hive.php:1876 reportedip-hive.php:1929 reportedip-hive.php:1955
 msgid "ReportedIP Hive:"
 msgstr "ReportedIP Hive:"
 
 #. translators: %1$d: number of failed reports, %2$s: link to queue page
-#: reportedip-hive.php:1868
+#: reportedip-hive.php:1879
 #, php-format
 msgid "%1$d API reports failed. %2$s"
 msgstr "%1$d API-Meldungen fehlgeschlagen. %2$s"
 
-#: reportedip-hive.php:1870
+#: reportedip-hive.php:1881
 msgid "View queue"
 msgstr "Warteschlange anzeigen"
 
-#: reportedip-hive.php:1881
+#: reportedip-hive.php:1892
 msgid "Retry all"
 msgstr "Alle erneut versuchen"
 
-#: reportedip-hive.php:1900
+#: reportedip-hive.php:1911
 msgid "ReportedIP Hive, queue critical:"
 msgstr "ReportedIP Hive, Warteschlange kritisch:"
 
 #. translators: %1$d: number of pending reports, %2$s: link to community page, %3$s: link to queue page
-#: reportedip-hive.php:1903
+#: reportedip-hive.php:1914
 #, php-format
 msgid "%1$d reports pending processing. Your API quota may not be sufficient. %2$s or %3$s."
 msgstr "%1$d Meldungen warten auf Verarbeitung. Dein API-Kontingent ist möglicherweise nicht ausreichend. %2$s oder %3$s."
 
-#: reportedip-hive.php:1905
+#: reportedip-hive.php:1916
 msgid "See the quota of your account"
 msgstr "Kontingent deines Kontos ansehen"
 
-#: reportedip-hive.php:1906
+#: reportedip-hive.php:1917
 msgid "Manage queue"
 msgstr "Warteschlange verwalten"
 
 #. translators: %1$d: number of pending reports, %2$s: link to community page
-#: reportedip-hive.php:1921
+#: reportedip-hive.php:1932
 #, php-format
 msgid "%1$d reports pending processing. %2$s"
 msgstr "%1$d Meldungen warten auf Verarbeitung. %2$s"
 
-#: reportedip-hive.php:1923
+#: reportedip-hive.php:1934
 msgid "See the quota of your account."
 msgstr "Kontingent deines Kontos ansehen."
 
 #. translators: %s: link to settings page
-#: reportedip-hive.php:1947
+#: reportedip-hive.php:1958
 #, php-format
 msgid "No API key configured. %s"
 msgstr "Kein API-Schlüssel konfiguriert. %s"
 
-#: reportedip-hive.php:1948
+#: reportedip-hive.php:1959
 msgid "Configure now"
 msgstr "Jetzt konfigurieren"
 
@@ -9899,63 +9959,3 @@ msgstr "Bei deiner nächsten Anmeldung wirst du nach dem zweiten Faktor gefragt.
 #, php-format
 msgid "This page is protected by %1$sReportedIP%2$s, a community initiative for a safer internet."
 msgstr "Diese Seite ist geschützt durch %1$sReportedIP%2$s, eine Initiative für ein sicheres Internet."
-
-#. translators: %s: identifier of the table row (an IP address or a number)
-#: admin/class-api-queue-table.php:99 admin/class-blocked-ips-table.php:93 admin/class-logs-table.php:94 admin/class-waf-exceptions-table.php:104 admin/class-whitelist-table.php:91 admin/class-whitelist-table.php:97
-#, php-format
-msgid "Select %s"
-msgstr "%s auswählen"
-
-#: admin/class-community-offer.php:117
-msgid "Hide this card"
-msgstr "Diese Karte ausblenden"
-
-#: admin/class-community-offer.php:123
-msgid "This site runs in Local Shield and blocks only what it sees itself. In the Community Network it also refuses addresses the network already knows and reports the attacks it blocks, so every member is warned."
-msgstr "Diese Website läuft im Lokalen Schutz und sperrt nur, was sie selbst sieht. Im Community-Netzwerk weist sie auch Adressen ab, die das Netzwerk bereits kennt, und meldet die Angriffe, die sie sperrt, damit jedes Mitglied gewarnt ist."
-
-#: admin/class-community-offer.php:137
-msgid "I agree that this site sends this data to reportedip.com."
-msgstr "Ich bin einverstanden, dass diese Website diese Daten an reportedip.com sendet."
-
-#: admin/class-community-offer.php:183
-msgid "Tick the box to agree before switching. The mode stays Local Shield."
-msgstr "Setze vor dem Wechsel das Häkchen zur Zustimmung. Der Modus bleibt Lokaler Schutz."
-
-#: admin/class-settings-import-export.php:243
-msgid "Settings file (JSON)"
-msgstr "Einstellungsdatei (JSON)"
-
-#: admin/class-community-offer.php:124
-msgid "What the site sends to reportedip.com in Community mode:"
-msgstr "Was die Website im Community-Modus an reportedip.com sendet:"
-
-#: admin/class-community-offer.php:126
-msgid "Reports of the attacks it blocks: IP address, type of attack, number of attempts and the name and address of this site."
-msgstr "Meldungen der Angriffe, die sie sperrt: IP-Adresse, Art des Angriffs, Zahl der Versuche sowie Name und Adresse dieser Website."
-
-#: admin/class-community-offer.php:127
-msgid "Reputation lookups: the IP address of every sign-in attempt and of every submission of a public form."
-msgstr "Reputationsprüfungen: die IP-Adresse jedes Anmeldeversuchs und jeder Übermittlung eines öffentlichen Formulars."
-
-#: admin/class-community-offer.php:128
-msgid "Addresses you add to the whitelist, as feedback to the network."
-msgstr "Adressen, die du auf die Whitelist setzt, als Rückmeldung an das Netzwerk."
-
-#: admin/class-community-offer.php:129
-msgid "With every request, including the key check and the rule download every six hours: the Community Access Key, the address of this site and the versions of Hive and WordPress."
-msgstr "Mit jeder Anfrage, auch bei der Schlüsselprüfung und dem Abruf der Regeln alle sechs Stunden: der Community-Zugangsschlüssel, die Adresse dieser Website und die Versionen von Hive und WordPress."
-
-#: admin/class-community-offer.php:132
-msgid "Never user names, passwords, the content of comments or forms, or full user agents."
-msgstr "Nie Benutzernamen, Passwörter, Inhalte von Kommentaren oder Formularen oder vollständige User-Agents."
-
-#: admin/class-community-offer.php:133
-msgid "Privacy policy of reportedip.com"
-msgstr "Datenschutzerklärung von reportedip.com"
-
-#. translators: 1: plugin name, 2: last four characters of the key, 3: plan name
-#: includes/class-key-origin.php:86
-#, php-format
-msgid "Key taken over from %1$s, ending in %2$s. reportedip.com confirmed the %3$s plan for this key; Hive applies it in Community mode."
-msgstr "Schlüssel übernommen aus %1$s, endet auf %2$s. reportedip.com hat für diesen Schlüssel den Tarif %3$s bestätigt; Hive nutzt ihn im Community-Modus."
