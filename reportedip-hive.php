@@ -4,7 +4,7 @@
  * Plugin URI: https://reportedip.com/products/wordpress-plugin/?rc=hive-plugin
  * Description: Community-powered WordPress security, real-time threat intelligence
  * with 6-layer defense and 4-method 2FA. Be part of the hive.
- * Version: 3.0.12
+ * Version: 3.0.13
  * Author: Patrick Schlesinger, ReportedIP
  * Author URI: https://reportedip.com/?rc=hive-plugin
  * License: GPL-2.0-or-later
@@ -43,7 +43,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'REPORTEDIP_HIVE_VERSION', '3.0.12' );
+define( 'REPORTEDIP_HIVE_VERSION', '3.0.13' );
 define( 'REPORTEDIP_HIVE_API_VERSION', '1' );
 define( 'REPORTEDIP_HIVE_PLUGIN_DIR', plugin_dir_path( __FILE__ ) );
 define( 'REPORTEDIP_HIVE_PLUGIN_URL', plugin_dir_url( __FILE__ ) );
@@ -205,6 +205,8 @@ class ReportedIP_Hive {
 		add_action( 'update_site_option', $flush_score );
 		add_action( 'add_site_option', $flush_score );
 		add_action( 'reportedip_hive_mode_changed', array( 'ReportedIP_Hive_Score', 'flush_cache' ) );
+		add_action( 'activated_plugin', array( 'ReportedIP_Hive_Readiness', 'flush_cache' ), 10, 0 );
+		add_action( 'deactivated_plugin', array( 'ReportedIP_Hive_Readiness', 'flush_cache' ), 10, 0 );
 
 		$on_api_key_change = array( __CLASS__, 'on_api_key_change' );
 		add_action( 'add_option_reportedip_hive_api_key', $on_api_key_change );

@@ -8,39 +8,39 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "POT-Creation-Date: 2026-10-16T09:32:19+00:00\n"
-"PO-Revision-Date: 2026-12-03T11:35:39+00:00\n"
+"PO-Revision-Date: 2026-12-07T21:16:07+00:00\n"
 "Language: fr\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
 "X-Domain: reportedip-hive\n"
 
 #. Plugin Name of the plugin
-#: reportedip-hive.php:3
+#: reportedip-hive.php:5
 msgid "ReportedIP Hive: Firewall, Brute Force Protection, 2FA and Anti-Spam"
 msgstr "ReportedIP Hive : pare-feu, protection contre la force brute, 2FA et anti-spam"
 
 #. Plugin URI of the plugin
-#: reportedip-hive.php:4
+#: reportedip-hive.php:7
 msgid "https://reportedip.com/products/wordpress-plugin/?rc=hive-plugin"
 msgstr "https://reportedip.com/products/wordpress-plugin/?rc=hive-plugin"
 
 #. Description of the plugin
-#: reportedip-hive.php:5
+#: reportedip-hive.php:9
 msgid "Community-powered WordPress security, real-time threat intelligence"
 msgstr "Sécurité WordPress portée par la communauté, renseignement sur les menaces en temps réel"
 
 #. Author of the plugin
-#: reportedip-hive.php:8
+#: reportedip-hive.php:15
 msgid "Patrick Schlesinger, ReportedIP"
 msgstr "Patrick Schlesinger, ReportedIP"
 
 #. Author URI of the plugin
-#: reportedip-hive.php:9
+#: reportedip-hive.php:17
 msgid "https://reportedip.com/?rc=hive-plugin"
 msgstr "https://reportedip.com/?rc=hive-plugin"
 
 #: admin/class-admin-firewall.php:113
-#: admin/class-admin-settings.php:4010
-#: admin/class-admin-settings.php:5729
+#: admin/class-admin-settings.php:4037
+#: admin/class-admin-settings.php:5756
 #: admin/class-two-factor-admin.php:450
 msgid "Save"
 msgstr "Enregistrer"
@@ -158,8 +158,8 @@ msgid "Optional. Limits the exception to this client IP or range, e.g. 203.0.113
 msgstr "Facultatif. Limite l'exception à cette IP client ou à cette plage, par ex. 203.0.113.0/24."
 
 #: admin/class-admin-firewall.php:252
-#: admin/class-admin-settings.php:3675
-#: admin/class-admin-settings.php:3750
+#: admin/class-admin-settings.php:3702
+#: admin/class-admin-settings.php:3777
 #: admin/class-blocked-ips-table.php:52
 #: admin/class-waf-exceptions-table.php:73
 #: admin/class-whitelist-table.php:53
@@ -230,7 +230,7 @@ msgstr "%1$s (%2$s)"
 
 #: admin/class-admin-firewall.php:347
 #: admin/class-admin-firewall.php:642
-#: admin/class-admin-settings.php:5818
+#: admin/class-admin-settings.php:5845
 #: admin/class-protection-page.php:459
 #: admin/class-protection-page.php:460
 #: admin/class-protection-page.php:950
@@ -242,9 +242,9 @@ msgid "Off"
 msgstr "Désactivé"
 
 #: admin/class-admin-firewall.php:349
-#: admin/class-admin-settings.php:2990
-#: admin/class-admin-settings.php:4499
-#: admin/class-admin-settings.php:5816
+#: admin/class-admin-settings.php:3017
+#: admin/class-admin-settings.php:4526
+#: admin/class-admin-settings.php:5843
 #: admin/class-protection-page.php:458
 #: admin/class-protection-page.php:460
 #: admin/class-protection-page.php:1237
@@ -294,7 +294,7 @@ msgstr "Ajoutez une ligne à la configuration de votre serveur. Choisissez l'une
 
 #. translators: %s: absolute path of the queue directory.
 #: admin/class-admin-firewall.php:382
-#: includes/class-readiness.php:833
+#: includes/class-readiness.php:853
 #, php-format
 msgid "The guard cannot write to %s, so blocked requests are stopped but never reach the log, the counters or the escalation ladder. Give the web-server user write access to that directory."
 msgstr "Le garde ne peut pas écrire dans %s : les requêtes bloquées sont stoppées mais n'arrivent jamais dans le journal, les compteurs ni les paliers de blocage. Donnez à l'utilisateur du serveur web un accès en écriture à ce dossier."
@@ -557,7 +557,7 @@ msgid "Last sync:"
 msgstr "Dernière synchronisation :"
 
 #: admin/class-admin-firewall.php:713
-#: admin/class-admin-settings.php:4482
+#: admin/class-admin-settings.php:4509
 msgid "never (baseline only)"
 msgstr "jamais (base seule)"
 
@@ -577,142 +577,150 @@ msgstr "Groupe d’options manquant."
 msgid "Settings saved."
 msgstr "Réglages enregistrés."
 
-#: admin/class-admin-settings.php:375
-#: admin/class-dashboard-next-steps.php:293
+#: admin/class-admin-settings.php:365
+msgid "Malware Scanner"
+msgstr "Scanner de malwares"
+
+#: admin/class-admin-settings.php:368
+msgid "Add the Malware Scanner"
+msgstr "Ajouter le scanner de malwares"
+
+#: admin/class-admin-settings.php:402
+#: admin/class-dashboard-next-steps.php:309
 msgid "Open the Community & Key page"
 msgstr "Ouvrir la page Community & clé"
 
-#: admin/class-admin-settings.php:571
+#: admin/class-admin-settings.php:598
 msgid "Community only"
 msgstr "Community uniquement"
 
-#: admin/class-admin-settings.php:572
+#: admin/class-admin-settings.php:599
 msgid "Mode required"
 msgstr "Mode requis"
 
-#: admin/class-admin-settings.php:625
+#: admin/class-admin-settings.php:652
 #: admin/class-quickstart.php:459
 #: includes/class-mode-manager.php:592
 msgid "Local Shield"
 msgstr "Local Shield"
 
-#: admin/class-admin-settings.php:626
+#: admin/class-admin-settings.php:653
 msgid "Standalone protection without API connection. Perfect for privacy-focused sites."
 msgstr "Protection autonome sans connexion à l’API. Idéale pour les sites soucieux de la confidentialité."
 
-#: admin/class-admin-settings.php:628
+#: admin/class-admin-settings.php:655
 msgid "Works offline"
 msgstr "Fonctionne hors ligne"
 
-#: admin/class-admin-settings.php:629
+#: admin/class-admin-settings.php:656
 msgid "No account required"
 msgstr "Aucun compte requis"
 
-#: admin/class-admin-settings.php:630
+#: admin/class-admin-settings.php:657
 msgid "Local blocking only"
 msgstr "Blocage local uniquement"
 
-#: admin/class-admin-settings.php:650
+#: admin/class-admin-settings.php:677
 #: admin/class-quickstart.php:454
 #: includes/class-mode-manager.php:602
 msgid "Community Network"
 msgstr "Community Network"
 
-#: admin/class-admin-settings.php:651
+#: admin/class-admin-settings.php:678
 msgid "Join thousands of sites sharing threat intelligence. Collective protection powered by community."
 msgstr "Rejoignez des milliers de sites qui partagent leurs données sur les menaces. Une protection collective portée par la communauté."
 
-#: admin/class-admin-settings.php:653
+#: admin/class-admin-settings.php:680
 msgid "Real-time threat data"
 msgstr "Données sur les menaces en temps réel"
 
-#: admin/class-admin-settings.php:654
+#: admin/class-admin-settings.php:681
 msgid "Community blocklists"
 msgstr "Listes de blocage de la communauté"
 
-#: admin/class-admin-settings.php:655
+#: admin/class-admin-settings.php:682
 msgid "GDPR compliant"
 msgstr "Conforme au RGPD"
 
-#: admin/class-admin-settings.php:688
+#: admin/class-admin-settings.php:715
 msgid "Success rate (recent)"
 msgstr "Taux de réussite (récent)"
 
-#: admin/class-admin-settings.php:689
+#: admin/class-admin-settings.php:716
 msgid "Success rate"
 msgstr "Taux de réussite"
 
-#: admin/class-admin-settings.php:693
+#: admin/class-admin-settings.php:720
 msgid "Degraded"
 msgstr "Dégradé"
 
-#: admin/class-admin-settings.php:694
+#: admin/class-admin-settings.php:721
 msgid "Healthy"
 msgstr "Opérationnel"
 
-#: admin/class-admin-settings.php:698
+#: admin/class-admin-settings.php:725
 msgid "manual override"
 msgstr "forçage manuel"
 
 #. translators: %s: tier slug.
-#: admin/class-admin-settings.php:701
+#: admin/class-admin-settings.php:728
 #, php-format
 msgid "auto · %s tier"
 msgstr "auto · offre %s"
 
-#: admin/class-admin-settings.php:706
+#: admin/class-admin-settings.php:733
 msgid "This hour: reputation"
 msgstr "Cette heure : réputation"
 
-#: admin/class-admin-settings.php:707
+#: admin/class-admin-settings.php:734
 msgid "This hour: submission"
 msgstr "Cette heure : envoi"
 
-#: admin/class-admin-settings.php:708
+#: admin/class-admin-settings.php:735
 msgid "This hour: meta"
 msgstr "Cette heure : méta"
 
-#: admin/class-admin-settings.php:715
+#: admin/class-admin-settings.php:742
 msgid "API call usage"
 msgstr "Utilisation des appels API"
 
-#: admin/class-admin-settings.php:732
+#: admin/class-admin-settings.php:759
 msgid "Total API calls"
 msgstr "Total des appels API"
 
-#: admin/class-admin-settings.php:750
+#: admin/class-admin-settings.php:777
 msgid "Avg response"
 msgstr "Réponse moy."
 
-#: admin/class-admin-settings.php:775
+#: admin/class-admin-settings.php:802
 msgid "Reset API statistics"
 msgstr "Réinitialiser les statistiques API"
 
-#: admin/class-admin-settings.php:863
+#: admin/class-admin-settings.php:890
 msgid "News from reportedip.com"
 msgstr "Actualités de reportedip.com"
 
-#: admin/class-admin-settings.php:865
+#: admin/class-admin-settings.php:892
 msgid "All news"
 msgstr "Toutes les actualités"
 
-#: admin/class-admin-settings.php:883
+#: admin/class-admin-settings.php:910
 msgid "Read the article"
 msgstr "Lire l’article"
 
-#: admin/class-admin-settings.php:906
+#: admin/class-admin-settings.php:933
 msgid "Top Attackers (30 days)"
 msgstr "Principaux attaquants (30 jours)"
 
-#: admin/class-admin-settings.php:909
+#: admin/class-admin-settings.php:936
 msgid "Manage Blocks"
 msgstr "Gérer les blocages"
 
-#: admin/class-admin-settings.php:919
+#: admin/class-admin-settings.php:946
 msgid "No attacker activity recorded in the last 30 days."
 msgstr "Aucune activité d’attaquant enregistrée ces 30 derniers jours."
 
-#: admin/class-admin-settings.php:925
+#: admin/class-admin-settings.php:952
 #: admin/class-api-queue-table.php:51
 #: admin/class-blocked-ips-table.php:51
 #: admin/class-logs-table.php:53
@@ -720,20 +728,20 @@ msgstr "Aucune activité d’attaquant enregistrée ces 30 derniers jours."
 msgid "IP Address"
 msgstr "Adresse IP"
 
-#: admin/class-admin-settings.php:926
-#: reportedip-hive.php:1282
+#: admin/class-admin-settings.php:953
+#: reportedip-hive.php:1284
 msgid "Attacks"
 msgstr "Attaques"
 
-#: admin/class-admin-settings.php:927
+#: admin/class-admin-settings.php:954
 msgid "Last Seen"
 msgstr "Dernière apparition"
 
-#: admin/class-admin-settings.php:928
-#: admin/class-admin-settings.php:1572
-#: admin/class-admin-settings.php:1573
-#: admin/class-admin-settings.php:1620
-#: admin/class-admin-settings.php:4235
+#: admin/class-admin-settings.php:955
+#: admin/class-admin-settings.php:1599
+#: admin/class-admin-settings.php:1600
+#: admin/class-admin-settings.php:1647
+#: admin/class-admin-settings.php:4262
 #: admin/class-api-queue-table.php:53
 #: admin/class-api-queue-table.php:439
 #: includes/class-two-factor-dashboard.php:125
@@ -741,8 +749,8 @@ msgstr "Dernière apparition"
 msgid "Status"
 msgstr "État"
 
-#: admin/class-admin-settings.php:929
-#: admin/class-admin-settings.php:4144
+#: admin/class-admin-settings.php:956
+#: admin/class-admin-settings.php:4171
 #: admin/class-api-queue-table.php:59
 #: admin/class-blocked-ips-table.php:56
 #: admin/class-logs-table.php:56
@@ -753,217 +761,217 @@ msgid "Actions"
 msgstr "Actions"
 
 #. translators: %s = human-readable time difference, e.g. "3 hours".
-#: admin/class-admin-settings.php:940
-#: admin/class-admin-settings.php:3234
+#: admin/class-admin-settings.php:967
+#: admin/class-admin-settings.php:3261
 #: admin/class-api-queue-table.php:266
 #, php-format
 msgid "%s ago"
 msgstr "il y a %s"
 
-#: admin/class-admin-settings.php:945
-#: admin/class-admin-settings.php:3340
-#: admin/class-admin-settings.php:3493
-#: admin/class-admin-settings.php:4450
+#: admin/class-admin-settings.php:972
+#: admin/class-admin-settings.php:3367
+#: admin/class-admin-settings.php:3520
+#: admin/class-admin-settings.php:4477
 #: includes/class-account-block.php:148
-#: reportedip-hive.php:1133
+#: reportedip-hive.php:1135
 msgid "Blocked"
 msgstr "Bloqué"
 
-#: admin/class-admin-settings.php:947
+#: admin/class-admin-settings.php:974
 msgid "Monitored"
 msgstr "Surveillé"
 
-#: admin/class-admin-settings.php:952
+#: admin/class-admin-settings.php:979
 #: admin/class-blocked-ips-table.php:77
 #: admin/class-blocked-ips-table.php:154
 msgid "Unblock"
 msgstr "Débloquer"
 
-#: admin/class-admin-settings.php:954
+#: admin/class-admin-settings.php:981
 #: admin/class-protection-page.php:952
 msgid "Block"
 msgstr "Bloquer"
 
-#: admin/class-admin-settings.php:1005
+#: admin/class-admin-settings.php:1032
 msgid "Reputation"
 msgstr "Réputation"
 
-#: admin/class-admin-settings.php:1007
+#: admin/class-admin-settings.php:1034
 msgid "Whether the address this site connects from is in the community database."
 msgstr "Indique si l’adresse depuis laquelle ce site se connecte figure dans la base de données de la communauté."
 
-#: admin/class-admin-settings.php:1032
+#: admin/class-admin-settings.php:1059
 msgid "Listed"
 msgstr "Répertoriée"
 
-#: admin/class-admin-settings.php:1032
+#: admin/class-admin-settings.php:1059
 msgid "Not listed"
 msgstr "Non répertoriée"
 
 #. translators: %s: IP address
-#: admin/class-admin-settings.php:1036
+#: admin/class-admin-settings.php:1063
 #, php-format
 msgid "Reputation of %s"
 msgstr "Réputation de %s"
 
 #. translators: 1: number of reports, 2: confidence score
-#: admin/class-admin-settings.php:1047
+#: admin/class-admin-settings.php:1074
 #, php-format
 msgid "The address this site connects from is in the community database: %1$s report, confidence %2$s. Check it on reportedip.com under Tools."
 msgid_plural "The address this site connects from is in the community database: %1$s reports, confidence %2$s. Check it on reportedip.com under Tools."
 msgstr[0] "L’adresse depuis laquelle ce site se connecte figure dans la base de données de la communauté : %1$s signalement, indice de confiance %2$s. Vérifiez-la sur reportedip.com dans les Outils."
 msgstr[1] "L’adresse depuis laquelle ce site se connecte figure dans la base de données de la communauté : %1$s signalements, indice de confiance %2$s. Vérifiez-la sur reportedip.com dans les Outils."
 
-#: admin/class-admin-settings.php:1054
+#: admin/class-admin-settings.php:1081
 msgid "Open Tools"
 msgstr "Ouvrir les Outils"
 
-#: admin/class-admin-settings.php:1057
+#: admin/class-admin-settings.php:1084
 msgid "No community member has reported this address."
 msgstr "Aucun membre de la communauté n’a signalé cette adresse."
 
-#: admin/class-admin-settings.php:1083
-#: admin/class-admin-settings.php:1141
+#: admin/class-admin-settings.php:1110
+#: admin/class-admin-settings.php:1168
 msgid "Licensed domains"
 msgstr "Domaines sous licence"
 
-#: admin/class-admin-settings.php:1126
+#: admin/class-admin-settings.php:1153
 msgid "unlimited"
 msgstr "illimité"
 
-#: admin/class-admin-settings.php:1154
+#: admin/class-admin-settings.php:1181
 msgid "More domains in use than your plan includes, manage them in your reportedip.com dashboard."
 msgstr "Plus de domaines utilisés que votre offre n’en comprend. Gérez-les dans votre tableau de bord reportedip.com."
 
 #. translators: 1: opening link tag to reportedip.com, 2: closing link tag
-#: admin/class-admin-settings.php:1185
+#: admin/class-admin-settings.php:1212
 #, php-format
 msgid "This site is secured by ReportedIP Hive: part of the %1$sreportedip.com%2$s community network. Attacks detected here help protect thousands of other WordPress sites, and their reports help protect this one."
 msgstr "Ce site est protégé par ReportedIP Hive, membre du réseau communautaire %1$sreportedip.com%2$s. Les attaques détectées ici aident à protéger des milliers d’autres sites WordPress, et leurs signalements protègent celui-ci."
 
 #. translators: 1: opening link tag to reportedip.com, 2: closing link tag
-#: admin/class-admin-settings.php:1192
+#: admin/class-admin-settings.php:1219
 #, php-format
 msgid "This site is secured by ReportedIP Hive in Local Shield mode: it works on its own and shares nothing. Joining the %1$sreportedip.com%2$s community network adds the reports of thousands of other WordPress sites."
 msgstr "Ce site est protégé par ReportedIP Hive en mode Local Shield : il fonctionne de manière autonome et ne partage rien. Rejoindre le réseau communautaire %1$sreportedip.com%2$s ajoute les signalements de milliers d’autres sites WordPress."
 
-#: admin/class-admin-settings.php:1200
+#: admin/class-admin-settings.php:1227
 msgid "About the community network"
 msgstr "À propos du réseau communautaire"
 
-#: admin/class-admin-settings.php:1202
+#: admin/class-admin-settings.php:1229
 msgid "FAQ"
 msgstr "FAQ"
 
-#: admin/class-admin-settings.php:1204
+#: admin/class-admin-settings.php:1231
 msgid "Contact"
 msgstr "Contact"
 
-#: admin/class-admin-settings.php:1220
+#: admin/class-admin-settings.php:1247
 #: admin/class-quickstart.php:600
 #: includes/class-two-factor-dashboard.php:201
 #: templates/two-factor-onboarding.php:498
 msgid "Security Focused"
 msgstr "Security Focused"
 
-#: admin/class-admin-settings.php:1224
+#: admin/class-admin-settings.php:1251
 #: admin/class-quickstart.php:604
 #: includes/class-two-factor-dashboard.php:205
 #: templates/two-factor-onboarding.php:502
 msgid "GDPR Compliant"
 msgstr "GDPR Compliant"
 
-#: admin/class-admin-settings.php:1228
+#: admin/class-admin-settings.php:1255
 #: admin/class-quickstart.php:608
 #: includes/class-two-factor-dashboard.php:209
 #: templates/two-factor-onboarding.php:506
 msgid "Made in Germany"
 msgstr "Made in Germany"
 
-#: admin/class-admin-settings.php:1243
+#: admin/class-admin-settings.php:1270
 #: admin/class-community-offer.php:157
-#: admin/class-dashboard-next-steps.php:519
+#: admin/class-dashboard-next-steps.php:560
 #: admin/class-protection-page.php:1843
 #: admin/class-protection-page.php:1904
 #: admin/class-protection-page.php:1967
-#: includes/class-readiness.php:720
+#: includes/class-readiness.php:740
 #: includes/class-two-factor-recommend.php:354
 #: includes/class-two-factor-recommend.php:381
 msgid "Permission denied."
 msgstr "Autorisation refusée."
 
-#: admin/class-admin-settings.php:1275
+#: admin/class-admin-settings.php:1302
 msgid "Support bundle"
 msgstr "Dossier de support"
 
-#: admin/class-admin-settings.php:1277
+#: admin/class-admin-settings.php:1304
 msgid "One JSON file with what a support check needs: versions, the protection settings that differ from the defaults, health, the report queue, the events of the chosen period and the active blocks. It carries no access key, no passwords, no user names and no mail addresses. Addresses are cut to their network unless you tick the box."
 msgstr "Un fichier JSON avec ce dont le support a besoin : versions, réglages de protection différents des valeurs par défaut, état de santé, file des signalements, événements de la période choisie et blocages actifs. Il ne contient ni clé d’accès, ni mot de passe, ni identifiant, ni adresse e-mail. Les adresses IP sont réduites à leur réseau, sauf si vous cochez la case."
 
-#: admin/class-admin-settings.php:1281
+#: admin/class-admin-settings.php:1308
 msgid "Period"
 msgstr "Période"
 
 #. translators: %d: number of days
-#: admin/class-admin-settings.php:1287
+#: admin/class-admin-settings.php:1314
 #, php-format
 msgid "Last %d day"
 msgid_plural "Last %d days"
 msgstr[0] "Dernier %d jour"
 msgstr[1] "%d derniers jours"
 
-#: admin/class-admin-settings.php:1292
+#: admin/class-admin-settings.php:1319
 msgid "Include full IP addresses"
 msgstr "Inclure les adresses IP complètes"
 
-#: admin/class-admin-settings.php:1293
+#: admin/class-admin-settings.php:1320
 msgid "Download support bundle"
 msgstr "Télécharger le dossier de support"
 
 #. translators: 1: IP address, 2: number of reports, 3: confidence score
-#: admin/class-admin-settings.php:1324
+#: admin/class-admin-settings.php:1351
 #, php-format
 msgid "Other members of the community have reported %1$s, the address this site connects from: %2$s report, confidence %3$s. A listed address can be refused by other sites and by mail servers. Check the address and the report behind it on reportedip.com under Tools, then clear the cause on this server."
 msgid_plural "Other members of the community have reported %1$s, the address this site connects from: %2$s reports, confidence %3$s. A listed address can be refused by other sites and by mail servers. Check the address and the reports behind it on reportedip.com under Tools, then clear the cause on this server."
 msgstr[0] "D’autres membres de la communauté ont signalé %1$s, l’adresse depuis laquelle ce site se connecte : %2$s signalement, indice de confiance %3$s. Une adresse listée peut être refusée par d’autres sites et par les serveurs de messagerie. Vérifiez l’adresse et le signalement associé sur reportedip.com dans les Outils, puis corrigez la cause sur ce serveur."
 msgstr[1] "D’autres membres de la communauté ont signalé %1$s, l’adresse depuis laquelle ce site se connecte : %2$s signalements, indice de confiance %3$s. Une adresse listée peut être refusée par d’autres sites et par les serveurs de messagerie. Vérifiez l’adresse et les signalements associés sur reportedip.com dans les Outils, puis corrigez la cause sur ce serveur."
 
-#: admin/class-admin-settings.php:1334
+#: admin/class-admin-settings.php:1361
 msgid "Check the address"
 msgstr "Vérifier l’adresse"
 
-#: admin/class-admin-settings.php:1339
+#: admin/class-admin-settings.php:1366
 msgid "The address of this site is listed in the community database"
 msgstr "L’adresse de ce site figure dans la base de données de la communauté"
 
-#: admin/class-admin-settings.php:1376
+#: admin/class-admin-settings.php:1403
 msgid "ReportedIP Hive, domain limit:"
 msgstr "ReportedIP Hive, limite de domaines :"
 
 #. translators: 1: domains in use, 2: domain limit of the account, 3: link to the reportedip.com dashboard
-#: admin/class-admin-settings.php:1379
+#: admin/class-admin-settings.php:1406
 #, php-format
 msgid "Your Community Access Key is used on %1$d domains, but your account includes %2$d. See your account in the %3$s."
 msgstr "Votre Community Access Key est utilisée sur %1$d domaines, mais votre compte en comprend %2$d. Consultez votre compte dans le %3$s."
 
-#: admin/class-admin-settings.php:1382
+#: admin/class-admin-settings.php:1409
 msgid "reportedip.com dashboard"
 msgstr "tableau de bord reportedip.com"
 
-#: admin/class-admin-settings.php:1407
+#: admin/class-admin-settings.php:1434
 msgid "Community threat-check rate-limited."
 msgstr "Vérification communautaire des menaces limitée en débit."
 
-#: admin/class-admin-settings.php:1408
+#: admin/class-admin-settings.php:1435
 msgid "The local firewall (sensors, blocks, logs, queue) remains fully active. Reputation lookups for new IPs and outgoing report submissions are paused until the hourly counter resets."
 msgstr "Le pare-feu local (capteurs, blocages, journaux, file d’attente) reste entièrement actif. Les vérifications de réputation des nouvelles IP et l’envoi des signalements sont suspendus jusqu’à la réinitialisation du compteur horaire."
 
-#: admin/class-admin-settings.php:1410
+#: admin/class-admin-settings.php:1437
 msgid "The limits of your account are listed on reportedip.com."
 msgstr "Les limites de votre compte sont indiquées sur reportedip.com."
 
 #. translators: %d: number of open readiness issues.
-#: admin/class-admin-settings.php:1476
+#: admin/class-admin-settings.php:1503
 #: admin/class-dashboard-widget.php:180
 #, php-format
 msgid "%d readiness issue needs attention"
@@ -971,712 +979,712 @@ msgid_plural "%d readiness issues need attention"
 msgstr[0] "%d point de contrôle demande votre attention"
 msgstr[1] "%d points de contrôle demandent votre attention"
 
-#: admin/class-admin-settings.php:1486
+#: admin/class-admin-settings.php:1513
 msgid "Open System Status"
 msgstr "Ouvrir l’état du système"
 
-#: admin/class-admin-settings.php:1532
-#: admin/class-admin-settings.php:1533
-#: admin/class-admin-settings.php:1561
-#: admin/class-admin-settings.php:1562
+#: admin/class-admin-settings.php:1559
+#: admin/class-admin-settings.php:1560
+#: admin/class-admin-settings.php:1588
+#: admin/class-admin-settings.php:1589
 msgid "ReportedIP Hive"
 msgstr "ReportedIP Hive"
 
-#: admin/class-admin-settings.php:1540
-#: admin/class-admin-settings.php:3016
+#: admin/class-admin-settings.php:1567
+#: admin/class-admin-settings.php:3043
 msgid "Dashboard"
 msgstr "Tableau de bord"
 
-#: admin/class-admin-settings.php:1541
-#: admin/class-admin-settings.php:3425
-#: admin/class-admin-settings.php:3439
-#: includes/class-readiness.php:1194
+#: admin/class-admin-settings.php:1568
+#: admin/class-admin-settings.php:3452
+#: admin/class-admin-settings.php:3466
+#: includes/class-readiness.php:1214
 msgid "Activity"
 msgstr "Activité"
 
-#: admin/class-admin-settings.php:1542
+#: admin/class-admin-settings.php:1569
 #: admin/class-protection-page.php:1716
-#: includes/class-readiness.php:1190
+#: includes/class-readiness.php:1210
 msgid "Protection Settings"
 msgstr "Réglages de protection"
 
-#: admin/class-admin-settings.php:1543
+#: admin/class-admin-settings.php:1570
 #: admin/class-tools-page.php:50
-#: includes/class-readiness.php:1191
+#: includes/class-readiness.php:1211
 msgid "Server & Maintenance"
 msgstr "Serveur & maintenance"
 
-#: admin/class-admin-settings.php:1544
-#: admin/class-admin-settings.php:4923
-#: includes/class-readiness.php:1193
+#: admin/class-admin-settings.php:1571
+#: admin/class-admin-settings.php:4950
+#: includes/class-readiness.php:1213
 msgid "Community & Key"
 msgstr "Community & clé"
 
-#: admin/class-admin-settings.php:1545
-#: admin/class-admin-settings.php:4375
-#: includes/class-readiness.php:1192
+#: admin/class-admin-settings.php:1572
+#: admin/class-admin-settings.php:4402
+#: includes/class-readiness.php:1212
 msgid "System Status"
 msgstr "État du système"
 
-#: admin/class-admin-settings.php:1581
+#: admin/class-admin-settings.php:1608
 msgid "Logs (this site)"
 msgstr "Journaux (ce site)"
 
-#: admin/class-admin-settings.php:1582
+#: admin/class-admin-settings.php:1609
 msgid "Logs"
 msgstr "Journaux"
 
-#: admin/class-admin-settings.php:1590
-#: admin/class-admin-settings.php:1591
-#: admin/class-admin-settings.php:1783
+#: admin/class-admin-settings.php:1617
+#: admin/class-admin-settings.php:1618
+#: admin/class-admin-settings.php:1810
 msgid "2FA Site Settings"
 msgstr "Réglages 2FA du site"
 
-#: admin/class-admin-settings.php:1614
-#: admin/class-admin-settings.php:1707
-#: admin/class-admin-settings.php:1773
+#: admin/class-admin-settings.php:1641
+#: admin/class-admin-settings.php:1734
+#: admin/class-admin-settings.php:1800
 msgid "You do not have permission to view this page."
 msgstr "Vous n’avez pas l’autorisation d’afficher cette page."
 
-#: admin/class-admin-settings.php:1621
+#: admin/class-admin-settings.php:1648
 msgid "Site security overview"
 msgstr "Aperçu de la sécurité du site"
 
-#: admin/class-admin-settings.php:1633
+#: admin/class-admin-settings.php:1660
 msgid "Events (24h)"
 msgstr "Événements (24 h)"
 
-#: admin/class-admin-settings.php:1642
+#: admin/class-admin-settings.php:1669
 msgid "Failed logins (24h)"
 msgstr "Échecs de connexion (24 h)"
 
-#: admin/class-admin-settings.php:1651
+#: admin/class-admin-settings.php:1678
 msgid "Active IP blocks (network-wide)"
 msgstr "Blocages IP actifs (tout le réseau)"
 
-#: admin/class-admin-settings.php:1660
+#: admin/class-admin-settings.php:1687
 msgid "Whitelisted IPs (network-wide)"
 msgstr "IP en liste blanche (tout le réseau)"
 
-#: admin/class-admin-settings.php:1666
+#: admin/class-admin-settings.php:1693
 msgid "Recent activity on this site"
 msgstr "Activité récente sur ce site"
 
-#: admin/class-admin-settings.php:1669
-#: admin/class-admin-settings.php:1736
+#: admin/class-admin-settings.php:1696
+#: admin/class-admin-settings.php:1763
 msgid "No events recorded yet."
 msgstr "Aucun événement enregistré pour l’instant."
 
-#: admin/class-admin-settings.php:1674
-#: admin/class-admin-settings.php:1741
+#: admin/class-admin-settings.php:1701
+#: admin/class-admin-settings.php:1768
 msgid "When"
 msgstr "Quand"
 
-#: admin/class-admin-settings.php:1675
-#: admin/class-admin-settings.php:1742
+#: admin/class-admin-settings.php:1702
+#: admin/class-admin-settings.php:1769
 #: includes/class-legacy-data.php:241
 #: includes/class-security-monitor.php:1012
 #: includes/class-security-monitor.php:1593
-#: reportedip-hive.php:1146
+#: reportedip-hive.php:1148
 msgid "Event"
 msgstr "Événement"
 
-#: admin/class-admin-settings.php:1676
-#: admin/class-admin-settings.php:1743
+#: admin/class-admin-settings.php:1703
+#: admin/class-admin-settings.php:1770
 #: admin/class-waf-exceptions-table.php:72
 msgid "IP"
 msgstr "IP"
 
-#: admin/class-admin-settings.php:1677
-#: admin/class-admin-settings.php:1744
-#: admin/class-admin-settings.php:4141
+#: admin/class-admin-settings.php:1704
+#: admin/class-admin-settings.php:1771
+#: admin/class-admin-settings.php:4168
 #: admin/class-logs-table.php:54
 #: admin/class-logs-table.php:452
-#: reportedip-hive.php:1147
+#: reportedip-hive.php:1149
 msgid "Severity"
 msgstr "Gravité"
 
-#: admin/class-admin-settings.php:1692
+#: admin/class-admin-settings.php:1719
 msgid "View all logs for this site"
 msgstr "Voir tous les journaux de ce site"
 
-#: admin/class-admin-settings.php:1727
+#: admin/class-admin-settings.php:1754
 msgid "Security Logs"
 msgstr "Journaux de sécurité"
 
-#: admin/class-admin-settings.php:1728
+#: admin/class-admin-settings.php:1755
 msgid "Showing security events recorded for this site only"
 msgstr "Événements de sécurité enregistrés pour ce site uniquement"
 
-#: admin/class-admin-settings.php:1784
+#: admin/class-admin-settings.php:1811
 msgid "Per-site two-factor overrides"
 msgstr "Réglages 2FA propres au site"
 
-#: admin/class-admin-settings.php:1790
+#: admin/class-admin-settings.php:1817
 msgid "Saved."
 msgstr "Enregistré."
 
-#: admin/class-admin-settings.php:1790
+#: admin/class-admin-settings.php:1817
 msgid "Site overrides updated."
 msgstr "Réglages du site mis à jour."
 
-#: admin/class-admin-settings.php:1810
+#: admin/class-admin-settings.php:1837
 msgid "2FA enforcement, role overrides for this site"
 msgstr "Obligation 2FA, rôles supplémentaires pour ce site"
 
-#: admin/class-admin-settings.php:1813
+#: admin/class-admin-settings.php:1840
 msgid "The Super Admin enforces 2FA on certain roles network-wide. You can add roles on top of that list for this site only, but you cannot remove network-required roles here."
 msgstr "Le super administrateur impose la 2FA à certains rôles sur tout le réseau. Vous pouvez ajouter des rôles à cette liste pour ce site uniquement, mais vous ne pouvez pas retirer ici les rôles imposés par le réseau."
 
-#: admin/class-admin-settings.php:1817
+#: admin/class-admin-settings.php:1844
 msgid "Network-required roles (always enforced on this site)"
 msgstr "Rôles imposés par le réseau (toujours appliqués sur ce site)"
 
-#: admin/class-admin-settings.php:1819
+#: admin/class-admin-settings.php:1846
 msgid "The Super Admin has not enforced 2FA on any role network-wide."
 msgstr "Le super administrateur n’a imposé la 2FA à aucun rôle sur le réseau."
 
-#: admin/class-admin-settings.php:1824
+#: admin/class-admin-settings.php:1851
 msgid "network"
 msgstr "réseau"
 
-#: admin/class-admin-settings.php:1835
+#: admin/class-admin-settings.php:1862
 msgid "Additional roles to enforce on THIS site"
 msgstr "Rôles supplémentaires à imposer sur CE site"
 
-#: admin/class-admin-settings.php:1838
+#: admin/class-admin-settings.php:1865
 msgid "Pick roles that should require 2FA on this sub-site in addition to the network-required ones above. Network-required roles stay enforced regardless of the boxes here."
 msgstr "Choisissez les rôles qui doivent utiliser la 2FA sur ce sous-site en plus des rôles imposés par le réseau ci-dessus. Les rôles imposés par le réseau restent obligatoires, quelles que soient les cases cochées ici."
 
-#: admin/class-admin-settings.php:1857
+#: admin/class-admin-settings.php:1884
 msgid "enforced by network"
 msgstr "imposé par le réseau"
 
-#: admin/class-admin-settings.php:1878
+#: admin/class-admin-settings.php:1905
 msgid "Save site overrides"
 msgstr "Enregistrer les réglages du site"
 
-#: admin/class-admin-settings.php:1917
+#: admin/class-admin-settings.php:1944
 msgid "Site view"
 msgstr "Vue du site"
 
-#: admin/class-admin-settings.php:1919
+#: admin/class-admin-settings.php:1946
 msgid "Open Network Admin"
 msgstr "Ouvrir l’admin du réseau"
 
-#: admin/class-admin-settings.php:2015
+#: admin/class-admin-settings.php:2042
 msgid "Centrally managed:"
 msgstr "Gestion centralisée :"
 
-#: admin/class-admin-settings.php:2016
+#: admin/class-admin-settings.php:2043
 msgid "this site is part of a managed ReportedIP Hive network. For Whitelist or mode changes, contact your Network Admin."
 msgstr "ce site fait partie d’un réseau ReportedIP Hive géré. Pour modifier la liste blanche (Whitelist) ou le mode, contactez l’admin de votre réseau."
 
-#: admin/class-admin-settings.php:2036
+#: admin/class-admin-settings.php:2063
 msgid "Security check failed. Please reload and try again."
 msgstr "La vérification de sécurité a échoué. Rechargez la page et réessayez."
 
-#: admin/class-admin-settings.php:2734
+#: admin/class-admin-settings.php:2761
 msgid "API key must be between 32 and 64 characters."
 msgstr "La clé API doit comporter entre 32 et 64 caractères."
 
-#: admin/class-admin-settings.php:2744
+#: admin/class-admin-settings.php:2771
 msgid "API key must contain only alphanumeric characters."
 msgstr "La clé API ne doit contenir que des caractères alphanumériques."
 
-#: admin/class-admin-settings.php:2767
+#: admin/class-admin-settings.php:2794
 msgid "API endpoint must be a valid URL."
 msgstr "Le point de terminaison de l’API doit être une URL valide."
 
-#: admin/class-admin-settings.php:2777
+#: admin/class-admin-settings.php:2804
 msgid "API endpoint must use HTTPS for security."
 msgstr "Le point de terminaison de l’API doit utiliser HTTPS pour des raisons de sécurité."
 
 #. translators: %d: number of rejected lines.
-#: admin/class-admin-settings.php:2843
+#: admin/class-admin-settings.php:2870
 #, php-format
 msgid "%d trusted-proxy entries were not a valid IP address or CIDR range and were removed."
 msgstr "%d entrées de proxy de confiance n’étaient ni une adresse IP valide ni une plage CIDR et ont été supprimées."
 
-#: admin/class-admin-settings.php:2876
+#: admin/class-admin-settings.php:2903
 msgid "Detection Score"
 msgstr "Score de détection"
 
-#: admin/class-admin-settings.php:2877
+#: admin/class-admin-settings.php:2904
 msgid "Detection sensors"
 msgstr "Capteurs de détection"
 
-#: admin/class-admin-settings.php:2882
+#: admin/class-admin-settings.php:2909
 msgid "Hardening Score"
 msgstr "Score de renforcement"
 
-#: admin/class-admin-settings.php:2883
+#: admin/class-admin-settings.php:2910
 msgid "Hardening features"
 msgstr "Fonctions de renforcement"
 
-#: admin/class-admin-settings.php:2888
+#: admin/class-admin-settings.php:2915
 msgid "A low hardening score is normal right after setup. It rises with each hardening step you switch on; the protection against attacks is already active."
 msgstr "Un score de renforcement faible est normal juste après la configuration. Il augmente à chaque étape de renforcement que vous activez ; la protection contre les attaques est déjà active."
 
-#: admin/class-admin-settings.php:2892
+#: admin/class-admin-settings.php:2919
 msgid "Check from outside:"
 msgstr "Vérifier depuis l’extérieur :"
 
-#: admin/class-admin-settings.php:2894
+#: admin/class-admin-settings.php:2921
 msgid "Security header check"
 msgstr "Vérification des en-têtes de sécurité"
 
 #. translators: 1: score group title, 2: numeric score out of 100
-#: admin/class-admin-settings.php:2921
+#: admin/class-admin-settings.php:2948
 #, php-format
 msgid "%1$s: %2$d out of 100"
 msgstr "%1$s : %2$d sur 100"
 
 #. translators: 1: earned points, 2: maximum points
-#: admin/class-admin-settings.php:2923
+#: admin/class-admin-settings.php:2950
 #, php-format
 msgid "%1$d of %2$d points"
 msgstr "%1$d points sur %2$d"
 
 #. translators: %d: points of features that are not available on this site
-#: admin/class-admin-settings.php:2943
+#: admin/class-admin-settings.php:2970
 #, php-format
 msgid "%d points not available here"
 msgstr "%d points non disponibles ici"
 
 #. translators: %d: weight of the security item in points
-#: admin/class-admin-settings.php:2975
+#: admin/class-admin-settings.php:3002
 #, php-format
 msgid "%d pts"
 msgstr "%d pts"
 
 #. translators: %d: points of a feature that is not available on this site
 #. translators: %d: score points the area adds once switched on
-#: admin/class-admin-settings.php:2984
-#: admin/class-dashboard-next-steps.php:492
+#: admin/class-admin-settings.php:3011
+#: admin/class-dashboard-next-steps.php:533
 #, php-format
 msgid "+%d pts"
 msgstr "+%d pts"
 
-#: admin/class-admin-settings.php:2995
+#: admin/class-admin-settings.php:3022
 msgid "Enable"
 msgstr "Activer"
 
-#: admin/class-admin-settings.php:3016
+#: admin/class-admin-settings.php:3043
 msgid "How well this site is protected, what happened lately and what to do next"
 msgstr "Le niveau de protection de ce site, ce qui s'est passé récemment et la prochaine étape"
 
-#: admin/class-admin-settings.php:3030
+#: admin/class-admin-settings.php:3057
 msgid "Show in the log"
 msgstr "Voir dans le journal"
 
-#: admin/class-admin-settings.php:3039
+#: admin/class-admin-settings.php:3066
 msgid "Attacks blocked (30 days)"
 msgstr "Attaques bloquées (30 jours)"
 
-#: admin/class-admin-settings.php:3050
+#: admin/class-admin-settings.php:3077
 #: admin/class-dashboard-widget.php:157
 msgid "Blocked today"
 msgstr "Bloquées aujourd’hui"
 
-#: admin/class-admin-settings.php:3061
-#: admin/class-admin-settings.php:5374
-#: admin/class-admin-settings.php:5403
+#: admin/class-admin-settings.php:3088
+#: admin/class-admin-settings.php:5401
+#: admin/class-admin-settings.php:5430
 #: includes/class-frontend-shortcodes.php:359
 msgid "IPs currently blocked"
 msgstr "IP actuellement bloquées"
 
-#: admin/class-admin-settings.php:3062
+#: admin/class-admin-settings.php:3089
 msgid "Show the list"
 msgstr "Voir la liste"
 
-#: admin/class-admin-settings.php:3072
+#: admin/class-admin-settings.php:3099
 msgid "Protection layers active"
 msgstr "Couches de protection actives"
 
-#: admin/class-admin-settings.php:3112
+#: admin/class-admin-settings.php:3139
 msgid "Security Events"
 msgstr "Événements de sécurité"
 
-#: admin/class-admin-settings.php:3114
+#: admin/class-admin-settings.php:3141
 msgid "7 Days"
 msgstr "7 jours"
 
-#: admin/class-admin-settings.php:3115
-#: admin/class-admin-settings.php:3682
-#: admin/class-admin-settings.php:3708
+#: admin/class-admin-settings.php:3142
+#: admin/class-admin-settings.php:3709
+#: admin/class-admin-settings.php:3735
 #: admin/class-logs-table.php:380
 msgid "30 Days"
 msgstr "30 jours"
 
-#: admin/class-admin-settings.php:3116
+#: admin/class-admin-settings.php:3143
 msgid "90 Days"
 msgstr "90 jours"
 
-#: admin/class-admin-settings.php:3127
+#: admin/class-admin-settings.php:3154
 msgid "No threats detected yet, protection is active."
 msgstr "Aucune menace détectée pour l’instant, la protection est active."
 
-#: admin/class-admin-settings.php:3128
+#: admin/class-admin-settings.php:3155
 msgid "Your dashboard will fill up automatically as ReportedIP Hive blocks attempts. We watch:"
 msgstr "Votre tableau de bord se remplira automatiquement à mesure que ReportedIP Hive bloque des tentatives. Nous surveillons :"
 
-#: admin/class-admin-settings.php:3130
+#: admin/class-admin-settings.php:3157
 msgid "Login brute-force, credential spray and 2FA attacks"
 msgstr "Force brute sur la connexion, credential spraying et attaques sur la 2FA"
 
-#: admin/class-admin-settings.php:3131
+#: admin/class-admin-settings.php:3158
 msgid "Firewall (WAF) hits: SQL injection, XSS, path traversal"
 msgstr "Déclenchements du pare-feu (WAF) : injection SQL, XSS, traversée de répertoires"
 
-#: admin/class-admin-settings.php:3132
+#: admin/class-admin-settings.php:3159
 msgid "Scanners, fake bots, enumeration and spam floods"
 msgstr "Scanners, faux robots, énumération et vagues de spam"
 
-#: admin/class-admin-settings.php:3141
+#: admin/class-admin-settings.php:3168
 msgid "Threat Distribution"
 msgstr "Répartition des menaces"
 
-#: admin/class-admin-settings.php:3152
+#: admin/class-admin-settings.php:3179
 msgid "Firewall, Top Attack Types"
 msgstr "Pare-feu, principaux types d’attaque"
 
-#: admin/class-admin-settings.php:3161
+#: admin/class-admin-settings.php:3188
 msgid "Severity Breakdown"
 msgstr "Répartition par gravité"
 
-#: admin/class-admin-settings.php:3176
-#: reportedip-hive.php:1144
+#: admin/class-admin-settings.php:3203
+#: reportedip-hive.php:1146
 msgid "Recent Activity"
 msgstr "Activité récente"
 
-#: admin/class-admin-settings.php:3179
+#: admin/class-admin-settings.php:3206
 msgid "View All"
 msgstr "Tout voir"
 
-#: admin/class-admin-settings.php:3189
+#: admin/class-admin-settings.php:3216
 msgid "No critical events in the last 24 hours. Your site is secure!"
 msgstr "Aucun événement critique ces dernières 24 heures. Votre site est protégé."
 
-#: admin/class-admin-settings.php:3195
-#: admin/class-admin-settings.php:4119
+#: admin/class-admin-settings.php:3222
+#: admin/class-admin-settings.php:4146
 #: admin/class-logs-table.php:458
 #: admin/class-protection-page.php:975
-#: reportedip-hive.php:1283
+#: reportedip-hive.php:1285
 msgid "Critical"
 msgstr "Critique"
 
-#: admin/class-admin-settings.php:3196
+#: admin/class-admin-settings.php:3223
 #: admin/class-logs-table.php:457
-#: reportedip-hive.php:1284
+#: reportedip-hive.php:1286
 msgid "High"
 msgstr "Élevée"
 
-#: admin/class-admin-settings.php:3197
+#: admin/class-admin-settings.php:3224
 #: admin/class-logs-table.php:456
-#: reportedip-hive.php:1285
+#: reportedip-hive.php:1287
 msgid "Medium"
 msgstr "Moyenne"
 
-#: admin/class-admin-settings.php:3198
+#: admin/class-admin-settings.php:3225
 #: admin/class-logs-table.php:455
-#: reportedip-hive.php:1286
+#: reportedip-hive.php:1288
 msgid "Low"
 msgstr "Faible"
 
-#: admin/class-admin-settings.php:3330
-#: admin/class-admin-settings.php:3548
+#: admin/class-admin-settings.php:3357
+#: admin/class-admin-settings.php:3575
 msgid "Event Log"
 msgstr "Journal des événements"
 
-#: admin/class-admin-settings.php:3332
+#: admin/class-admin-settings.php:3359
 msgid "Every security event Hive recorded in this network, newest first: failed logins, firewall hits, scans, spam and the blocks that followed. Narrow the list with the filters, then block or whitelist an address straight from its row."
 msgstr "Chaque événement de sécurité enregistré par Hive dans ce réseau, du plus récent au plus ancien : échecs de connexion, déclenchements du pare-feu, scans, spam et les blocages qui ont suivi. Affinez la liste avec les filtres, puis bloquez une adresse ou ajoutez-la à la liste blanche directement depuis sa ligne."
 
-#: admin/class-admin-settings.php:3333
+#: admin/class-admin-settings.php:3360
 msgid "Every security event Hive recorded on this site, newest first: failed logins, firewall hits, scans, spam and the blocks that followed. Narrow the list with the filters, then block or whitelist an address straight from its row."
 msgstr "Chaque événement de sécurité enregistré par Hive sur ce site, du plus récent au plus ancien : échecs de connexion, déclenchements du pare-feu, scans, spam et les blocages qui ont suivi. Affinez la liste avec les filtres, puis bloquez une adresse ou ajoutez-la à la liste blanche directement depuis sa ligne."
 
-#: admin/class-admin-settings.php:3336
-#: admin/class-admin-settings.php:3553
+#: admin/class-admin-settings.php:3363
+#: admin/class-admin-settings.php:3580
 msgid "IP Lookup"
 msgstr "Recherche d’IP"
 
-#: admin/class-admin-settings.php:3337
+#: admin/class-admin-settings.php:3364
 msgid "Ask the community network about a single IP address before you decide what to do with it. You see the current reputation, the reports behind it and whether the address is already blocked or whitelisted here."
 msgstr "Interrogez le réseau communautaire sur une adresse IP avant de décider quoi en faire. Vous voyez sa réputation actuelle, les signalements qui la fondent et si l’adresse est déjà bloquée ou en liste blanche ici."
 
-#: admin/class-admin-settings.php:3341
+#: admin/class-admin-settings.php:3368
 msgid "Addresses that cannot reach this site right now. Automatic blocks expire on their own, manual blocks stay until you lift them. Add a single address or a CIDR range here, or import a list."
 msgstr "Adresses qui ne peuvent pas accéder à ce site pour le moment. Les blocages automatiques expirent d’eux-mêmes, les blocages manuels restent jusqu’à ce que vous les leviez. Ajoutez ici une adresse ou une plage CIDR, ou importez une liste."
 
-#: admin/class-admin-settings.php:3344
-#: admin/class-admin-settings.php:3498
+#: admin/class-admin-settings.php:3371
+#: admin/class-admin-settings.php:3525
 msgid "Whitelist"
 msgstr "Whitelist"
 
-#: admin/class-admin-settings.php:3345
+#: admin/class-admin-settings.php:3372
 msgid "Addresses Hive never blocks, whatever they do: your office, a monitoring service, a payment provider. Use a CIDR range for a connection whose address changes."
 msgstr "Adresses que Hive ne bloque jamais, quoi qu’elles fassent : votre bureau, un service de surveillance, un prestataire de paiement. Utilisez une plage CIDR pour une connexion dont l’adresse change."
 
-#: admin/class-admin-settings.php:3348
-#: admin/class-admin-settings.php:3431
-#: includes/class-readiness.php:1208
+#: admin/class-admin-settings.php:3375
+#: admin/class-admin-settings.php:3458
+#: includes/class-readiness.php:1228
 msgid "Report Queue"
 msgstr "File des signalements"
 
-#: admin/class-admin-settings.php:3349
+#: admin/class-admin-settings.php:3376
 msgid "Reports waiting to be shared with the community network. The queue is sent every fifteen minutes; a failed report is retried three times before it needs your attention here."
 msgstr "Signalements en attente de partage avec le réseau communautaire. La file est envoyée toutes les quinze minutes ; un signalement échoué est réessayé trois fois avant de nécessiter votre attention ici."
 
-#: admin/class-admin-settings.php:3352
-#: admin/class-admin-settings.php:3869
-#: admin/class-admin-settings.php:3882
+#: admin/class-admin-settings.php:3379
+#: admin/class-admin-settings.php:3896
+#: admin/class-admin-settings.php:3909
 #: admin/class-quickstart.php:468
 msgid "Community Access Key"
 msgstr "Community Access Key"
 
-#: admin/class-admin-settings.php:3353
+#: admin/class-admin-settings.php:3380
 msgid "The key connects this site to the community network. Without it Hive protects the site on its own (Local Shield); with it the site shares attacks and receives the warnings of every other member. The key also tells Hive which plan you have."
 msgstr "La clé relie ce site au réseau communautaire. Sans elle, Hive protège le site seul (Local Shield) ; avec elle, le site partage les attaques et reçoit les alertes de tous les autres membres. La clé indique aussi à Hive quelle formule vous avez."
 
-#: admin/class-admin-settings.php:3356
-#: admin/class-admin-settings.php:4805
+#: admin/class-admin-settings.php:3383
+#: admin/class-admin-settings.php:4832
 #: includes/class-mode-manager.php:603
 msgid "Community"
 msgstr "Community"
 
-#: admin/class-admin-settings.php:3357
+#: admin/class-admin-settings.php:3384
 msgid "What this site shares with the network and what it gets back. An address that attacks one member is known to all others before it reaches them."
 msgstr "Ce que ce site partage avec le réseau et ce qu'il reçoit en retour. Une adresse qui attaque un membre est connue de tous les autres avant de les atteindre."
 
-#: admin/class-admin-settings.php:3360
-#: admin/class-admin-settings.php:4806
+#: admin/class-admin-settings.php:3387
+#: admin/class-admin-settings.php:4833
 msgid "Badges"
 msgstr "Badges"
 
-#: admin/class-admin-settings.php:3361
+#: admin/class-admin-settings.php:3388
 msgid "A small sign for your footer that shows visitors the site is protected. It is optional and changes nothing about the protection."
 msgstr "Un petit badge pour votre pied de page qui montre aux visiteurs que le site est protégé. Il est facultatif et ne change rien à la protection."
 
-#: admin/class-admin-settings.php:3364
-#: admin/class-admin-settings.php:4807
+#: admin/class-admin-settings.php:3391
+#: admin/class-admin-settings.php:4834
 msgid "Add-on"
 msgstr "Module complémentaire"
 
-#: admin/class-admin-settings.php:3365
+#: admin/class-admin-settings.php:3392
 msgid "What the ReportedIP Hive Pro add-on brings on top of this plugin and which of it this site has."
 msgstr "Ce que l'extension ReportedIP Hive Pro ajoute à ce plugin et ce dont ce site dispose."
 
-#: admin/class-admin-settings.php:3368
+#: admin/class-admin-settings.php:3395
 #: admin/class-tools-page.php:43
 msgid "Data"
 msgstr "Données"
 
-#: admin/class-admin-settings.php:3369
+#: admin/class-admin-settings.php:3396
 msgid "Move settings between sites, clean up old log entries and decide what happens to the data when the plugin is removed."
 msgstr "Transférer les réglages entre sites, nettoyer les anciennes entrées du journal et décider de ce qui arrive aux données quand le plugin est supprimé."
 
-#: admin/class-admin-settings.php:3372
+#: admin/class-admin-settings.php:3399
 #: admin/class-tools-page.php:44
 msgid "Diagnostics"
 msgstr "Diagnostic"
 
-#: admin/class-admin-settings.php:3373
+#: admin/class-admin-settings.php:3400
 msgid "Checks whether Hive works as it should on this server, and a support bundle to send along when something does not."
 msgstr "Vérifie que Hive fonctionne correctement sur ce serveur, avec un paquet d'assistance à joindre quand ce n'est pas le cas."
 
-#: admin/class-admin-settings.php:3427
+#: admin/class-admin-settings.php:3454
 msgid "What happened in this network, which addresses are blocked or trusted, and what is on its way to the community"
 msgstr "Ce qui s’est passé dans ce réseau, quelles adresses sont bloquées ou de confiance, et ce qui part vers la communauté"
 
-#: admin/class-admin-settings.php:3428
+#: admin/class-admin-settings.php:3455
 msgid "What happened on this site, which addresses are blocked or trusted, and what is on its way to the community"
 msgstr "Ce qui s’est passé sur ce site, quelles adresses sont bloquées ou de confiance, et ce qui part vers la communauté"
 
-#: admin/class-admin-settings.php:3430
-#: admin/class-admin-settings.php:3443
+#: admin/class-admin-settings.php:3457
+#: admin/class-admin-settings.php:3470
 msgid "IP Lists"
 msgstr "Listes d’IP"
 
-#: admin/class-admin-settings.php:3436
+#: admin/class-admin-settings.php:3463
 msgid "Activity sections"
 msgstr "Sections de l’activité"
 
-#: admin/class-admin-settings.php:3448
+#: admin/class-admin-settings.php:3475
 #: admin/class-protection-page.php:183
 msgid "Advanced"
 msgstr "Avancé"
 
-#: admin/class-admin-settings.php:3621
+#: admin/class-admin-settings.php:3648
 msgid "Export CSV"
 msgstr "Exporter en CSV"
 
-#: admin/class-admin-settings.php:3624
+#: admin/class-admin-settings.php:3651
 msgid "Export JSON"
 msgstr "Exporter en JSON"
 
-#: admin/class-admin-settings.php:3666
+#: admin/class-admin-settings.php:3693
 msgid "Block an IP Address"
 msgstr "Bloquer une adresse IP"
 
-#: admin/class-admin-settings.php:3672
-#: admin/class-admin-settings.php:3747
+#: admin/class-admin-settings.php:3699
+#: admin/class-admin-settings.php:3774
 msgid "IP Address or CIDR"
 msgstr "Adresse IP ou CIDR"
 
-#: admin/class-admin-settings.php:3679
-#: admin/class-admin-settings.php:3705
+#: admin/class-admin-settings.php:3706
+#: admin/class-admin-settings.php:3732
 #: admin/class-logs-table.php:377
 msgid "24 Hours"
 msgstr "24 heures"
 
-#: admin/class-admin-settings.php:3680
-#: admin/class-admin-settings.php:3706
+#: admin/class-admin-settings.php:3707
+#: admin/class-admin-settings.php:3733
 #: admin/class-logs-table.php:378
 msgid "3 Days"
 msgstr "3 jours"
 
-#: admin/class-admin-settings.php:3681
-#: admin/class-admin-settings.php:3707
+#: admin/class-admin-settings.php:3708
+#: admin/class-admin-settings.php:3734
 #: admin/class-logs-table.php:379
 msgid "1 Week"
 msgstr "1 semaine"
 
-#: admin/class-admin-settings.php:3683
-#: admin/class-admin-settings.php:3709
+#: admin/class-admin-settings.php:3710
+#: admin/class-admin-settings.php:3736
 #: admin/class-blocked-ips-table.php:141
 #: admin/class-logs-table.php:381
 msgid "Permanent"
 msgstr "Permanent"
 
-#: admin/class-admin-settings.php:3686
+#: admin/class-admin-settings.php:3713
 #: admin/class-logs-table.php:78
 #: admin/class-logs-table.php:147
-#: reportedip-hive.php:1156
+#: reportedip-hive.php:1158
 msgid "Block IP"
 msgstr "Bloquer l’IP"
 
-#: admin/class-admin-settings.php:3695
+#: admin/class-admin-settings.php:3722
 msgid "Import Blocked IPs from CSV"
 msgstr "Importer des IP bloquées depuis un CSV"
 
-#: admin/class-admin-settings.php:3712
-#: admin/class-admin-settings.php:3808
+#: admin/class-admin-settings.php:3739
+#: admin/class-admin-settings.php:3835
 msgid "Import CSV"
 msgstr "Importer un CSV"
 
-#: admin/class-admin-settings.php:3714
-#: admin/class-admin-settings.php:3810
+#: admin/class-admin-settings.php:3741
+#: admin/class-admin-settings.php:3837
 msgid "CSV format: One IP address per line, or columns: ip_address, reason (optional)"
 msgstr "Format CSV : une adresse IP par ligne, ou colonnes : ip_address, reason (facultatif)"
 
-#: admin/class-admin-settings.php:3741
-#: admin/class-admin-settings.php:3755
+#: admin/class-admin-settings.php:3768
+#: admin/class-admin-settings.php:3782
 msgid "Add to Whitelist"
 msgstr "Ajouter à la liste blanche"
 
-#: admin/class-admin-settings.php:3753
+#: admin/class-admin-settings.php:3780
 msgid "Expires (optional)"
 msgstr "Expiration (facultatif)"
 
-#: admin/class-admin-settings.php:3772
+#: admin/class-admin-settings.php:3799
 msgid "Add my IP"
 msgstr "Ajouter mon IP"
 
 #. translators: %s: detected client IP address
-#: admin/class-admin-settings.php:3778
+#: admin/class-admin-settings.php:3805
 #, php-format
 msgid "Detected: %s"
 msgstr "Détectée : %s"
 
 #. translators: %s: IPv6 network in CIDR notation
-#: admin/class-admin-settings.php:3785
+#: admin/class-admin-settings.php:3812
 #, php-format
 msgid "IPv6 addresses rotate inside their network, so %s is suggested."
 msgstr "Les adresses IPv6 changent au sein de leur réseau, %s est donc suggéré."
 
-#: admin/class-admin-settings.php:3800
+#: admin/class-admin-settings.php:3827
 msgid "Import Whitelist from CSV"
 msgstr "Importer la liste blanche depuis un CSV"
 
-#: admin/class-admin-settings.php:3834
+#: admin/class-admin-settings.php:3861
 msgid "IP Address Lookup"
 msgstr "Recherche d’adresse IP"
 
-#: admin/class-admin-settings.php:3838
+#: admin/class-admin-settings.php:3865
 msgid "Enter an IPv4 or IPv6 address. The answer comes from the community network and uses one check from your quota."
 msgstr "Saisissez une adresse IPv4 ou IPv6. La réponse provient du réseau communautaire et utilise une vérification de votre quota."
 
-#: admin/class-admin-settings.php:3842
+#: admin/class-admin-settings.php:3869
 msgid "Enter IP address..."
 msgstr "Saisissez une adresse IP..."
 
-#: admin/class-admin-settings.php:3846
+#: admin/class-admin-settings.php:3873
 msgid "Lookup"
 msgstr "Rechercher"
 
-#: admin/class-admin-settings.php:3851
+#: admin/class-admin-settings.php:3878
 msgid "Lookup Results"
 msgstr "Résultats de la recherche"
 
-#: admin/class-admin-settings.php:3871
+#: admin/class-admin-settings.php:3898
 msgid "The key connects this site to the ReportedIP community network and to the plan of your reportedip.com account."
 msgstr "La clé relie ce site au réseau communautaire ReportedIP et à l'offre de votre compte reportedip.com."
 
-#: admin/class-admin-settings.php:3874
+#: admin/class-admin-settings.php:3901
 msgid "This site runs in Local Shield mode. A saved key is used once you switch the operation mode below to Community."
 msgstr "Ce site fonctionne en mode Local Shield. Une clé enregistrée est utilisée dès que vous passez le mode de fonctionnement ci-dessous sur Community."
 
-#: admin/class-admin-settings.php:3885
+#: admin/class-admin-settings.php:3912
 msgid "You find the key in your reportedip.com account."
 msgstr "Vous trouverez la clé dans votre compte reportedip.com."
 
-#: admin/class-admin-settings.php:3886
+#: admin/class-admin-settings.php:3913
 msgid "Get a key"
 msgstr "Obtenir une clé"
 
-#: admin/class-admin-settings.php:3895
+#: admin/class-admin-settings.php:3922
 msgid "API Endpoint"
 msgstr "Point de terminaison de l'API"
 
-#: admin/class-admin-settings.php:3897
+#: admin/class-admin-settings.php:3924
 msgid "The reportedip.com API endpoint URL."
 msgstr "URL du point de terminaison de l'API reportedip.com."
 
-#: admin/class-admin-settings.php:3902
+#: admin/class-admin-settings.php:3929
 msgid "Trusted IP Header"
 msgstr "En-tête IP de confiance"
 
-#: admin/class-admin-settings.php:3906
+#: admin/class-admin-settings.php:3933
 msgid "None (REMOTE_ADDR only)"
 msgstr "Aucun (REMOTE_ADDR uniquement)"
 
-#: admin/class-admin-settings.php:3909
+#: admin/class-admin-settings.php:3936
 msgid "Cloudflare (CF-Connecting-IP)"
 msgstr "Cloudflare (CF-Connecting-IP)"
 
-#: admin/class-admin-settings.php:3912
+#: admin/class-admin-settings.php:3939
 msgid "Nginx (X-Real-IP)"
 msgstr "Nginx (X-Real-IP)"
 
-#: admin/class-admin-settings.php:3915
+#: admin/class-admin-settings.php:3942
 msgid "Generic Proxy (X-Forwarded-For)"
 msgstr "Proxy générique (X-Forwarded-For)"
 
-#: admin/class-admin-settings.php:3918
+#: admin/class-admin-settings.php:3945
 msgid "Client-IP Header"
 msgstr "En-tête Client-IP"
 
-#: admin/class-admin-settings.php:3928
+#: admin/class-admin-settings.php:3955
 msgid "Select which HTTP header to trust for determining the client IP. Use \"None\" unless your site is behind a reverse proxy."
 msgstr "Choisissez l'en-tête HTTP auquel faire confiance pour déterminer l'IP du client. Utilisez \"Aucun\" sauf si votre site est derrière un proxy inverse."
 
-#: admin/class-admin-settings.php:3934
+#: admin/class-admin-settings.php:3961
 msgid "Trusted Proxy Sources"
 msgstr "Sources proxy de confiance"
 
-#: admin/class-admin-settings.php:3936
+#: admin/class-admin-settings.php:3963
 msgid ""
 "203.0.113.10\n"
 "198.51.100.0/24\n"
@@ -1686,1011 +1694,1011 @@ msgstr ""
 "198.51.100.0/24\n"
 "2001:db8::/32"
 
-#: admin/class-admin-settings.php:3938
+#: admin/class-admin-settings.php:3965
 msgid "One IP address or CIDR range per line. When set, the trusted IP header above is only honored for requests that connect from one of these proxy addresses, anyone else cannot spoof the header. Leave empty to accept the header from any peer (previous behavior). Applies to both firewall layers."
 msgstr "Une adresse IP ou une plage CIDR par ligne. Si ce champ est rempli, l'en-tête IP de confiance ci-dessus n'est pris en compte que pour les requêtes provenant de l'une de ces adresses proxy, personne d'autre ne peut usurper l'en-tête. Laissez vide pour accepter l'en-tête de n'importe quelle source (comportement précédent). S'applique aux deux couches du pare-feu."
 
-#: admin/class-admin-settings.php:3955
+#: admin/class-admin-settings.php:3982
 msgid "Test Connection"
 msgstr "Tester la connexion"
 
-#: admin/class-admin-settings.php:3957
+#: admin/class-admin-settings.php:3984
 msgid "Save Changes"
 msgstr "Enregistrer les modifications"
 
-#: admin/class-admin-settings.php:3966
+#: admin/class-admin-settings.php:3993
 msgid "Operation Mode"
 msgstr "Mode de fonctionnement"
 
-#: admin/class-admin-settings.php:3968
+#: admin/class-admin-settings.php:3995
 msgid "Choose how ReportedIP Hive should operate. You can switch modes at any time."
 msgstr "Choisissez le mode de fonctionnement de ReportedIP Hive. Vous pouvez changer de mode à tout moment."
 
-#: admin/class-admin-settings.php:3973
+#: admin/class-admin-settings.php:4000
 msgid "Mode changes take effect immediately after saving."
 msgstr "Les changements de mode prennent effet dès l’enregistrement."
 
-#: admin/class-admin-settings.php:3974
+#: admin/class-admin-settings.php:4001
 msgid "Privacy note: in Community mode every API request identifies this installation with its site address and plugin/WordPress version (wp.org-style, for licence domain counting and support). Visitor-related data stays limited to the IP address and event type of detected threats, never usernames, comment content or full user agents."
 msgstr "Confidentialité : en mode Community, chaque requête API identifie cette installation par l’adresse du site et la version de l’extension et de WordPress (comme wp.org, pour le décompte des domaines de licence et le support). Les données liées aux visiteurs se limitent à l’adresse IP et au type d’événement des menaces détectées, jamais aux identifiants, au contenu des commentaires ni aux user agents complets."
 
-#: admin/class-admin-settings.php:3976
+#: admin/class-admin-settings.php:4003
 msgid "Save Mode"
 msgstr "Enregistrer le mode"
 
-#: admin/class-admin-settings.php:3997
+#: admin/class-admin-settings.php:4024
 msgid "Uninstall behaviour"
 msgstr "Comportement à la désinstallation"
 
-#: admin/class-admin-settings.php:4006
+#: admin/class-admin-settings.php:4033
 msgid "Delete all plugin data on uninstall (logs, settings, IP lists)"
 msgstr "Supprimer toutes les données de l'extension à la désinstallation (journaux, réglages, listes d'IP)"
 
-#: admin/class-admin-settings.php:4008
+#: admin/class-admin-settings.php:4035
 msgid "Off by default: uninstalling normally keeps your configuration so reinstalling restores it."
 msgstr "Désactivé par défaut : la désinstallation conserve normalement votre configuration, une réinstallation la restaure."
 
-#: admin/class-admin-settings.php:4028
+#: admin/class-admin-settings.php:4055
 msgid "Test the email pipeline"
 msgstr "Tester l'envoi des e-mails"
 
-#: admin/class-admin-settings.php:4030
+#: admin/class-admin-settings.php:4057
 msgid "Sends a sample mail through the unified branded template and your active mail provider. Useful before flipping notifications on, or after changing SMTP settings."
 msgstr "Envoie un e-mail de test via le modèle unifié et votre fournisseur d'e-mail actif. Utile avant d'activer les notifications ou après une modification des réglages SMTP."
 
-#: admin/class-admin-settings.php:4034
+#: admin/class-admin-settings.php:4061
 msgid "Send test email"
 msgstr "Envoyer un e-mail de test"
 
-#: admin/class-admin-settings.php:4053
+#: admin/class-admin-settings.php:4080
 msgid "Maintenance & exports"
 msgstr "Maintenance et exports"
 
-#: admin/class-admin-settings.php:4056
+#: admin/class-admin-settings.php:4083
 msgid "These actions run immediately. Retention and anonymisation thresholds are set under Protection Settings, tab Operations, section Privacy & Logs."
 msgstr "Ces actions s'exécutent immédiatement. La conservation et l'anonymisation se règlent dans les réglages de protection, onglet Exploitation, section Confidentialité et journaux."
 
-#: admin/class-admin-settings.php:4057
+#: admin/class-admin-settings.php:4084
 msgid "Open the section"
 msgstr "Ouvrir la section"
 
-#: admin/class-admin-settings.php:4064
+#: admin/class-admin-settings.php:4091
 msgid "Database cleanup"
 msgstr "Nettoyage de la base de données"
 
-#: admin/class-admin-settings.php:4067
+#: admin/class-admin-settings.php:4094
 msgid "Clean up logs"
 msgstr "Nettoyer les journaux"
 
 #. translators: %d: number of days after which log entries are removed
-#: admin/class-admin-settings.php:4072
+#: admin/class-admin-settings.php:4099
 #, php-format
 msgid "Removes logs older than %d days right now."
 msgstr "Supprime dès maintenant les journaux de plus de %d jours."
 
-#: admin/class-admin-settings.php:4077
+#: admin/class-admin-settings.php:4104
 msgid "Anonymise old data"
 msgstr "Anonymiser les anciennes données"
 
-#: admin/class-admin-settings.php:4080
+#: admin/class-admin-settings.php:4107
 msgid "Anonymise"
 msgstr "Anonymiser"
 
 #. translators: %d: number of days after which personal data is anonymized
-#: admin/class-admin-settings.php:4085
+#: admin/class-admin-settings.php:4112
 #, php-format
 msgid "Strips personal data older than %d days right now."
 msgstr "Supprime dès maintenant les données personnelles de plus de %d jours."
 
-#: admin/class-admin-settings.php:4090
+#: admin/class-admin-settings.php:4117
 msgid "Export logs"
 msgstr "Exporter les journaux"
 
-#: admin/class-admin-settings.php:4095
+#: admin/class-admin-settings.php:4122
 msgid "Download log entries for offline analysis."
 msgstr "Téléchargez les entrées du journal pour une analyse hors ligne."
 
-#: admin/class-admin-settings.php:4120
+#: admin/class-admin-settings.php:4147
 #: admin/class-protection-page.php:973
 msgid "Warning"
 msgstr "Avertissement"
 
-#: admin/class-admin-settings.php:4121
+#: admin/class-admin-settings.php:4148
 msgid "Advisory"
 msgstr "Conseil"
 
-#: admin/class-admin-settings.php:4127
+#: admin/class-admin-settings.php:4154
 msgid "Readiness"
 msgstr "État de préparation"
 
-#: admin/class-admin-settings.php:4130
+#: admin/class-admin-settings.php:4157
 msgid "Operational faults that stop a protection layer from doing its job. Warnings can be hidden for seven days; critical entries stay until the cause is gone, and every entry disappears on its own once the condition clears."
 msgstr "Défauts de fonctionnement qui empêchent une couche de protection de faire son travail. Les avertissements peuvent être masqués pendant sept jours ; les entrées critiques restent jusqu'à ce que la cause disparaisse, et chaque entrée disparaît d'elle-même une fois la condition résolue."
 
-#: admin/class-admin-settings.php:4136
+#: admin/class-admin-settings.php:4163
 msgid "No open readiness issues."
 msgstr "Aucun problème de préparation en suspens."
 
-#: admin/class-admin-settings.php:4142
+#: admin/class-admin-settings.php:4169
 msgid "Issue"
 msgstr "Problème"
 
-#: admin/class-admin-settings.php:4143
+#: admin/class-admin-settings.php:4170
 msgid "Since"
 msgstr "Depuis"
 
-#: admin/class-admin-settings.php:4166
+#: admin/class-admin-settings.php:4193
 msgid "Manage"
 msgstr "Gérer"
 
-#: admin/class-admin-settings.php:4167
+#: admin/class-admin-settings.php:4194
 msgid "Documentation"
 msgstr "Documentation"
 
-#: admin/class-admin-settings.php:4177
+#: admin/class-admin-settings.php:4204
 msgid "Dismiss for 7 days"
 msgstr "Masquer pendant 7 jours"
 
-#: admin/class-admin-settings.php:4204
+#: admin/class-admin-settings.php:4231
 msgid "Process API queue"
 msgstr "Traiter la file d'attente API"
 
-#: admin/class-admin-settings.php:4205
+#: admin/class-admin-settings.php:4232
 msgid "Refresh API & relay quota"
 msgstr "Actualiser le quota API et relais"
 
-#: admin/class-admin-settings.php:4206
+#: admin/class-admin-settings.php:4233
 msgid "Reputation sync"
 msgstr "Synchronisation de réputation"
 
-#: admin/class-admin-settings.php:4207
+#: admin/class-admin-settings.php:4234
 msgid "Ruleset sync"
 msgstr "Synchronisation des règles"
 
-#: admin/class-admin-settings.php:4208
+#: admin/class-admin-settings.php:4235
 msgid "Daily cleanup"
 msgstr "Nettoyage quotidien"
 
-#: admin/class-admin-settings.php:4222
+#: admin/class-admin-settings.php:4249
 msgid "Cron status"
 msgstr "État du cron"
 
-#: admin/class-admin-settings.php:4225
+#: admin/class-admin-settings.php:4252
 msgid "WP-Cron processes the report queue and refreshes quota counters. If the next-run times below stay in the past, WP-Cron is not firing, set up a server cron (snippet below) or check your CDN/cache plugin."
 msgstr "WP-Cron traite la file des signalements et actualise les compteurs de quota. Si les prochaines exécutions ci-dessous restent dans le passé, WP-Cron ne se déclenche pas : configurez un cron serveur (extrait ci-dessous) ou vérifiez votre CDN ou extension de cache."
 
-#: admin/class-admin-settings.php:4233
+#: admin/class-admin-settings.php:4260
 msgid "Hook"
 msgstr "Hook"
 
-#: admin/class-admin-settings.php:4234
+#: admin/class-admin-settings.php:4261
 msgid "Next run"
 msgstr "Prochaine exécution"
 
-#: admin/class-admin-settings.php:4244
+#: admin/class-admin-settings.php:4271
 msgid "Not scheduled"
 msgstr "Non planifié"
 
-#: admin/class-admin-settings.php:4250
+#: admin/class-admin-settings.php:4277
 msgid "Overdue"
 msgstr "En retard"
 
-#: admin/class-admin-settings.php:4253
+#: admin/class-admin-settings.php:4280
 #: admin/class-api-queue-table.php:513
 msgid "Pending"
 msgstr "En attente"
 
-#: admin/class-admin-settings.php:4256
+#: admin/class-admin-settings.php:4283
 msgid "Scheduled"
 msgstr "Planifié"
 
-#: admin/class-admin-settings.php:4272
+#: admin/class-admin-settings.php:4299
 msgid "Queue lock"
 msgstr "Verrou de la file"
 
-#: admin/class-admin-settings.php:4272
+#: admin/class-admin-settings.php:4299
 msgid "Prevents two queue workers from colliding (5 min TTL)."
 msgstr "Empêche deux processus de traiter la file en même temps (TTL de 5 min)."
 
-#: admin/class-admin-settings.php:4276
+#: admin/class-admin-settings.php:4303
 msgid "Held"
 msgstr "Actif"
 
-#: admin/class-admin-settings.php:4278
+#: admin/class-admin-settings.php:4305
 msgid "Free"
 msgstr "Libre"
 
-#: admin/class-admin-settings.php:4287
+#: admin/class-admin-settings.php:4314
 msgid "Run queue now"
 msgstr "Traiter la file maintenant"
 
-#: admin/class-admin-settings.php:4290
+#: admin/class-admin-settings.php:4317
 msgid "Clear queue lock"
 msgstr "Libérer le verrou de la file"
 
-#: admin/class-admin-settings.php:4334
+#: admin/class-admin-settings.php:4361
 msgid "Recommended: dedicated server cron"
 msgstr "Recommandé : cron serveur dédié"
 
-#: admin/class-admin-settings.php:4339
+#: admin/class-admin-settings.php:4366
 msgid "wp-cron.php has a per-spawn time budget (WP_CRON_LOCK_TIMEOUT, 60–90 s on most setups). When other plugins schedule heavy workers, the budget can be consumed before ReportedIP Hive's hooks are reached. A dedicated cron line that targets only our hooks via WP-CLI bypasses the shared budget completely."
 msgstr "wp-cron.php dispose d'un budget de temps par lancement (WP_CRON_LOCK_TIMEOUT, 60–90 s sur la plupart des installations). Quand d'autres extensions planifient des tâches lourdes, ce budget peut être épuisé avant que les hooks de ReportedIP Hive ne soient atteints. Une ligne cron dédiée qui cible uniquement nos hooks via WP-CLI contourne entièrement ce budget partagé."
 
-#: admin/class-admin-settings.php:4342
+#: admin/class-admin-settings.php:4369
 msgid "Standard crontab"
 msgstr "Crontab standard"
 
-#: admin/class-admin-settings.php:4345
+#: admin/class-admin-settings.php:4372
 msgid "ISPConfig template (uses {SITE_PHP} and {DOCROOT_CLIENT} variables)"
 msgstr "Modèle ISPConfig (utilise les variables {SITE_PHP} et {DOCROOT_CLIENT})"
 
-#: admin/class-admin-settings.php:4349
+#: admin/class-admin-settings.php:4376
 msgid "Optional:"
 msgstr "Facultatif :"
 
-#: admin/class-admin-settings.php:4350
+#: admin/class-admin-settings.php:4377
 msgid "after the dedicated cron is in place and verified, you can disable WordPress' built-in cron loopback to avoid duplicate runs by adding to wp-config.php:"
 msgstr "une fois le cron dédié en place et vérifié, vous pouvez désactiver la boucle cron intégrée de WordPress pour éviter les exécutions en double en ajoutant à wp-config.php :"
 
-#: admin/class-admin-settings.php:4354
+#: admin/class-admin-settings.php:4381
 msgid "Adjust the WP-CLI path if it differs on your host. The plugin auto-detected the path shown above."
 msgstr "Adaptez le chemin de WP-CLI s'il diffère sur votre hébergement. L'extension a détecté automatiquement le chemin affiché ci-dessus."
 
-#: admin/class-admin-settings.php:4375
+#: admin/class-admin-settings.php:4402
 msgid "Health, maintenance and tools"
 msgstr "État, maintenance et outils"
 
-#: admin/class-admin-settings.php:4384
+#: admin/class-admin-settings.php:4411
 msgid "Logging"
 msgstr "Journalisation"
 
-#: admin/class-admin-settings.php:4388
+#: admin/class-admin-settings.php:4415
 msgid "Database"
 msgstr "Base de données"
 
-#: admin/class-admin-settings.php:4392
+#: admin/class-admin-settings.php:4419
 msgid "API"
 msgstr "API"
 
-#: admin/class-admin-settings.php:4426
+#: admin/class-admin-settings.php:4453
 msgid "System Information"
 msgstr "Informations système"
 
-#: admin/class-admin-settings.php:4431
+#: admin/class-admin-settings.php:4458
 msgid "Plugin Version"
 msgstr "Version de l'extension"
 
-#: admin/class-admin-settings.php:4435
+#: admin/class-admin-settings.php:4462
 msgid "PHP Version"
 msgstr "Version de PHP"
 
-#: admin/class-admin-settings.php:4439
+#: admin/class-admin-settings.php:4466
 msgid "WordPress Version"
 msgstr "Version de WordPress"
 
-#: admin/class-admin-settings.php:4443
+#: admin/class-admin-settings.php:4470
 msgid "Your IP Address"
 msgstr "Votre adresse IP"
 
-#: admin/class-admin-settings.php:4448
-#: reportedip-hive.php:1132
+#: admin/class-admin-settings.php:4475
+#: reportedip-hive.php:1134
 msgid "Whitelisted"
 msgstr "En liste blanche"
 
-#: admin/class-admin-settings.php:4456
+#: admin/class-admin-settings.php:4483
 msgid "Protection Mode"
 msgstr "Mode de protection"
 
-#: admin/class-admin-settings.php:4459
+#: admin/class-admin-settings.php:4486
 msgid "Report Only"
 msgstr "Signalement seul"
 
-#: admin/class-admin-settings.php:4461
+#: admin/class-admin-settings.php:4488
 msgid "Full Protection"
 msgstr "Protection complète"
 
-#: admin/class-admin-settings.php:4466
+#: admin/class-admin-settings.php:4493
 msgid "Log Level"
 msgstr "Niveau de journalisation"
 
-#: admin/class-admin-settings.php:4480
+#: admin/class-admin-settings.php:4507
 msgid "Last Rule Sync"
 msgstr "Dernière synchronisation des règles"
 
-#: admin/class-admin-settings.php:4486
+#: admin/class-admin-settings.php:4513
 msgid "Ruleset Versions"
 msgstr "Versions des jeux de règles"
 
-#: admin/class-admin-settings.php:4496
+#: admin/class-admin-settings.php:4523
 msgid "WAF Drop-in"
 msgstr "Drop-in WAF"
 
-#: admin/class-admin-settings.php:4501
+#: admin/class-admin-settings.php:4528
 msgid "Enabled (manual nginx config)"
 msgstr "Activé (configuration nginx manuelle)"
 
-#: admin/class-admin-settings.php:4503
+#: admin/class-admin-settings.php:4530
 msgid "Enabled, directive missing"
 msgstr "Activé, directive manquante"
 
-#: admin/class-admin-settings.php:4505
+#: admin/class-admin-settings.php:4532
 msgid "Disabled"
 msgstr "Désactivé"
 
-#: admin/class-admin-settings.php:4509
+#: admin/class-admin-settings.php:4536
 msgid "Target not writable"
 msgstr "Cible non accessible en écriture"
 
-#: admin/class-admin-settings.php:4521
+#: admin/class-admin-settings.php:4548
 msgid "Cache management"
 msgstr "Gestion du cache"
 
-#: admin/class-admin-settings.php:4527
+#: admin/class-admin-settings.php:4554
 msgid "Entries"
 msgstr "Entrées"
 
 #. translators: %1$s: active entries, %2$s: expired entries
-#: admin/class-admin-settings.php:4531
+#: admin/class-admin-settings.php:4558
 #, php-format
 msgid "%1$s active, %2$s expired"
 msgstr "%1$s actives, %2$s expirées"
 
-#: admin/class-admin-settings.php:4536
+#: admin/class-admin-settings.php:4563
 msgid "Size"
 msgstr "Taille"
 
-#: admin/class-admin-settings.php:4542
+#: admin/class-admin-settings.php:4569
 msgid "Clear all cache"
 msgstr "Vider tout le cache"
 
-#: admin/class-admin-settings.php:4545
+#: admin/class-admin-settings.php:4572
 msgid "Clean expired entries"
 msgstr "Nettoyer les entrées expirées"
 
-#: admin/class-admin-settings.php:4556
+#: admin/class-admin-settings.php:4583
 #: admin/class-quickstart.php:102
 #: admin/class-quickstart.php:103
 msgid "Quickstart"
 msgstr "Démarrage rapide"
 
-#: admin/class-admin-settings.php:4558
+#: admin/class-admin-settings.php:4585
 msgid "Re-run the quickstart to change mode, Community Access Key and the recommended protection. Existing settings stay in place."
 msgstr "Relancez le démarrage rapide pour changer de mode, de Community Access Key et de protection recommandée. Les réglages existants sont conservés."
 
-#: admin/class-admin-settings.php:4562
+#: admin/class-admin-settings.php:4589
 msgid "Open quickstart"
 msgstr "Ouvrir le démarrage rapide"
 
-#: admin/class-admin-settings.php:4580
+#: admin/class-admin-settings.php:4607
 msgid "Quick Actions"
 msgstr "Actions rapides"
 
-#: admin/class-admin-settings.php:4585
+#: admin/class-admin-settings.php:4612
 msgid "Connection Tests"
 msgstr "Tests de connexion"
 
-#: admin/class-admin-settings.php:4590
+#: admin/class-admin-settings.php:4617
 msgid "Test Database"
 msgstr "Tester la base de données"
 
-#: admin/class-admin-settings.php:4595
+#: admin/class-admin-settings.php:4622
 msgid "Test API"
 msgstr "Tester l'API"
 
-#: admin/class-admin-settings.php:4599
+#: admin/class-admin-settings.php:4626
 msgid "Enable WP_DEBUG for additional diagnostic tests."
 msgstr "Activez WP_DEBUG pour des tests de diagnostic supplémentaires."
 
-#: admin/class-admin-settings.php:4605
+#: admin/class-admin-settings.php:4632
 msgid "Reset Plugin"
 msgstr "Réinitialiser l'extension"
 
-#: admin/class-admin-settings.php:4606
+#: admin/class-admin-settings.php:4633
 msgid "Reset all plugin settings to defaults. This will not delete your blocked IPs or logs."
 msgstr "Réinitialise tous les réglages de l'extension à leurs valeurs par défaut. Vos IP bloquées et vos journaux ne seront pas supprimés."
 
-#: admin/class-admin-settings.php:4610
+#: admin/class-admin-settings.php:4637
 msgid "Reset Settings"
 msgstr "Réinitialiser les réglages"
 
-#: admin/class-admin-settings.php:4614
+#: admin/class-admin-settings.php:4641
 msgid "Reset All Data"
 msgstr "Réinitialiser toutes les données"
 
-#: admin/class-admin-settings.php:4660
+#: admin/class-admin-settings.php:4687
 msgid "No recent logs found"
 msgstr "Aucun journal récent"
 
-#: admin/class-admin-settings.php:4661
+#: admin/class-admin-settings.php:4688
 msgid "No logs in the last 24 hours. This might indicate a logging problem."
 msgstr "Aucun journal au cours des dernières 24 heures. Cela peut indiquer un problème de journalisation."
 
-#: admin/class-admin-settings.php:4663
+#: admin/class-admin-settings.php:4690
 msgid "Logging system operational"
 msgstr "Journalisation opérationnelle"
 
 #. translators: %s: timestamp of the most recent log entry
-#: admin/class-admin-settings.php:4665
+#: admin/class-admin-settings.php:4692
 #, php-format
 msgid "Last log entry: %s"
 msgstr "Dernière entrée du journal : %s"
 
-#: admin/class-admin-settings.php:4671
+#: admin/class-admin-settings.php:4698
 msgid "Log level is set to \"error\" - many events may not be logged."
 msgstr "Le niveau de journalisation est réglé sur \"error\", de nombreux événements risquent de ne pas être enregistrés."
 
-#: admin/class-admin-settings.php:4675
+#: admin/class-admin-settings.php:4702
 msgid "Logging system error"
 msgstr "Erreur de journalisation"
 
-#: admin/class-admin-settings.php:4688
+#: admin/class-admin-settings.php:4715
 msgid "Database tables missing"
 msgstr "Tables de base de données manquantes"
 
-#: admin/class-admin-settings.php:4689
+#: admin/class-admin-settings.php:4716
 msgid "Plugin tables not found. Try deactivating and reactivating the plugin."
 msgstr "Tables de l’extension introuvables. Essayez de désactiver puis de réactiver l’extension."
 
-#: admin/class-admin-settings.php:4691
+#: admin/class-admin-settings.php:4718
 msgid "Database operational"
 msgstr "Base de données opérationnelle"
 
 #. translators: %d: total number of log entries in the database
-#: admin/class-admin-settings.php:4697
+#: admin/class-admin-settings.php:4724
 #, php-format
 msgid "Total log entries: %d"
 msgstr "Nombre total d’entrées du journal : %d"
 
-#: admin/class-admin-settings.php:4701
+#: admin/class-admin-settings.php:4728
 msgid "Database error"
 msgstr "Erreur de base de données"
 
-#: admin/class-admin-settings.php:4707
-#: admin/class-admin-settings.php:4953
+#: admin/class-admin-settings.php:4734
+#: admin/class-admin-settings.php:4980
 msgid "Local Shield mode active"
 msgstr "Mode Local Shield actif"
 
-#: admin/class-admin-settings.php:4710
+#: admin/class-admin-settings.php:4737
 #: includes/class-api-client.php:389
 msgid "API not configured"
 msgstr "API non configurée"
 
-#: admin/class-admin-settings.php:4711
+#: admin/class-admin-settings.php:4738
 msgid "API key not set. Some features will not work."
 msgstr "Clé d’API non définie. Certaines fonctionnalités ne fonctionneront pas."
 
-#: admin/class-admin-settings.php:4719
+#: admin/class-admin-settings.php:4746
 msgid "API connection operational"
 msgstr "Connexion à l’API opérationnelle"
 
-#: admin/class-admin-settings.php:4720
+#: admin/class-admin-settings.php:4747
 msgid "API connection test successful."
 msgstr "Test de connexion à l’API réussi."
 
-#: admin/class-admin-settings.php:4723
+#: admin/class-admin-settings.php:4750
 msgid "API connection failed"
 msgstr "Échec de la connexion à l’API"
 
-#: admin/class-admin-settings.php:4724
+#: admin/class-admin-settings.php:4751
 msgid "Unknown API error"
 msgstr "Erreur d’API inconnue"
 
-#: admin/class-admin-settings.php:4729
+#: admin/class-admin-settings.php:4756
 msgid "API system error"
 msgstr "Erreur système de l’API"
 
-#: admin/class-admin-settings.php:4804
+#: admin/class-admin-settings.php:4831
 msgid "Access Key"
 msgstr "Clé d'accès"
 
-#: admin/class-admin-settings.php:4879
-#: admin/class-admin-settings.php:4880
+#: admin/class-admin-settings.php:4906
+#: admin/class-admin-settings.php:4907
 msgid "Unlimited"
 msgstr "Illimité"
 
-#: admin/class-admin-settings.php:4923
+#: admin/class-admin-settings.php:4950
 msgid "Join the hive, share threats, set a badge, and help every member stay protected"
 msgstr "Rejoignez le réseau, partagez les menaces, affichez un badge et aidez chaque membre à rester protégé"
 
-#: admin/class-admin-settings.php:4926
+#: admin/class-admin-settings.php:4953
 msgid "Community sections"
 msgstr "Sections de la communauté"
 
-#: admin/class-admin-settings.php:4942
+#: admin/class-admin-settings.php:4969
 msgid "Status has been refreshed."
 msgstr "Le statut a été actualisé."
 
-#: admin/class-admin-settings.php:4954
+#: admin/class-admin-settings.php:4981
 msgid "Running locally, shared reports and the account quota are off. Join the Community Network for shared threat intelligence."
 msgstr "Fonctionnement en local : les signalements partagés et le quota du compte sont désactivés. Rejoignez le Community Network pour partager les informations sur les menaces."
 
-#: admin/class-admin-settings.php:4957
-#: admin/class-admin-settings.php:5772
+#: admin/class-admin-settings.php:4984
+#: admin/class-admin-settings.php:5799
 #: admin/class-community-offer.php:140
 msgid "Switch to Community"
 msgstr "Passer en mode Community"
 
-#: admin/class-admin-settings.php:4969
+#: admin/class-admin-settings.php:4996
 msgid "API key is missing"
 msgstr "Clé d’API manquante"
 
-#: admin/class-admin-settings.php:4971
+#: admin/class-admin-settings.php:4998
 msgid "Community mode is active, but no API key is configured. Without a key, neither reports can be sent nor quota/tier can be queried."
 msgstr "Le mode Community est actif, mais aucune clé d’API n’est configurée. Sans clé, impossible d’envoyer des signalements ou de consulter le quota et l’offre."
 
-#: admin/class-admin-settings.php:4975
-#: admin/class-admin-settings.php:5772
+#: admin/class-admin-settings.php:5002
+#: admin/class-admin-settings.php:5799
 msgid "Add API key"
 msgstr "Ajouter une clé d’API"
 
-#: admin/class-admin-settings.php:4978
+#: admin/class-admin-settings.php:5005
 msgid "Create account"
 msgstr "Créer un compte"
 
-#: admin/class-admin-settings.php:4998
+#: admin/class-admin-settings.php:5025
 msgid "Your current status"
 msgstr "Votre statut actuel"
 
-#: admin/class-admin-settings.php:5001
+#: admin/class-admin-settings.php:5028
 msgid "Refresh status now"
 msgstr "Actualiser le statut"
 
-#: admin/class-admin-settings.php:5007
+#: admin/class-admin-settings.php:5034
 msgid "Refresh"
 msgstr "Actualiser"
 
-#: admin/class-admin-settings.php:5014
+#: admin/class-admin-settings.php:5041
 msgid "The status could not be fetched from the service right now. Please check your API key and internet connection, then try again."
 msgstr "Impossible de récupérer le statut auprès du service pour le moment. Vérifiez votre clé d’API et votre connexion Internet, puis réessayez."
 
-#: admin/class-admin-settings.php:5032
+#: admin/class-admin-settings.php:5059
 msgid "Honeypot Tier (unlimited)"
 msgstr "Offre honeypot (illimitée)"
 
-#: admin/class-admin-settings.php:5034
+#: admin/class-admin-settings.php:5061
 msgid "API Tier"
 msgstr "Offre API"
 
-#: admin/class-admin-settings.php:5053
+#: admin/class-admin-settings.php:5080
 msgid "∞"
 msgstr "∞"
 
-#: admin/class-admin-settings.php:5059
+#: admin/class-admin-settings.php:5086
 msgid "Reports available today"
 msgstr "Signalements disponibles aujourd’hui"
 
-#: admin/class-admin-settings.php:5077
+#: admin/class-admin-settings.php:5104
 msgid "Reports in queue"
 msgstr "Signalements en file d’attente"
 
 #. translators: %d: number of days
-#: admin/class-admin-settings.php:5093
+#: admin/class-admin-settings.php:5120
 #, php-format
 msgid "%d day"
 msgid_plural "%d days"
 msgstr[0] "%d jour"
 msgstr[1] "%d jours"
 
-#: admin/class-admin-settings.php:5095
+#: admin/class-admin-settings.php:5122
 msgid "None"
 msgstr "Aucun"
 
-#: admin/class-admin-settings.php:5099
+#: admin/class-admin-settings.php:5126
 msgid "Oldest report"
 msgstr "Signalement le plus ancien"
 
-#: admin/class-admin-settings.php:5106
+#: admin/class-admin-settings.php:5133
 msgid "Notice:"
 msgstr "Remarque :"
 
 #. translators: %s: reset date/time
-#: admin/class-admin-settings.php:5115
+#: admin/class-admin-settings.php:5142
 #, php-format
 msgid "Reset: %s"
 msgstr "Réinitialisation : %s"
 
 #. translators: %d: days to clear queue
-#: admin/class-admin-settings.php:5131
+#: admin/class-admin-settings.php:5158
 #, php-format
 msgid "At current quota, the queue will clear in about %d days."
 msgstr "Avec le quota actuel, la file d’attente sera vidée dans environ %d jours."
 
-#: admin/class-admin-settings.php:5153
+#: admin/class-admin-settings.php:5180
 msgid "Honeypot program (free!)"
 msgstr "Programme honeypot (gratuit !)"
 
-#: admin/class-admin-settings.php:5157
+#: admin/class-admin-settings.php:5184
 msgid "Running a honeypot server? Join our honeypot network and enjoy special benefits:"
 msgstr "Vous exploitez un serveur honeypot ? Rejoignez notre réseau honeypot et profitez d’avantages particuliers :"
 
-#: admin/class-admin-settings.php:5161
+#: admin/class-admin-settings.php:5188
 msgid "Unlimited reports"
 msgstr "Signalements illimités"
 
-#: admin/class-admin-settings.php:5161
+#: admin/class-admin-settings.php:5188
 msgid "No daily limits"
 msgstr "Aucune limite quotidienne"
 
-#: admin/class-admin-settings.php:5162
+#: admin/class-admin-settings.php:5189
 msgid "Higher weighting"
 msgstr "Pondération plus élevée"
 
-#: admin/class-admin-settings.php:5162
+#: admin/class-admin-settings.php:5189
 msgid "Your reports count more"
 msgstr "Vos signalements comptent davantage"
 
-#: admin/class-admin-settings.php:5163
+#: admin/class-admin-settings.php:5190
 msgid "Special API keys"
 msgstr "Clés d’API spéciales"
 
-#: admin/class-admin-settings.php:5163
+#: admin/class-admin-settings.php:5190
 msgid "Optimised for automated systems"
 msgstr "Optimisées pour les systèmes automatisés"
 
-#: admin/class-admin-settings.php:5164
+#: admin/class-admin-settings.php:5191
 msgid "Community recognition"
 msgstr "Reconnaissance de la communauté"
 
-#: admin/class-admin-settings.php:5164
+#: admin/class-admin-settings.php:5191
 msgid "Visible as an active contributor"
 msgstr "Visible comme contributeur actif"
 
-#: admin/class-admin-settings.php:5168
+#: admin/class-admin-settings.php:5195
 msgid "Learn more about the honeypot program"
 msgstr "En savoir plus sur le programme honeypot"
 
-#: admin/class-admin-settings.php:5241
+#: admin/class-admin-settings.php:5268
 msgid "ReportedIP Hive Pro add-on"
 msgstr "Module complémentaire ReportedIP Hive Pro"
 
 #. translators: %s: version number of the add-on
-#: admin/class-admin-settings.php:5250
+#: admin/class-admin-settings.php:5277
 #, php-format
 msgid "The add-on is installed and active, version %s."
 msgstr "Le module complémentaire est installé et actif, version %s."
 
-#: admin/class-admin-settings.php:5251
+#: admin/class-admin-settings.php:5278
 msgid "The add-on is installed and active."
 msgstr "Le module complémentaire est installé et actif."
 
-#: admin/class-admin-settings.php:5259
+#: admin/class-admin-settings.php:5286
 msgid "The ReportedIP Hive Pro add-on adds the features below to this plugin. Download it from your account dashboard at reportedip.com, upload it in the Network Admin under Plugins, Add New Plugin and activate it network-wide; it works with the Community Access Key of this network."
 msgstr "Le module complémentaire ReportedIP Hive Pro ajoute à cette extension les fonctionnalités ci-dessous. Téléchargez-le depuis le tableau de bord de votre compte sur reportedip.com, téléversez-le dans l’administration du réseau sous Extensions, Ajouter une extension et activez-le sur tout le réseau ; il fonctionne avec la Community Access Key de ce réseau."
 
-#: admin/class-admin-settings.php:5261
+#: admin/class-admin-settings.php:5288
 msgid "The ReportedIP Hive Pro add-on adds the features below to this plugin. Download it from your account dashboard at reportedip.com and upload it under Plugins, Add New Plugin; it works with the Community Access Key of this site."
 msgstr "Le module complémentaire ReportedIP Hive Pro ajoute à cette extension les fonctionnalités ci-dessous. Téléchargez-le depuis le tableau de bord de votre compte sur reportedip.com et téléversez-le dans Extensions, Ajouter une extension ; il fonctionne avec la Community Access Key de ce site."
 
-#: admin/class-admin-settings.php:5266
+#: admin/class-admin-settings.php:5293
 msgid "Open your account"
 msgstr "Ouvrir votre compte"
 
-#: admin/class-admin-settings.php:5267
-#: admin/class-admin-settings.php:5796
+#: admin/class-admin-settings.php:5294
+#: admin/class-admin-settings.php:5823
 #: admin/class-protection-page.php:594
 #: admin/class-protection-page.php:640
 #: admin/class-quickstart.php:520
 msgid "Learn more"
 msgstr "En savoir plus"
 
-#: admin/class-admin-settings.php:5277
+#: admin/class-admin-settings.php:5304
 msgid "Open in Protection Settings"
 msgstr "Ouvrir dans Réglages de protection"
 
-#: admin/class-admin-settings.php:5294
+#: admin/class-admin-settings.php:5321
 msgid "Available"
 msgstr "Disponible"
 
-#: admin/class-admin-settings.php:5296
-#: admin/class-admin-settings.php:5301
+#: admin/class-admin-settings.php:5323
+#: admin/class-admin-settings.php:5328
 msgid "Needs the Community Network"
 msgstr "Nécessite le Community Network"
 
-#: admin/class-admin-settings.php:5298
+#: admin/class-admin-settings.php:5325
 msgid "Not included in your account"
 msgstr "Non inclus dans votre compte"
 
-#: admin/class-admin-settings.php:5332
-#: admin/class-admin-settings.php:5697
-#: admin/class-admin-settings.php:5777
+#: admin/class-admin-settings.php:5359
+#: admin/class-admin-settings.php:5724
+#: admin/class-admin-settings.php:5804
 msgid "Footer badge"
 msgstr "Badge de pied de page"
 
-#: admin/class-admin-settings.php:5338
-#: admin/class-admin-settings.php:5701
+#: admin/class-admin-settings.php:5365
+#: admin/class-admin-settings.php:5728
 msgid "Shield icon"
 msgstr "Icône bouclier"
 
-#: admin/class-admin-settings.php:5344
+#: admin/class-admin-settings.php:5371
 msgid "Threat counter"
 msgstr "Compteur de menaces"
 
-#: admin/class-admin-settings.php:5350
+#: admin/class-admin-settings.php:5377
 msgid "Community banner"
 msgstr "Bannière communautaire"
 
-#: admin/class-admin-settings.php:5356
+#: admin/class-admin-settings.php:5383
 #: includes/class-mode-manager.php:713
 msgid "Contributor"
 msgstr "Contributeur"
 
-#: admin/class-admin-settings.php:5362
+#: admin/class-admin-settings.php:5389
 msgid "Login shield"
 msgstr "Bouclier de connexion"
 
-#: admin/class-admin-settings.php:5370
+#: admin/class-admin-settings.php:5397
 msgid "Attacks blocked, lifetime"
 msgstr "Attaques bloquées, au total"
 
-#: admin/class-admin-settings.php:5371
+#: admin/class-admin-settings.php:5398
 #: admin/class-dashboard-widget.php:149
 msgid "Attacks blocked, last 30 days"
 msgstr "Attaques bloquées, 30 derniers jours"
 
-#: admin/class-admin-settings.php:5372
+#: admin/class-admin-settings.php:5399
 msgid "Reports shared, lifetime"
 msgstr "Signalements partagés, au total"
 
-#: admin/class-admin-settings.php:5373
+#: admin/class-admin-settings.php:5400
 msgid "Reports shared this month"
 msgstr "Signalements partagés ce mois-ci"
 
-#: admin/class-admin-settings.php:5375
-#: admin/class-admin-settings.php:5407
+#: admin/class-admin-settings.php:5402
+#: admin/class-admin-settings.php:5434
 #: includes/class-frontend-shortcodes.php:365
 msgid "Trusted IPs"
 msgstr "IP de confiance"
 
-#: admin/class-admin-settings.php:5376
+#: admin/class-admin-settings.php:5403
 msgid "Failed logins blocked, last 30 days"
 msgstr "Échecs de connexion bloqués, 30 derniers jours"
 
-#: admin/class-admin-settings.php:5377
+#: admin/class-admin-settings.php:5404
 msgid "Spam comments stopped, last 30 days"
 msgstr "Commentaires indésirables stoppés, 30 derniers jours"
 
-#: admin/class-admin-settings.php:5381
+#: admin/class-admin-settings.php:5408
 msgid "Background"
 msgstr "Arrière-plan"
 
-#: admin/class-admin-settings.php:5382
+#: admin/class-admin-settings.php:5409
 msgid "Gradient stop"
 msgstr "Arrêt du dégradé"
 
-#: admin/class-admin-settings.php:5383
+#: admin/class-admin-settings.php:5410
 msgid "Foreground"
 msgstr "Premier plan"
 
-#: admin/class-admin-settings.php:5384
+#: admin/class-admin-settings.php:5411
 msgid "Border"
 msgstr "Bordure"
 
-#: admin/class-admin-settings.php:5395
+#: admin/class-admin-settings.php:5422
 #: includes/class-frontend-shortcodes.php:347
 msgid "attacks blocked"
 msgstr "attaques bloquées"
 
-#: admin/class-admin-settings.php:5396
-#: admin/class-admin-settings.php:5400
+#: admin/class-admin-settings.php:5423
+#: admin/class-admin-settings.php:5427
 #: includes/class-frontend-shortcodes.php:348
 #: includes/class-frontend-shortcodes.php:391
 msgid "Active threat protection"
 msgstr "Protection active contre les menaces"
 
-#: admin/class-admin-settings.php:5399
+#: admin/class-admin-settings.php:5426
 #: includes/class-frontend-shortcodes.php:390
 msgid "attacks blocked (30 days)"
 msgstr "attaques bloquées (30 jours)"
 
-#: admin/class-admin-settings.php:5404
+#: admin/class-admin-settings.php:5431
 #: includes/class-frontend-shortcodes.php:360
 msgid "Active IP protection"
 msgstr "Protection IP active"
 
-#: admin/class-admin-settings.php:5408
+#: admin/class-admin-settings.php:5435
 #: includes/class-frontend-shortcodes.php:366
 msgid "Trust-aware filtering"
 msgstr "Filtrage basé sur la confiance"
 
-#: admin/class-admin-settings.php:5411
+#: admin/class-admin-settings.php:5438
 #: includes/class-frontend-shortcodes.php:371
 msgid "Failed logins blocked (30 days)"
 msgstr "Échecs de connexion bloqués (30 jours)"
 
-#: admin/class-admin-settings.php:5412
+#: admin/class-admin-settings.php:5439
 #: includes/class-frontend-shortcodes.php:372
 msgid "Brute-force protection"
 msgstr "Protection contre la force brute"
 
-#: admin/class-admin-settings.php:5415
+#: admin/class-admin-settings.php:5442
 #: includes/class-frontend-shortcodes.php:377
 msgid "Spam comments stopped (30 days)"
 msgstr "Commentaires indésirables stoppés (30 jours)"
 
-#: admin/class-admin-settings.php:5416
+#: admin/class-admin-settings.php:5443
 #: includes/class-frontend-shortcodes.php:378
 msgid "Comment spam protection"
 msgstr "Protection contre le spam de commentaires"
 
-#: admin/class-admin-settings.php:5419
+#: admin/class-admin-settings.php:5446
 #: includes/class-frontend-shortcodes.php:383
 msgid "reports shared this month"
 msgstr "signalements partagés ce mois-ci"
 
-#: admin/class-admin-settings.php:5420
+#: admin/class-admin-settings.php:5447
 #: includes/class-frontend-shortcodes.php:384
 msgid "Community contributor"
 msgstr "Contributeur de la communauté"
 
-#: admin/class-admin-settings.php:5423
+#: admin/class-admin-settings.php:5450
 #: includes/class-frontend-shortcodes.php:196
 #: includes/class-frontend-shortcodes.php:353
 msgid "IPs reported to the community"
 msgstr "IP signalées à la communauté"
 
-#: admin/class-admin-settings.php:5424
+#: admin/class-admin-settings.php:5451
 #: includes/class-frontend-shortcodes.php:354
 msgid "Active community member"
 msgstr "Membre actif de la communauté"
 
-#: admin/class-admin-settings.php:5435
+#: admin/class-admin-settings.php:5462
 #: admin/class-two-factor-admin.php:406
 #: includes/class-two-factor-onboarding.php:440
 msgid "Copied!"
 msgstr "Copié !"
 
-#: admin/class-admin-settings.php:5436
+#: admin/class-admin-settings.php:5463
 msgid "Copy this shortcode:"
 msgstr "Copiez ce code court :"
 
-#: admin/class-admin-settings.php:5446
+#: admin/class-admin-settings.php:5473
 msgid "Build your own banner"
 msgstr "Créez votre propre bannière"
 
-#: admin/class-admin-settings.php:5451
+#: admin/class-admin-settings.php:5478
 msgid "Pick a template, adjust a few options and copy the shortcode into any post, page, widget or template. The preview already shows the real numbers of this site."
 msgstr "Choisissez un modèle, ajustez quelques options et copiez le code court dans un article, une page, un widget ou un modèle. L’aperçu affiche déjà les vrais chiffres de ce site."
 
-#: admin/class-admin-settings.php:5454
+#: admin/class-admin-settings.php:5481
 msgid "Templates"
 msgstr "Modèles"
 
-#: admin/class-admin-settings.php:5463
-#: admin/class-admin-settings.php:5694
+#: admin/class-admin-settings.php:5490
+#: admin/class-admin-settings.php:5721
 msgid "Variant"
 msgstr "Variante"
 
-#: admin/class-admin-settings.php:5465
+#: admin/class-admin-settings.php:5492
 msgid "Badge, compact pill"
 msgstr "Badge, pastille compacte"
 
-#: admin/class-admin-settings.php:5466
+#: admin/class-admin-settings.php:5493
 msgid "Stat, single big number"
 msgstr "Statistique, un seul grand nombre"
 
-#: admin/class-admin-settings.php:5467
+#: admin/class-admin-settings.php:5494
 msgid "Banner, full marketing block"
 msgstr "Bannière, bloc promotionnel complet"
 
-#: admin/class-admin-settings.php:5468
+#: admin/class-admin-settings.php:5495
 msgid "Shield, icon only"
 msgstr "Bouclier, icône seule"
 
-#: admin/class-admin-settings.php:5473
+#: admin/class-admin-settings.php:5500
 msgid "Number shown"
 msgstr "Nombre affiché"
 
-#: admin/class-admin-settings.php:5482
+#: admin/class-admin-settings.php:5509
 msgid "Wording"
 msgstr "Formulation"
 
-#: admin/class-admin-settings.php:5491
+#: admin/class-admin-settings.php:5518
 msgid "Theme"
 msgstr "Thème"
 
-#: admin/class-admin-settings.php:5492
+#: admin/class-admin-settings.php:5519
 msgid "Dark"
 msgstr "Sombre"
 
-#: admin/class-admin-settings.php:5493
+#: admin/class-admin-settings.php:5520
 msgid "Light"
 msgstr "Clair"
 
-#: admin/class-admin-settings.php:5497
+#: admin/class-admin-settings.php:5524
 msgid "Alignment"
 msgstr "Alignement"
 
-#: admin/class-admin-settings.php:5498
-#: admin/class-admin-settings.php:5709
+#: admin/class-admin-settings.php:5525
+#: admin/class-admin-settings.php:5736
 #: admin/class-protection-page.php:967
 msgid "Left"
 msgstr "Gauche"
 
-#: admin/class-admin-settings.php:5499
-#: admin/class-admin-settings.php:5713
+#: admin/class-admin-settings.php:5526
+#: admin/class-admin-settings.php:5740
 msgid "Center"
 msgstr "Centre"
 
-#: admin/class-admin-settings.php:5500
-#: admin/class-admin-settings.php:5717
+#: admin/class-admin-settings.php:5527
+#: admin/class-admin-settings.php:5744
 #: admin/class-protection-page.php:969
 msgid "Right"
 msgstr "Droite"
 
-#: admin/class-admin-settings.php:5504
+#: admin/class-admin-settings.php:5531
 msgid "Colours, texts and all attributes"
 msgstr "Couleurs, textes et tous les attributs"
 
-#: admin/class-admin-settings.php:5511
+#: admin/class-admin-settings.php:5538
 msgid "reset"
 msgstr "réinitialiser"
 
-#: admin/class-admin-settings.php:5519
+#: admin/class-admin-settings.php:5546
 msgid "Headline override"
 msgstr "Titre personnalisé"
 
-#: admin/class-admin-settings.php:5520
-#: admin/class-admin-settings.php:5525
+#: admin/class-admin-settings.php:5547
+#: admin/class-admin-settings.php:5552
 msgid "Leave empty to use the wording above"
 msgstr "Laissez vide pour utiliser la formulation ci-dessus"
 
-#: admin/class-admin-settings.php:5524
+#: admin/class-admin-settings.php:5551
 msgid "Label override"
 msgstr "Libellé personnalisé"
 
-#: admin/class-admin-settings.php:5530
+#: admin/class-admin-settings.php:5557
 msgid "Show the pulsing live dot"
 msgstr "Afficher le point animé en direct"
 
-#: admin/class-admin-settings.php:5534
+#: admin/class-admin-settings.php:5561
 msgid "Shortcodes"
 msgstr "Codes courts"
 
-#: admin/class-admin-settings.php:5535
+#: admin/class-admin-settings.php:5562
 msgid "type"
 msgstr "type"
 
-#: admin/class-admin-settings.php:5536
+#: admin/class-admin-settings.php:5563
 msgid "tone"
 msgstr "tone"
 
-#: admin/class-admin-settings.php:5537
+#: admin/class-admin-settings.php:5564
 msgid "bg"
 msgstr "bg"
 
-#: admin/class-admin-settings.php:5538
+#: admin/class-admin-settings.php:5565
 msgid "color"
 msgstr "color"
 
-#: admin/class-admin-settings.php:5539
+#: admin/class-admin-settings.php:5566
 msgid "border"
 msgstr "border"
 
-#: admin/class-admin-settings.php:5540
+#: admin/class-admin-settings.php:5567
 msgid "intro"
 msgstr "intro"
 
-#: admin/class-admin-settings.php:5541
+#: admin/class-admin-settings.php:5568
 msgid "label"
 msgstr "label"
 
-#: admin/class-admin-settings.php:5542
+#: admin/class-admin-settings.php:5569
 msgid "live"
 msgstr "live"
 
-#: admin/class-admin-settings.php:5543
+#: admin/class-admin-settings.php:5570
 msgid "theme"
 msgstr "theme"
 
-#: admin/class-admin-settings.php:5544
+#: admin/class-admin-settings.php:5571
 msgid "align"
 msgstr "align"
 
-#: admin/class-admin-settings.php:5552
+#: admin/class-admin-settings.php:5579
 msgid "Your shortcode"
 msgstr "Votre code court"
 
-#: admin/class-admin-settings.php:5555
+#: admin/class-admin-settings.php:5582
 #: admin/class-protection-page.php:1577
 #: admin/class-two-factor-admin.php:411
 #: templates/two-factor-onboarding.php:304
@@ -2698,160 +2706,160 @@ msgstr "Votre code court"
 msgid "Copy"
 msgstr "Copier"
 
-#: admin/class-admin-settings.php:5558
+#: admin/class-admin-settings.php:5585
 msgid "Paste it into any post, page, widget or template. The banner renders with exactly these settings and links back to reportedip.com."
 msgstr "Collez-le dans un article, une page, un widget ou un modèle. La bannière s’affiche avec exactement ces réglages et renvoie vers reportedip.com."
 
-#: admin/class-admin-settings.php:5585
+#: admin/class-admin-settings.php:5612
 msgid "You are part of the hive"
 msgstr "Vous faites partie de la ruche"
 
-#: admin/class-admin-settings.php:5588
+#: admin/class-admin-settings.php:5615
 msgid "ReportedIP works like a swarm: every site that shares the threats it sees, and links back to the network, makes all of us faster at spotting the next attack. Two things take a minute and help everyone, share your blocks and set a footer badge."
 msgstr "ReportedIP fonctionne comme un essaim : chaque site qui partage les menaces qu’il observe et renvoie vers le réseau nous aide tous à repérer plus vite la prochaine attaque. Deux gestes prennent une minute et aident tout le monde : partager vos blocages et ajouter un badge en pied de page."
 
 #. translators: %s: formatted number of threats this site has shared.
-#: admin/class-admin-settings.php:5596
+#: admin/class-admin-settings.php:5623
 #, php-format
 msgid "So far your site has shared <strong>%s threats</strong> with the community. Thank you."
 msgstr "Jusqu’ici, votre site a partagé <strong>%s menaces</strong> avec la communauté. Merci."
 
-#: admin/class-admin-settings.php:5632
+#: admin/class-admin-settings.php:5659
 msgid "Set your badge, in one click"
 msgstr "Ajoutez votre badge en un clic"
 
-#: admin/class-admin-settings.php:5641
+#: admin/class-admin-settings.php:5668
 msgid "Saved. Thank you for backing the hive."
 msgstr "Enregistré. Merci de soutenir la ruche."
 
-#: admin/class-admin-settings.php:5649
+#: admin/class-admin-settings.php:5676
 msgid "Your badge is live."
 msgstr "Votre badge est en ligne."
 
-#: admin/class-admin-settings.php:5650
+#: admin/class-admin-settings.php:5677
 msgid "Your site now links back to the network and shows as a community member. You can change the look below."
 msgstr "Votre site renvoie désormais vers le réseau et apparaît comme membre de la communauté. Vous pouvez modifier son apparence ci-dessous."
 
-#: admin/class-admin-settings.php:5655
+#: admin/class-admin-settings.php:5682
 msgid "Show a small \"Protected by ReportedIP Hive\" badge in your footer. It is the quickest way to support the community, and it puts your site on the map."
 msgstr "Affichez un petit badge « Protected by ReportedIP Hive » dans votre pied de page. C’est le moyen le plus rapide de soutenir la communauté, et cela rend votre site visible."
 
-#: admin/class-admin-settings.php:5658
+#: admin/class-admin-settings.php:5685
 msgid "Strengthens the network, more links mean more sites discover the shared protection."
 msgstr "Renforce le réseau : plus de liens, plus de sites qui découvrent la protection partagée."
 
-#: admin/class-admin-settings.php:5659
+#: admin/class-admin-settings.php:5686
 msgid "Makes your site visible as an active contributor, not just a consumer."
 msgstr "Montre votre site comme contributeur actif, pas seulement comme utilisateur."
 
-#: admin/class-admin-settings.php:5660
+#: admin/class-admin-settings.php:5687
 msgid "Clean, real HTML link inside Shadow DOM, search engines credit your site and your theme cannot override the design."
 msgstr "Un vrai lien HTML propre dans le Shadow DOM : les moteurs de recherche le comptent pour votre site et votre thème ne peut pas modifier le design."
 
-#: admin/class-admin-settings.php:5677
+#: admin/class-admin-settings.php:5704
 msgid "Live preview, updates as you change the variant and position below."
 msgstr "Aperçu en direct, mis à jour quand vous changez la variante et la position ci-dessous."
 
-#: admin/class-admin-settings.php:5686
+#: admin/class-admin-settings.php:5713
 msgid "Show a \"Protected by ReportedIP Hive\" badge in the site footer"
 msgstr "Afficher un badge « Protected by ReportedIP Hive » dans le pied de page du site"
 
-#: admin/class-admin-settings.php:5689
+#: admin/class-admin-settings.php:5716
 msgid "Renders automatically at the bottom of every front-end page. No shortcode placement needed."
 msgstr "S’affiche automatiquement en bas de chaque page publique. Aucun code court à placer."
 
-#: admin/class-admin-settings.php:5706
+#: admin/class-admin-settings.php:5733
 msgid "Position"
 msgstr "Position"
 
-#: admin/class-admin-settings.php:5721
+#: admin/class-admin-settings.php:5748
 msgid "Below content"
 msgstr "Sous le contenu"
 
-#: admin/class-admin-settings.php:5724
+#: admin/class-admin-settings.php:5751
 msgid "Below content renders the badge as a full-width row directly below your theme footer, works across classic and block themes."
 msgstr "« Sous le contenu » affiche le badge sur une ligne pleine largeur juste sous le pied de page du thème. Fonctionne avec les thèmes classiques et les thèmes blocs."
 
-#: admin/class-admin-settings.php:5762
+#: admin/class-admin-settings.php:5789
 msgid "Share threats"
 msgstr "Partager les menaces"
 
 #. translators: %s: number of reports shared in the last 30 days.
-#: admin/class-admin-settings.php:5767
+#: admin/class-admin-settings.php:5794
 #, php-format
 msgid "%s shared in the last 30 days"
 msgstr "%s partagées ces 30 derniers jours"
 
-#: admin/class-admin-settings.php:5768
+#: admin/class-admin-settings.php:5795
 msgid "Connected, nothing shared yet"
 msgstr "Connecté, rien de partagé pour l’instant"
 
-#: admin/class-admin-settings.php:5769
+#: admin/class-admin-settings.php:5796
 msgid "Local Shield, not sharing"
 msgstr "Local Shield, sans partage"
 
-#: admin/class-admin-settings.php:5780
+#: admin/class-admin-settings.php:5807
 msgid "Live, linking back to the hive"
 msgstr "En ligne, renvoie vers la ruche"
 
-#: admin/class-admin-settings.php:5781
+#: admin/class-admin-settings.php:5808
 msgid "Not set, one click activates it"
 msgstr "Non défini, un clic suffit pour l’activer"
 
-#: admin/class-admin-settings.php:5784
+#: admin/class-admin-settings.php:5811
 msgid "Set the badge"
 msgstr "Ajouter le badge"
 
-#: admin/class-admin-settings.php:5789
+#: admin/class-admin-settings.php:5816
 #: includes/class-mode-manager.php:750
 msgid "Honeypot"
 msgstr "Honeypot"
 
-#: admin/class-admin-settings.php:5792
+#: admin/class-admin-settings.php:5819
 msgid "Active, unlimited, higher weighting"
 msgstr "Actif, illimité, pondération plus élevée"
 
-#: admin/class-admin-settings.php:5793
+#: admin/class-admin-settings.php:5820
 msgid "Run a honeypot for extra impact"
 msgstr "Exploitez un honeypot pour plus d’impact"
 
-#: admin/class-admin-settings.php:5806
+#: admin/class-admin-settings.php:5833
 msgid "Your contribution & activity"
 msgstr "Votre contribution et votre activité"
 
-#: admin/class-admin-settings.php:5846
+#: admin/class-admin-settings.php:5873
 msgid "Last 30 days"
 msgstr "30 derniers jours"
 
-#: admin/class-admin-settings.php:5851
+#: admin/class-admin-settings.php:5878
 msgid "Security events"
 msgstr "Événements de sécurité"
 
-#: admin/class-admin-settings.php:5855
+#: admin/class-admin-settings.php:5882
 msgid "IPs blocked"
 msgstr "IP bloquées"
 
-#: admin/class-admin-settings.php:5859
+#: admin/class-admin-settings.php:5886
 msgid "Reported to community"
 msgstr "Signalées à la communauté"
 
-#: admin/class-admin-settings.php:5863
+#: admin/class-admin-settings.php:5890
 msgid "Failed logins"
 msgstr "Échecs de connexion"
 
-#: admin/class-admin-settings.php:5867
+#: admin/class-admin-settings.php:5894
 msgid "Comment spam"
 msgstr "Spam de commentaires"
 
-#: admin/class-admin-settings.php:5871
+#: admin/class-admin-settings.php:5898
 msgid "Reputation blocks"
 msgstr "Blocages par réputation"
 
-#: admin/class-admin-settings.php:5876
+#: admin/class-admin-settings.php:5903
 msgid "API calls (lifetime)"
 msgstr "Appels API (total)"
 
-#: admin/class-admin-settings.php:5880
+#: admin/class-admin-settings.php:5907
 msgid "API success rate"
 msgstr "Taux de réussite API"
 
@@ -2882,7 +2890,7 @@ msgstr "Tentatives"
 #: admin/class-two-factor-admin.php:409
 #: includes/class-two-factor-onboarding.php:357
 #: includes/class-two-factor.php:2325
-#: reportedip-hive.php:1094
+#: reportedip-hive.php:1096
 msgid "Error"
 msgstr "Erreur"
 
@@ -3181,113 +3189,117 @@ msgstr "Impossible de changer de mode. Veuillez réessayer."
 msgid "Mode changed to %s"
 msgstr "Mode changé en %s"
 
-#: admin/class-dashboard-next-steps.php:153
-#: admin/class-dashboard-next-steps.php:158
-#: admin/class-dashboard-next-steps.php:185
+#: admin/class-dashboard-next-steps.php:164
+#: admin/class-dashboard-next-steps.php:169
+#: admin/class-dashboard-next-steps.php:201
 #: admin/class-protection-page.php:1514
 msgid "Switch on"
 msgstr "Activer"
 
-#: admin/class-dashboard-next-steps.php:162
+#: admin/class-dashboard-next-steps.php:173
 msgid "Enter a key"
 msgstr "Saisir une clé"
 
-#: admin/class-dashboard-next-steps.php:166
+#: admin/class-dashboard-next-steps.php:177
 #: includes/class-two-factor-recommend.php:327
 msgid "Set up now"
 msgstr "Configurer maintenant"
 
-#: admin/class-dashboard-next-steps.php:172
-#: admin/class-dashboard-next-steps.php:178
+#: admin/class-dashboard-next-steps.php:181
+msgid "Install the scanner"
+msgstr "Installer le scanner"
+
+#: admin/class-dashboard-next-steps.php:188
+#: admin/class-dashboard-next-steps.php:194
 #: admin/class-protection-page.php:1514
 msgid "Open the setting"
 msgstr "Ouvrir le réglage"
 
-#: admin/class-dashboard-next-steps.php:273
+#: admin/class-dashboard-next-steps.php:289
 msgid "Community protection is not connected."
 msgstr "La protection communautaire n’est pas connectée."
 
-#: admin/class-dashboard-next-steps.php:274
+#: admin/class-dashboard-next-steps.php:290
 msgid "Connect now"
 msgstr "Connecter maintenant"
 
 #. translators: %s: human-readable time span until the daily quota resets
-#: admin/class-dashboard-next-steps.php:287
+#: admin/class-dashboard-next-steps.php:303
 #, php-format
 msgid "Resets in %s."
 msgstr "Réinitialisation dans %s."
 
 #. translators: 1: plan name, 2: date
-#: admin/class-dashboard-next-steps.php:304
+#: admin/class-dashboard-next-steps.php:320
 #, php-format
 msgid "Protection active since %2$s on the %1$s recommendation."
 msgstr "Protection active depuis le %2$s selon la recommandation %1$s."
 
 #. translators: %s: plan name
-#: admin/class-dashboard-next-steps.php:307
+#: admin/class-dashboard-next-steps.php:323
 #, php-format
 msgid "Protection active on the %s recommendation."
 msgstr "Protection active selon la recommandation %s."
 
-#: admin/class-dashboard-next-steps.php:310
+#: admin/class-dashboard-next-steps.php:326
 msgid "Community Network connected."
 msgstr "Community Network connecté."
 
 #. translators: %d: number of settings that differ from the recommendation
-#: admin/class-dashboard-next-steps.php:317
+#: admin/class-dashboard-next-steps.php:333
 #, php-format
 msgid "Adjusted (%d setting)."
 msgid_plural "Adjusted (%d settings)."
 msgstr[0] "Ajusté (%d réglage)."
 msgstr[1] "Ajusté (%d réglages)."
 
-#: admin/class-dashboard-next-steps.php:395
+#: admin/class-dashboard-next-steps.php:435
 msgid "Next steps"
 msgstr "Prochaines étapes"
 
-#: admin/class-dashboard-next-steps.php:423
+#: admin/class-dashboard-next-steps.php:463
 msgid "my-secret-door"
 msgstr "ma-porte-secrete"
 
-#: admin/class-dashboard-next-steps.php:442
+#: admin/class-dashboard-next-steps.php:483
 msgid "Not now"
 msgstr "Pas maintenant"
 
-#: admin/class-dashboard-next-steps.php:449
+#: admin/class-dashboard-next-steps.php:490
 msgid "The suggestions come from the protection check of this site: open points that raise the detection or hardening score the most, plus steps the setup still misses. A suggestion you hide with \"Not now\" comes back after 7 days."
 msgstr "Les suggestions viennent du contrôle de protection de ce site : les points ouverts qui font le plus monter le score de détection ou de renforcement, et les étapes qui manquent encore à la configuration. Une suggestion masquée avec « Pas maintenant » revient au bout de 7 jours."
 
 #. translators: %d: number of further suggestions
-#: admin/class-dashboard-next-steps.php:454
+#: admin/class-dashboard-next-steps.php:495
 #, php-format
 msgid "%d more suggestion follows once these are done."
 msgid_plural "%d more suggestions follow once these are done."
 msgstr[0] "%d autre suggestion suit une fois celles-ci faites."
 msgstr[1] "%d autres suggestions suivent une fois celles-ci faites."
 
-#: admin/class-dashboard-next-steps.php:482
+#: admin/class-dashboard-next-steps.php:523
 #: admin/class-protection-page.php:1757
 msgid "Protection areas"
 msgstr "Domaines de protection"
 
-#: admin/class-dashboard-next-steps.php:483
+#: admin/class-dashboard-next-steps.php:524
 msgid "Every area of the Protection Settings with its current state. The points show what the scores gain once an area is switched on."
 msgstr "Chaque domaine de la page Réglages de protection avec son état actuel. Les points indiquent ce que les scores gagnent une fois le domaine activé."
 
-#: admin/class-dashboard-next-steps.php:538
+#: admin/class-dashboard-next-steps.php:579
 msgid "Extended Protection is on. The server picks it up within five minutes."
 msgstr "La protection étendue est activée. Le serveur la prend en compte dans les cinq minutes."
 
-#: admin/class-dashboard-next-steps.php:539
+#: admin/class-dashboard-next-steps.php:580
 msgid "Extended Protection could not be switched on here. Server & Maintenance shows the manual options."
 msgstr "La protection étendue n’a pas pu être activée ici. Serveur & maintenance montre les options manuelles."
 
-#: admin/class-dashboard-next-steps.php:546
+#: admin/class-dashboard-next-steps.php:587
 #: admin/class-protection-page.php:1937
 msgid "Rejected."
 msgstr "Refusé."
 
-#: admin/class-dashboard-next-steps.php:551
+#: admin/class-dashboard-next-steps.php:592
 msgid "Done."
 msgstr "Terminé."
 
@@ -3372,7 +3384,7 @@ msgstr "Entrées de journal"
 #: includes/class-two-factor-notifications.php:98
 #: includes/class-two-factor-notifications.php:313
 #: includes/class-two-factor-notifications.php:327
-#: reportedip-hive.php:1145
+#: reportedip-hive.php:1147
 msgid "Time"
 msgstr "Heure"
 
@@ -3387,7 +3399,7 @@ msgstr "Détails"
 
 #: admin/class-logs-table.php:79
 #: admin/class-logs-table.php:152
-#: reportedip-hive.php:1157
+#: reportedip-hive.php:1159
 msgid "Whitelist IP"
 msgstr "Ajouter l’IP à la liste blanche"
 
@@ -6526,12 +6538,12 @@ msgid "Action"
 msgstr "Action"
 
 #: includes/class-logger.php:170
-#: reportedip-hive.php:1139
+#: reportedip-hive.php:1141
 msgid "Yes"
 msgstr "Oui"
 
 #: includes/class-logger.php:170
-#: reportedip-hive.php:1140
+#: reportedip-hive.php:1142
 msgid "No"
 msgstr "Non"
 
@@ -6950,157 +6962,165 @@ msgstr "Un cache de pages livre les pages avant que WordPress n’ajoute les en-
 msgid "Local Shield blocks what it sees itself. With a free Community Access Key the site also refuses addresses the network already knows."
 msgstr "Local Shield bloque ce qu'il voit lui-même. Avec une Community Access Key gratuite, le site refuse aussi les adresses déjà connues du réseau."
 
-#: includes/class-readiness.php:355
+#: includes/class-readiness.php:356
+msgid "Scan the site for malware"
+msgstr "Analyser le site à la recherche de malwares"
+
+#: includes/class-readiness.php:357
+msgid "Hive keeps attackers out. The free ReportedIP Malware Scanner checks what is already on the server: core and plugin files against the wordpress.org checksums, plus known malware patterns in files and the database. It works locally and sends nothing."
+msgstr "Hive tient les attaquants à l’écart. Le scanner gratuit ReportedIP Malware Scanner vérifie ce qui se trouve déjà sur le serveur : les fichiers du cœur et des extensions comparés aux sommes de contrôle de wordpress.org, ainsi que les motifs de malwares connus dans les fichiers et la base de données. Il fonctionne en local et n’envoie rien."
+
+#: includes/class-readiness.php:374
 msgid "Require two-factor sign-in"
 msgstr "Exiger la connexion à deux facteurs"
 
-#: includes/class-readiness.php:356
+#: includes/class-readiness.php:375
 msgid "A stolen password alone then no longer opens an administrator account. Switch two-factor on and pick the roles that must use it."
 msgstr "Un mot de passe volé ne suffit alors plus à ouvrir un compte administrateur. Activez la connexion à deux facteurs et choisissez les rôles qui doivent l'utiliser."
 
-#: includes/class-readiness.php:359
+#: includes/class-readiness.php:378
 msgid "Switch on the firewall"
 msgstr "Activer le pare-feu"
 
-#: includes/class-readiness.php:360
+#: includes/class-readiness.php:379
 msgid "The firewall refuses SQL injection, script injection and path probing before WordPress handles the request. In test mode it only logs what it would block."
 msgstr "Le pare-feu refuse l'injection SQL, l'injection de scripts et le sondage de chemins avant que WordPress ne traite la requête. En mode test, il se contente de journaliser ce qu'il bloquerait."
 
-#: includes/class-readiness.php:363
+#: includes/class-readiness.php:382
 #: includes/class-settings-registry.php:879
 msgid "Send security headers"
 msgstr "Envoyer les en-têtes de sécurité"
 
-#: includes/class-readiness.php:364
+#: includes/class-readiness.php:383
 msgid "A few response headers stop browsers from framing your pages and guessing file types. They cost nothing and rarely conflict with a theme."
 msgstr "Quelques en-têtes de réponse empêchent les navigateurs d'encadrer vos pages ou de deviner les types de fichiers. Ils ne coûtent rien et entrent rarement en conflit avec un thème."
 
-#: includes/class-readiness.php:367
+#: includes/class-readiness.php:386
 msgid "Switch on the advanced security headers"
 msgstr "Activer les en-têtes de sécurité avancés"
 
-#: includes/class-readiness.php:368
+#: includes/class-readiness.php:387
 msgid "Your plan includes HSTS, Permissions-Policy and a Content-Security-Policy. HSTS and the Permissions-Policy are the safe start; run the Content-Security-Policy in report-only first."
 msgstr "Votre offre comprend HSTS, Permissions-Policy et une Content-Security-Policy. HSTS et la Permissions-Policy sont un départ sûr ; faites d’abord tourner la Content-Security-Policy en report-only."
 
-#: includes/class-readiness.php:371
+#: includes/class-readiness.php:390
 msgid "Switch on the password policy"
 msgstr "Activer la politique de mots de passe"
 
-#: includes/class-readiness.php:372
+#: includes/class-readiness.php:391
 msgid "New passwords then need a minimum length and are checked against known leaks, so a reused password does not open the site."
 msgstr "Les nouveaux mots de passe exigent alors une longueur minimale et sont vérifiés contre les fuites connues, pour qu'un mot de passe réutilisé n'ouvre pas le site."
 
-#: includes/class-readiness.php:410
+#: includes/class-readiness.php:429
 msgid "Set up your own second factor"
 msgstr "Configurer votre propre second facteur"
 
-#: includes/class-readiness.php:411
+#: includes/class-readiness.php:430
 msgid "Two-factor authentication is on for this site, but your account has no method yet. An authenticator app takes two minutes."
 msgstr "L'authentification à deux facteurs est activée sur ce site, mais votre compte n'a encore aucune méthode. Une application d'authentification se configure en deux minutes."
 
-#: includes/class-readiness.php:830
+#: includes/class-readiness.php:850
 msgid "Extended protection cannot record hits"
 msgstr "La protection étendue ne peut pas enregistrer les accès"
 
-#: includes/class-readiness.php:864
+#: includes/class-readiness.php:884
 msgid "WP-Cron is not running"
 msgstr "WP-Cron ne fonctionne pas"
 
-#: includes/class-readiness.php:865
+#: includes/class-readiness.php:885
 msgid "WP-Cron has not fired any ReportedIP Hive hook in the last 24 h."
 msgstr "WP-Cron n'a déclenché aucun hook de ReportedIP Hive au cours des dernières 24 h."
 
-#: includes/class-readiness.php:867
+#: includes/class-readiness.php:887
 msgid "Likely causes: the site cannot call its own wp-cron.php (a failing loopback request, listed under Tools, Site Health), or another plugin's cron jobs use up the per-run time limit (WP_CRON_LOCK_TIMEOUT) before our jobs run. Set up a dedicated server cron using the snippet below."
 msgstr "Causes probables : le site ne peut pas appeler son propre wp-cron.php (requête de bouclage en échec, signalée sous Outils, Santé du site), ou les tâches cron d'une autre extension épuisent la limite de temps par exécution (WP_CRON_LOCK_TIMEOUT) avant nos tâches. Configurez une tâche cron dédiée sur le serveur à l'aide de l'extrait ci-dessous."
 
-#: includes/class-readiness.php:901
+#: includes/class-readiness.php:921
 msgid "WP-Cron is disabled and overdue"
 msgstr "WP-Cron est désactivé et en retard"
 
-#: includes/class-readiness.php:902
+#: includes/class-readiness.php:922
 msgid "DISABLE_WP_CRON is set, ALTERNATE_WP_CRON is off and the next scheduled run is more than an hour late. Without a server cron calling wp-cron.php the report queue, the quota refresh and the ruleset sync stop running."
 msgstr "DISABLE_WP_CRON est défini, ALTERNATE_WP_CRON est désactivé et la prochaine exécution planifiée a plus d'une heure de retard. Sans cron serveur appelant wp-cron.php, la file des signalements, l'actualisation du quota et la synchronisation des règles s'arrêtent."
 
-#: includes/class-readiness.php:922
+#: includes/class-readiness.php:942
 msgid "Client-IP header trusted from any source"
 msgstr "En-tête d'IP client accepté de toute source"
 
-#: includes/class-readiness.php:923
+#: includes/class-readiness.php:943
 msgid "The client-IP header is currently accepted from any source. Anyone able to reach this site directly can forge their IP address. Add the CIDR ranges of your proxy or CDN under Trusted proxy sources."
 msgstr "L'en-tête d'IP client est actuellement accepté de n'importe quelle source. Toute personne pouvant joindre ce site directement peut falsifier son adresse IP. Ajoutez les plages CIDR de votre proxy ou CDN sous Sources de proxy de confiance."
 
-#: includes/class-readiness.php:943
+#: includes/class-readiness.php:963
 msgid "Database schema is out of date"
 msgstr "Le schéma de base de données n'est pas à jour"
 
 #. translators: 1: stored schema version, 2: schema version this build expects.
-#: includes/class-readiness.php:946
+#: includes/class-readiness.php:966
 #, php-format
 msgid "The plugin tables are at schema version %1$d but this build expects %2$d. Sensors that rely on the newer columns or indexes can behave incorrectly. Open the System Status page to let the migration run again."
 msgstr "Les tables de l'extension sont en version de schéma %1$d, mais cette version attend %2$d. Les capteurs qui dépendent des nouvelles colonnes ou des nouveaux index peuvent mal fonctionner. Ouvrez la page État du système pour relancer la migration."
 
-#: includes/class-readiness.php:970
+#: includes/class-readiness.php:990
 msgid "Community threat checks are failing"
 msgstr "Les vérifications communautaires échouent"
 
 #. translators: 1: success rate in percent, 2: number of calls in the rolling window.
-#: includes/class-readiness.php:973
+#: includes/class-readiness.php:993
 #, php-format
 msgid "Only %1$s%% of the last %2$d calls to the community network succeeded. Local protection is unaffected; reputation lookups and report submissions are unreliable until the connection recovers."
 msgstr "Seuls %1$s%% des %2$d derniers appels au réseau communautaire ont réussi. La protection locale n'est pas affectée ; les vérifications de réputation et l'envoi des signalements restent peu fiables jusqu'au rétablissement de la connexion."
 
-#: includes/class-readiness.php:995
+#: includes/class-readiness.php:1015
 msgid "Outgoing mail is failing"
 msgstr "L'envoi d'e-mails échoue"
 
 #. translators: 1: number of failed mails, 2: last error message reported by wp_mail().
-#: includes/class-readiness.php:998
+#: includes/class-readiness.php:1018
 #, php-format
 msgid "%1$d outgoing mails failed in the last 24 hours. Two-factor codes, lockout alerts and quota warnings may not arrive. Last error: %2$s"
 msgstr "%1$d e-mails sortants ont échoué au cours des dernières 24 heures. Les codes à deux facteurs, les alertes de blocage et les avertissements de quota risquent de ne pas arriver. Dernière erreur : %2$s"
 
-#: includes/class-readiness.php:1020
+#: includes/class-readiness.php:1040
 msgid "No encryption backend available"
 msgstr "Aucun moteur de chiffrement disponible"
 
-#: includes/class-readiness.php:1021
+#: includes/class-readiness.php:1041
 msgid "Neither libsodium nor OpenSSL is available on this server, so two-factor secrets and phone numbers cannot be encrypted at rest. Ask your host to enable one of the two PHP extensions."
 msgstr "Ni libsodium ni OpenSSL n'est disponible sur ce serveur : les secrets à deux facteurs et les numéros de téléphone ne peuvent pas être chiffrés au repos. Demandez à votre hébergeur d'activer l'une de ces deux extensions PHP."
 
-#: includes/class-readiness.php:1045
+#: includes/class-readiness.php:1065
 msgid "Reports failed to reach the community"
 msgstr "Les signalements n'ont pas atteint la communauté"
 
 #. translators: %d: number of failed queue entries.
-#: includes/class-readiness.php:1048
+#: includes/class-readiness.php:1068
 #, php-format
 msgid "%d queued reports could not be submitted. Retry or clear them on the API queue tab."
 msgstr "%d signalements en file n'ont pas pu être envoyés. Relancez-les ou videz-les dans l'onglet File API."
 
-#: includes/class-readiness.php:1073
+#: includes/class-readiness.php:1093
 msgid "Report queue backlog"
 msgstr "Retard dans la file des signalements"
 
 #. translators: %d: number of pending queue entries.
-#: includes/class-readiness.php:1076
+#: includes/class-readiness.php:1096
 #, php-format
 msgid "%d reports are waiting to be submitted. The queue drains faster on a higher tier, or you can process it manually from the API queue tab."
 msgstr "%d signalements attendent d'être envoyés. La file se vide plus vite avec une offre supérieure, ou vous pouvez la traiter manuellement depuis l'onglet File API."
 
-#: includes/class-readiness.php:1195
+#: includes/class-readiness.php:1215
 msgid "Your profile"
 msgstr "Votre profil"
 
 #. translators: %s: name of an admin page.
-#: includes/class-readiness.php:1212
+#: includes/class-readiness.php:1232
 #, php-format
 msgid "Opens %s"
 msgstr "Ouvre %s"
 
 #. translators: 1: name of an admin page, 2: section or tab on that page.
-#: includes/class-readiness.php:1214
+#: includes/class-readiness.php:1234
 #, php-format
 msgid "Opens %1$s, %2$s"
 msgstr "Ouvre %1$s, %2$s"
@@ -8831,7 +8851,7 @@ msgid "Go to dashboard"
 msgstr "Aller au tableau de bord"
 
 #: includes/class-two-factor-onboarding.php:435
-#: reportedip-hive.php:1092
+#: reportedip-hive.php:1094
 msgid "Sending..."
 msgstr "Envoi..."
 
@@ -8856,7 +8876,7 @@ msgid "Your browser does not support passkeys. Please choose another method."
 msgstr "Votre navigateur ne prend pas en charge les clés d'accès. Veuillez choisir une autre méthode."
 
 #: includes/class-two-factor-onboarding.php:442
-#: reportedip-hive.php:1097
+#: reportedip-hive.php:1099
 msgid "Network error. Please try again."
 msgstr "Erreur réseau. Veuillez réessayer."
 
@@ -9520,418 +9540,418 @@ msgstr "Injection de modèle côté serveur (SSTI)"
 msgid "REST API abuse"
 msgstr "Abus de l'API REST"
 
-#: reportedip-hive.php:857
+#: reportedip-hive.php:859
 msgid "Settings"
 msgstr "Réglages"
 
-#: reportedip-hive.php:980
+#: reportedip-hive.php:982
 msgid "Pro add-on"
 msgstr "Module Pro"
 
-#: reportedip-hive.php:1071
+#: reportedip-hive.php:1073
 msgid "Testing connection..."
 msgstr "Test de la connexion..."
 
-#: reportedip-hive.php:1072
+#: reportedip-hive.php:1074
 msgid "Connection successful!"
 msgstr "Connexion réussie !"
 
-#: reportedip-hive.php:1073
+#: reportedip-hive.php:1075
 msgid "Connection failed!"
 msgstr "Échec de la connexion !"
 
-#: reportedip-hive.php:1074
+#: reportedip-hive.php:1076
 msgid "Are you sure you want to unblock this IP?"
 msgstr "Voulez-vous vraiment débloquer cette IP ?"
 
-#: reportedip-hive.php:1075
+#: reportedip-hive.php:1077
 msgid "Are you sure you want to whitelist this IP?"
 msgstr "Voulez-vous vraiment ajouter cette IP à la liste blanche ?"
 
-#: reportedip-hive.php:1076
+#: reportedip-hive.php:1078
 msgid "Are you sure you want to reset all settings to defaults?"
 msgstr "Voulez-vous vraiment rétablir tous les réglages par défaut ?"
 
-#: reportedip-hive.php:1077
+#: reportedip-hive.php:1079
 msgid "Reset the API statistics counter? This clears usage history only."
 msgstr "Réinitialiser le compteur des statistiques API ? Seul l'historique d'utilisation est effacé."
 
-#: reportedip-hive.php:1078
+#: reportedip-hive.php:1080
 msgid "WARNING: This will delete ALL plugin data including logs, blocked IPs, and whitelist entries. This cannot be undone!"
 msgstr "ATTENTION : cette action supprime TOUTES les données de l'extension, y compris les journaux, les IP bloquées et les entrées de la liste blanche. Elle est irréversible !"
 
-#: reportedip-hive.php:1079
+#: reportedip-hive.php:1081
 msgid "Are you absolutely sure?"
 msgstr "En êtes-vous absolument sûr ?"
 
-#: reportedip-hive.php:1080
+#: reportedip-hive.php:1082
 msgid "Remove this WAF exception?"
 msgstr "Supprimer cette exception WAF ?"
 
 #. translators: %1$s = WAF rule id, %2$s = request path.
-#: reportedip-hive.php:1082
+#: reportedip-hive.php:1084
 #, php-format
 msgid "Allow rule \"%1$s\" on path \"%2$s\"? The WAF stays active everywhere else."
 msgstr "Autoriser la règle « %1$s » sur le chemin « %2$s » ? Le WAF reste actif partout ailleurs."
 
-#: reportedip-hive.php:1083
+#: reportedip-hive.php:1085
 msgid "Are you sure you want to remove this IP from the whitelist?"
 msgstr "Voulez-vous vraiment retirer cette IP de la liste blanche ?"
 
-#: reportedip-hive.php:1084
+#: reportedip-hive.php:1086
 msgid "Are you sure you want to clean up old logs? This action cannot be undone."
 msgstr "Voulez-vous vraiment nettoyer les anciens journaux ? Cette action est irréversible."
 
-#: reportedip-hive.php:1085
+#: reportedip-hive.php:1087
 msgid "Are you sure you want to anonymize old data? This will remove personal information from logs."
 msgstr "Voulez-vous vraiment anonymiser les anciennes données ? Les informations personnelles seront retirées des journaux."
 
-#: reportedip-hive.php:1086
+#: reportedip-hive.php:1088
 msgid "Enter reason for whitelisting (optional):"
 msgstr "Motif de l'ajout à la liste blanche (facultatif) :"
 
-#: reportedip-hive.php:1087
+#: reportedip-hive.php:1089
 msgid "Manually whitelisted from blocked list"
 msgstr "Ajoutée manuellement à la liste blanche depuis la liste des IP bloquées"
 
-#: reportedip-hive.php:1088
+#: reportedip-hive.php:1090
 msgid "Enter reason for blocking this IP:"
 msgstr "Motif du blocage de cette IP :"
 
-#: reportedip-hive.php:1089
+#: reportedip-hive.php:1091
 msgid "Blocked from security logs"
 msgstr "Bloquée depuis les journaux de sécurité"
 
-#: reportedip-hive.php:1090
+#: reportedip-hive.php:1092
 msgid "Export logs from how many days? (default: 30)"
 msgstr "Exporter les journaux de combien de jours ? (par défaut : 30)"
 
-#: reportedip-hive.php:1091
+#: reportedip-hive.php:1093
 msgid "Request failed. Check server logs."
 msgstr "La requête a échoué. Consultez les journaux du serveur."
 
-#: reportedip-hive.php:1093
+#: reportedip-hive.php:1095
 msgid "Test email failed."
 msgstr "L'e-mail de test a échoué."
 
-#: reportedip-hive.php:1095
+#: reportedip-hive.php:1097
 msgid "Request failed."
 msgstr "La requête a échoué."
 
-#: reportedip-hive.php:1096
+#: reportedip-hive.php:1098
 msgid "Network error occurred"
 msgstr "Une erreur réseau s'est produite"
 
-#: reportedip-hive.php:1098
+#: reportedip-hive.php:1100
 msgid "API statistics reset."
 msgstr "Statistiques API réinitialisées."
 
-#: reportedip-hive.php:1099
+#: reportedip-hive.php:1101
 msgid "Failed to reset API statistics."
 msgstr "Impossible de réinitialiser les statistiques API."
 
-#: reportedip-hive.php:1100
+#: reportedip-hive.php:1102
 msgid "Cache cleared."
 msgstr "Cache vidé."
 
-#: reportedip-hive.php:1101
+#: reportedip-hive.php:1103
 msgid "Failed to clear cache."
 msgstr "Impossible de vider le cache."
 
-#: reportedip-hive.php:1102
+#: reportedip-hive.php:1104
 msgid "Expired entries cleaned."
 msgstr "Entrées expirées supprimées."
 
-#: reportedip-hive.php:1103
+#: reportedip-hive.php:1105
 msgid "Failed to clean expired entries."
 msgstr "Impossible de supprimer les entrées expirées."
 
-#: reportedip-hive.php:1104
+#: reportedip-hive.php:1106
 msgid "Mode changed successfully"
 msgstr "Mode modifié"
 
-#: reportedip-hive.php:1105
+#: reportedip-hive.php:1107
 msgid "Failed to change mode"
 msgstr "Impossible de changer de mode"
 
-#: reportedip-hive.php:1106
+#: reportedip-hive.php:1108
 msgid "IP address added to whitelist successfully"
 msgstr "Adresse IP ajoutée à la liste blanche"
 
-#: reportedip-hive.php:1107
+#: reportedip-hive.php:1109
 msgid "Failed to add IP to whitelist"
 msgstr "Impossible d'ajouter l'IP à la liste blanche"
 
-#: reportedip-hive.php:1108
+#: reportedip-hive.php:1110
 msgid "IP address removed from whitelist"
 msgstr "Adresse IP retirée de la liste blanche"
 
-#: reportedip-hive.php:1109
+#: reportedip-hive.php:1111
 msgid "Failed to remove IP from whitelist"
 msgstr "Impossible de retirer l'IP de la liste blanche"
 
-#: reportedip-hive.php:1110
+#: reportedip-hive.php:1112
 msgid "WAF exception saved"
 msgstr "Exception WAF enregistrée"
 
-#: reportedip-hive.php:1111
+#: reportedip-hive.php:1113
 msgid "Failed to save the exception"
 msgstr "Impossible d'enregistrer l'exception"
 
-#: reportedip-hive.php:1112
+#: reportedip-hive.php:1114
 msgid "WAF exception removed"
 msgstr "Exception WAF supprimée"
 
-#: reportedip-hive.php:1113
+#: reportedip-hive.php:1115
 msgid "Failed to remove the exception"
 msgstr "Impossible de supprimer l'exception"
 
-#: reportedip-hive.php:1114
+#: reportedip-hive.php:1116
 msgid "WAF exception added for this rule"
 msgstr "Exception WAF ajoutée pour cette règle"
 
-#: reportedip-hive.php:1115
+#: reportedip-hive.php:1117
 msgid "Failed to add the exception"
 msgstr "Impossible d'ajouter l'exception"
 
-#: reportedip-hive.php:1116
+#: reportedip-hive.php:1118
 msgid "IP address blocked successfully"
 msgstr "Adresse IP bloquée"
 
-#: reportedip-hive.php:1117
+#: reportedip-hive.php:1119
 msgid "Failed to block IP address"
 msgstr "Impossible de bloquer l'adresse IP"
 
-#: reportedip-hive.php:1118
+#: reportedip-hive.php:1120
 msgid "IP address unblocked successfully"
 msgstr "Adresse IP débloquée"
 
-#: reportedip-hive.php:1119
+#: reportedip-hive.php:1121
 msgid "Failed to unblock IP address"
 msgstr "Impossible de débloquer l'adresse IP"
 
-#: reportedip-hive.php:1120
+#: reportedip-hive.php:1122
 msgid "IP address whitelisted successfully"
 msgstr "Adresse IP ajoutée à la liste blanche"
 
-#: reportedip-hive.php:1121
+#: reportedip-hive.php:1123
 msgid "Failed to whitelist IP address"
 msgstr "Impossible d'ajouter l'adresse IP à la liste blanche"
 
-#: reportedip-hive.php:1122
+#: reportedip-hive.php:1124
 msgid "No IP address found"
 msgstr "Aucune adresse IP trouvée"
 
-#: reportedip-hive.php:1123
+#: reportedip-hive.php:1125
 msgid "Failed to copy IP address"
 msgstr "Impossible de copier l'adresse IP"
 
-#: reportedip-hive.php:1124
+#: reportedip-hive.php:1126
 msgid "Failed to cleanup logs"
 msgstr "Impossible de nettoyer les journaux"
 
-#: reportedip-hive.php:1125
+#: reportedip-hive.php:1127
 msgid "Failed to anonymize data"
 msgstr "Impossible d'anonymiser les données"
 
-#: reportedip-hive.php:1126
+#: reportedip-hive.php:1128
 msgid "Logs exported successfully"
 msgstr "Journaux exportés"
 
-#: reportedip-hive.php:1127
+#: reportedip-hive.php:1129
 msgid "Failed to export logs"
 msgstr "Impossible d'exporter les journaux"
 
-#: reportedip-hive.php:1128
+#: reportedip-hive.php:1130
 msgid "Import completed."
 msgstr "Importation terminée."
 
-#: reportedip-hive.php:1129
+#: reportedip-hive.php:1131
 msgid "Import failed."
 msgstr "L'importation a échoué."
 
-#: reportedip-hive.php:1130
+#: reportedip-hive.php:1132
 msgid "Please enter an IP address"
 msgstr "Veuillez saisir une adresse IP"
 
-#: reportedip-hive.php:1131
+#: reportedip-hive.php:1133
 msgid "Failed to lookup IP address"
 msgstr "Impossible de rechercher l'adresse IP"
 
-#: reportedip-hive.php:1134
+#: reportedip-hive.php:1136
 msgid "Clean"
 msgstr "Saine"
 
-#: reportedip-hive.php:1135
+#: reportedip-hive.php:1137
 msgid "IP Information:"
 msgstr "Informations sur l'IP :"
 
-#: reportedip-hive.php:1136
+#: reportedip-hive.php:1138
 msgid "Valid:"
 msgstr "Valide :"
 
-#: reportedip-hive.php:1137
+#: reportedip-hive.php:1139
 msgid "Private:"
 msgstr "Privée :"
 
-#: reportedip-hive.php:1138
+#: reportedip-hive.php:1140
 msgid "Version:"
 msgstr "Version :"
 
-#: reportedip-hive.php:1141
+#: reportedip-hive.php:1143
 msgid "Country:"
 msgstr "Pays :"
 
-#: reportedip-hive.php:1142
+#: reportedip-hive.php:1144
 msgid "Abuse Confidence:"
 msgstr "Indice d'abus :"
 
-#: reportedip-hive.php:1143
+#: reportedip-hive.php:1145
 msgid "Total Reports:"
 msgstr "Total des signalements :"
 
-#: reportedip-hive.php:1148
+#: reportedip-hive.php:1150
 msgid "ISP:"
 msgstr "FAI :"
 
-#: reportedip-hive.php:1149
+#: reportedip-hive.php:1151
 msgid "ASN:"
 msgstr "ASN :"
 
-#: reportedip-hive.php:1150
+#: reportedip-hive.php:1152
 msgid "Usage Type:"
 msgstr "Type d'utilisation :"
 
-#: reportedip-hive.php:1151
+#: reportedip-hive.php:1153
 #: templates/two-factor-onboarding.php:106
 msgid "Domain:"
 msgstr "Domaine :"
 
-#: reportedip-hive.php:1152
+#: reportedip-hive.php:1154
 msgid "Distinct Reporters:"
 msgstr "Signaleurs distincts :"
 
-#: reportedip-hive.php:1153
+#: reportedip-hive.php:1155
 msgid "Last Reported:"
 msgstr "Dernier signalement :"
 
-#: reportedip-hive.php:1154
+#: reportedip-hive.php:1156
 msgid "Tor exit node"
 msgstr "Nœud de sortie Tor"
 
-#: reportedip-hive.php:1155
+#: reportedip-hive.php:1157
 msgid "Community-verified infrastructure"
 msgstr "Infrastructure vérifiée par la communauté"
 
-#: reportedip-hive.php:1158
+#: reportedip-hive.php:1160
 msgid "View community report"
 msgstr "Voir le signalement de la communauté"
 
-#: reportedip-hive.php:1159
+#: reportedip-hive.php:1161
 msgid "This is your own current IP address. Blocking it can lock you out of wp-admin. Continue?"
 msgstr "Il s'agit de votre adresse IP actuelle. La bloquer peut vous empêcher d'accéder à wp-admin. Continuer ?"
 
-#: reportedip-hive.php:1160
+#: reportedip-hive.php:1162
 msgid "Are you sure you want to delete this queue item?"
 msgstr "Voulez-vous vraiment supprimer cet élément de la file d'attente ?"
 
-#: reportedip-hive.php:1161
+#: reportedip-hive.php:1163
 msgid "Retrying..."
 msgstr "Nouvelle tentative..."
 
-#: reportedip-hive.php:1162
+#: reportedip-hive.php:1164
 msgid "Deleting..."
 msgstr "Suppression..."
 
-#: reportedip-hive.php:1163
+#: reportedip-hive.php:1165
 msgid "Error retrying report"
 msgstr "Erreur lors de la nouvelle tentative du signalement"
 
-#: reportedip-hive.php:1164
+#: reportedip-hive.php:1166
 msgid "Error deleting report"
 msgstr "Erreur lors de la suppression du signalement"
 
-#: reportedip-hive.php:1165
+#: reportedip-hive.php:1167
 msgid "Processing queue..."
 msgstr "Traitement de la file d'attente..."
 
-#: reportedip-hive.php:1166
+#: reportedip-hive.php:1168
 msgid "pending"
 msgstr "en attente"
 
-#: reportedip-hive.php:1281
+#: reportedip-hive.php:1283
 msgid "Events"
 msgstr "Événements"
 
-#: reportedip-hive.php:1442
-#: reportedip-hive.php:1586
+#: reportedip-hive.php:1444
+#: reportedip-hive.php:1588
 msgid "Your IP address has been blocked due to suspicious activity."
 msgstr "Votre adresse IP a été bloquée en raison d'une activité suspecte."
 
-#: reportedip-hive.php:1497
+#: reportedip-hive.php:1499
 msgid "Access denied due to IP reputation."
 msgstr "Accès refusé en raison de la réputation de l'IP."
 
-#: reportedip-hive.php:1807
-#: reportedip-hive.php:2147
+#: reportedip-hive.php:1809
+#: reportedip-hive.php:2149
 msgid "Access denied. Your IP address has been blocked due to suspicious activity."
 msgstr "Accès refusé. Votre adresse IP a été bloquée en raison d'une activité suspecte."
 
-#: reportedip-hive.php:1876
-#: reportedip-hive.php:1929
-#: reportedip-hive.php:1955
+#: reportedip-hive.php:1878
+#: reportedip-hive.php:1931
+#: reportedip-hive.php:1957
 msgid "ReportedIP Hive:"
 msgstr "ReportedIP Hive :"
 
 #. translators: %1$d: number of failed reports, %2$s: link to queue page
-#: reportedip-hive.php:1879
+#: reportedip-hive.php:1881
 #, php-format
 msgid "%1$d API reports failed. %2$s"
 msgstr "%1$d signalements API ont échoué. %2$s"
 
-#: reportedip-hive.php:1881
+#: reportedip-hive.php:1883
 msgid "View queue"
 msgstr "Voir la file d'attente"
 
-#: reportedip-hive.php:1892
+#: reportedip-hive.php:1894
 msgid "Retry all"
 msgstr "Tout réessayer"
 
-#: reportedip-hive.php:1911
+#: reportedip-hive.php:1913
 msgid "ReportedIP Hive, queue critical:"
 msgstr "ReportedIP Hive, file d’attente critique :"
 
 #. translators: %1$d: number of pending reports, %2$s: link to community page, %3$s: link to queue page
-#: reportedip-hive.php:1914
+#: reportedip-hive.php:1916
 #, php-format
 msgid "%1$d reports pending processing. Your API quota may not be sufficient. %2$s or %3$s."
 msgstr "%1$d signalements en attente de traitement. Votre quota API risque d'être insuffisant. %2$s ou %3$s."
 
-#: reportedip-hive.php:1916
+#: reportedip-hive.php:1918
 msgid "See the quota of your account"
 msgstr "Voir le quota de votre compte"
 
-#: reportedip-hive.php:1917
+#: reportedip-hive.php:1919
 msgid "Manage queue"
 msgstr "Gérer la file d'attente"
 
 #. translators: %1$d: number of pending reports, %2$s: link to community page
-#: reportedip-hive.php:1932
+#: reportedip-hive.php:1934
 #, php-format
 msgid "%1$d reports pending processing. %2$s"
 msgstr "%1$d signalements en attente de traitement. %2$s"
 
-#: reportedip-hive.php:1934
+#: reportedip-hive.php:1936
 msgid "See the quota of your account."
 msgstr "Voir le quota de votre compte."
 
 #. translators: %s: link to settings page
-#: reportedip-hive.php:1958
+#: reportedip-hive.php:1960
 #, php-format
 msgid "No API key configured. %s"
 msgstr "Aucune clé API configurée. %s"
 
-#: reportedip-hive.php:1959
+#: reportedip-hive.php:1961
 msgid "Configure now"
 msgstr "Configurer maintenant"
 

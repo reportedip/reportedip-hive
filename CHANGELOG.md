@@ -2,7 +2,10 @@
 
 All changes to ReportedIP Hive are documented here.
 
-## [Unreleased]
+## [3.0.13] - 2026-12-08
+
+### Added
+- Next steps on the dashboard suggest the free ReportedIP Malware Scanner while it is not active, with a link to its details in the plugin installer. The page header links to the scanner as well.
 
 ### Changed
 - The readme, the feature catalog and the form protection section list Bricks among the form plugins the Business plan protects.

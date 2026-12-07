@@ -143,6 +143,17 @@ class ReportedIP_Hive_Dashboard_Next_Steps {
 	}
 
 	/**
+	 * The plugin installer of WordPress with the details of the free
+	 * ReportedIP Malware Scanner from wordpress.org.
+	 *
+	 * @return string
+	 * @since  3.0.13
+	 */
+	public static function scanner_install_url() {
+		return self_admin_url( 'plugin-install.php?tab=plugin-information&plugin=reportedip-malware-scanner' );
+	}
+
+	/**
 	 * Per-step action definition: button label and whether the step writes.
 	 *
 	 * @return array<string,array{label:string,write:bool,field?:string,url?:string,doc?:string,doc_label?:string}>
@@ -165,6 +176,11 @@ class ReportedIP_Hive_Dashboard_Next_Steps {
 			'own_2fa_missing'    => array(
 				'label' => __( 'Set up now', 'reportedip-hive' ),
 				'write' => false,
+			),
+			'malware_scanner'    => array(
+				'label' => __( 'Install the scanner', 'reportedip-hive' ),
+				'write' => false,
+				'url'   => self::scanner_install_url(),
 			),
 		);
 
@@ -189,8 +205,8 @@ class ReportedIP_Hive_Dashboard_Next_Steps {
 
 		/**
 		 * Card actions for the advisories an add-on raises. Only link
-		 * actions: `label`, `write` false, optional `url` (opens in a new
-		 * tab, otherwise the issue's settings link) and `doc` with
+		 * actions: `label`, `write` false, optional `url` (a page outside
+		 * wp-admin opens in a new tab; without it the issue's settings link) and `doc` with
 		 * `doc_label` (a second link under the button). An advisory without
 		 * an action shows no card. A result that is not an array is ignored.
 		 *
@@ -450,7 +466,8 @@ class ReportedIP_Hive_Dashboard_Next_Steps {
 							</form>
 						<?php else : ?>
 							<?php if ( ! empty( $action['url'] ) ) : ?>
-								<a class="rip-button rip-button--primary rip-button--sm" href="<?php echo esc_url( (string) $action['url'] ); ?>" target="_blank" rel="noopener"><?php echo esc_html( $action['label'] ); ?></a>
+								<?php $external = 0 !== strpos( (string) $action['url'], admin_url() ); ?>
+								<a class="rip-button rip-button--primary rip-button--sm" href="<?php echo esc_url( (string) $action['url'] ); ?>"<?php echo $external ? ' target="_blank" rel="noopener"' : ''; ?>><?php echo esc_html( $action['label'] ); ?></a>
 							<?php else : ?>
 								<a class="rip-button rip-button--primary rip-button--sm" href="<?php echo esc_url( (string) $issue['settings_url'] ); ?>"><?php echo esc_html( $action['label'] ); ?></a>
 							<?php endif; ?>
