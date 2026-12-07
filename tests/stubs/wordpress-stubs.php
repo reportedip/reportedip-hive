@@ -1423,3 +1423,15 @@ if ( ! function_exists( 'wp_roles' ) ) {
 		};
 	}
 }
+
+if ( ! function_exists( 'self_admin_url' ) ) {
+	/**
+	 * Admin URL of the current screen, a fixed wp-admin base in the unit suite.
+	 *
+	 * @param string $path Path below wp-admin.
+	 * @return string
+	 */
+	function self_admin_url( $path = '' ) {
+		return 'https://example.org/wp-admin/' . ltrim( (string) $path, '/' );
+	}
+}

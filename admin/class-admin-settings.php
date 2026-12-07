@@ -323,6 +323,7 @@ class ReportedIP_Hive_Admin_Settings {
 		?>
 		<div class="rip-header__actions">
 			<?php
+			self::render_scanner_link();
 			ReportedIP_Hive_Protection_Page::render_expert_toggle();
 			?>
 			<?php if ( ! empty( $opts['show_mode'] ) ) : ?>
@@ -347,6 +348,32 @@ class ReportedIP_Hive_Admin_Settings {
 			}
 			?>
 		</div>
+		<?php
+	}
+
+	/**
+	 * Link to the sister plugin ReportedIP Malware Scanner in the page
+	 * header: its dashboard while it runs, otherwise its details in the
+	 * plugin installer of WordPress (only for users who may install).
+	 *
+	 * @return void
+	 * @since  3.0.13
+	 */
+	private static function render_scanner_link() {
+		if ( defined( 'REPORTEDIP_SCANNER_VERSION' ) && class_exists( 'ReportedIP_Scanner_Admin' ) ) {
+			$url   = ReportedIP_Scanner_Admin::page_url( 'reportedip-malware-scanner' );
+			$label = __( 'Malware Scanner', 'reportedip-hive' );
+		} elseif ( current_user_can( 'install_plugins' ) ) {
+			$url   = ReportedIP_Hive_Dashboard_Next_Steps::scanner_install_url();
+			$label = __( 'Add the Malware Scanner', 'reportedip-hive' );
+		} else {
+			return;
+		}
+		?>
+		<a class="rip-header__sibling" href="<?php echo esc_url( $url ); ?>">
+			<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/></svg>
+			<?php echo esc_html( $label ); ?>
+		</a>
 		<?php
 	}
 

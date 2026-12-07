@@ -340,6 +340,25 @@ final class ReportedIP_Hive_Readiness {
 	}
 
 	/**
+	 * Advisory to add the free ReportedIP Malware Scanner while it does not run.
+	 *
+	 * @param bool $scanner_running Whether the scanner plugin is loaded.
+	 * @return array<string,mixed>|null
+	 * @since  3.0.13
+	 */
+	public static function malware_scanner_missing( $scanner_running ) {
+		if ( $scanner_running ) {
+			return null;
+		}
+		return self::issue(
+			'malware_scanner',
+			self::SEV_ADVISORY,
+			__( 'Scan the site for malware', 'reportedip-hive' ),
+			__( 'Hive keeps attackers out. The free ReportedIP Malware Scanner checks what is already on the server: core and plugin files against the wordpress.org checksums, plus known malware patterns in files and the database. It works locally and sends nothing.', 'reportedip-hive' )
+		);
+	}
+
+	/**
 	 * Advisories for the score items that weigh the most and are still off.
 	 *
 	 * Only items that are present, available on this plan and switched off
@@ -564,6 +583,7 @@ final class ReportedIP_Hive_Readiness {
 				);
 			}
 			$raised[] = self::community_pending( (string) $mode->get_mode() );
+			$raised[] = self::malware_scanner_missing( defined( 'REPORTEDIP_SCANNER_VERSION' ) );
 			if ( class_exists( 'ReportedIP_Hive_Score' ) ) {
 				$score_items = array_merge(
 					(array) ( ReportedIP_Hive_Score::hardening_score()['items'] ?? array() ),
