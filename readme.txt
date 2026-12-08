@@ -2,7 +2,7 @@
 Contributors: reportedip
 Tags: security, firewall, brute-force, 2fa, anti-spam
 Requires at least: 5.9
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 8.1
 Stable tag: 3.0.14
 License: GPL-2.0-or-later
