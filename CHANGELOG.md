@@ -2,6 +2,11 @@
 
 All changes to ReportedIP Hive are documented here.
 
+## [Unreleased]
+
+### Fixed
+- The two-factor reminder no longer appears while two-factor authentication is switched off for the site. Its Set up now button led to a page that does not exist in that state ("The requested page does not exist"), and the announced mandatory setup after the fifth reminder never followed.
+
 ## [3.0.13] - 2026-12-08
 
 ### Added

@@ -67,7 +67,11 @@ namespace {
 		class ReportedIP_Hive_Two_Factor {
 			public static $stub_user_methods    = array();
 			public static $stub_allowed_methods = array( 'totp', 'email' );
+			public static $stub_global          = true;
 
+			public static function is_globally_enabled() {
+				return self::$stub_global;
+			}
 			public static function get_user_enabled_methods( $user_id ) {
 				return isset( self::$stub_user_methods[ $user_id ] )
 					? self::$stub_user_methods[ $user_id ]
@@ -118,8 +122,26 @@ namespace ReportedIP\Hive\Tests\Unit {
 			);
 			\ReportedIP_Hive_Two_Factor::$stub_user_methods    = array();
 			\ReportedIP_Hive_Two_Factor::$stub_allowed_methods = array( 'totp', 'email' );
+			\ReportedIP_Hive_Two_Factor::$stub_global          = true;
 
 			require_once dirname( __DIR__, 2 ) . '/includes/class-two-factor-recommend.php';
+		}
+
+		/**
+		 * With two-factor switched off site-wide the setup page does not
+		 * exist: no counting on login, no banner, no hard block.
+		 */
+		public function test_reminder_stays_off_while_two_factor_is_off() {
+			\ReportedIP_Hive_Two_Factor::$stub_global = false;
+			$this->assertFalse( \ReportedIP_Hive_Two_Factor_Recommend::is_enabled() );
+			\ReportedIP_Hive_Two_Factor_Recommend::on_login( 'admin', $GLOBALS['wp_users'][1] );
+			$this->assertSame( '', get_user_meta( 1, \ReportedIP_Hive_Two_Factor_Recommend::META_COUNT, true ) );
+			update_user_meta( 1, \ReportedIP_Hive_Two_Factor_Recommend::META_COUNT, 5 );
+			$this->assertFalse( \ReportedIP_Hive_Two_Factor_Recommend::should_show_soft( 1 ) );
+			$this->assertFalse( \ReportedIP_Hive_Two_Factor_Recommend::should_hard_block( 1 ) );
+
+			\ReportedIP_Hive_Two_Factor::$stub_global = true;
+			$this->assertTrue( \ReportedIP_Hive_Two_Factor_Recommend::is_enabled() );
 		}
 
 		public function test_has_any_2fa_returns_false_when_no_methods() {

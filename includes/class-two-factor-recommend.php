@@ -98,11 +98,17 @@ class ReportedIP_Hive_Two_Factor_Recommend {
 	}
 
 	/**
-	 * Whether the reminder feature is enabled site-wide.
+	 * Whether the reminder feature is enabled site-wide. It needs two-factor
+	 * itself switched on: without it the setup page is not registered and
+	 * the login asks for no second factor, so the banner would link to a
+	 * page that does not exist and the hard block could never follow.
 	 *
 	 * @return bool
 	 */
 	public static function is_enabled() {
+		if ( ! class_exists( 'ReportedIP_Hive_Two_Factor' ) || ! ReportedIP_Hive_Two_Factor::is_globally_enabled() ) {
+			return false;
+		}
 		return (bool) ReportedIP_Hive_Option_Routing::get( self::OPT_ENABLED, true );
 	}
 
