@@ -4,7 +4,7 @@ Tags: security, firewall, brute-force, 2fa, anti-spam
 Requires at least: 5.9
 Tested up to: 7.1
 Requires PHP: 8.1
-Stable tag: 3.0.13
+Stable tag: 3.0.14
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -227,6 +227,9 @@ Use a recovery code, or run `wp reportedip 2fa reset <user_id>` and `wp reported
 9. Site view on a multisite network: local activity, protection managed centrally by the network admin.
 
 == Changelog ==
+
+= 3.0.14 =
+* Fixed: the two-factor reminder no longer appears while two-factor authentication is switched off for the site. Its Set up now button led to a page that does not exist in that state.
 
 = 3.0.13 =
 * New: next steps on the dashboard suggest the free ReportedIP Malware Scanner while it is not active, and the page header links to it.
