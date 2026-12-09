@@ -69,6 +69,12 @@ class ReportedIP_Hive_Bot_Verifier {
 	const CACHE_IP_PREFIX = 'reportedip_hive_botip_';
 
 	/**
+	 * User-agent tokens of fetchers a person starts by asking an assistant to
+	 * open a page. A rule can also mark itself with `user_initiated`.
+	 */
+	const USER_INITIATED = array( 'claude-user', 'chatgpt-user', 'perplexity-user', 'mistralai-user' );
+
+	/**
 	 * Singleton instance.
 	 *
 	 * @var ReportedIP_Hive_Bot_Verifier|null
@@ -410,6 +416,17 @@ class ReportedIP_Hive_Bot_Verifier {
 				$reason = 'ip_range_match';
 				return 'verified';
 			}
+		}
+
+		/*
+		 * A fetch a person starts also runs from the person's own machine (a
+		 * local agent) or a vendor address missing from the feed. Outside the
+		 * ranges it is an ordinary visitor: no privileges and no fake-bot block,
+		 * while IP blocks, the firewall and the rate limits still apply.
+		 */
+		if ( ! empty( $bot['user_initiated'] ) || in_array( strtolower( (string) ( $bot['ua'] ?? '' ) ), self::USER_INITIATED, true ) ) {
+			$reason = 'user_initiated_out_of_range';
+			return 'unknown';
 		}
 
 		/*

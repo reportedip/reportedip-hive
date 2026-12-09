@@ -2,6 +2,11 @@
 
 All changes to ReportedIP Hive are documented here.
 
+## [3.0.15] - unreleased
+
+### Fixed
+- A page that a person asks an assistant to open (Claude-User, ChatGPT-User, Perplexity-User, MistralAI-User) is no longer blocked as a fake bot when the fetch comes from outside the vendor's published ranges, for example from a local agent on the person's own computer or from a vendor address the feed does not list yet. Such a fetch now counts as an ordinary visitor: it earns no privileges, and IP blocks, the firewall and the rate limits still apply. A ruleset entry can mark further fetchers with `user_initiated`. Crawlers such as GPTBot or ClaudeBot from outside their ranges are still blocked.
+
 ## [3.0.14] - 2026-12-08
 
 ### Fixed

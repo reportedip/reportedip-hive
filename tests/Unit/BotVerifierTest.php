@@ -75,6 +75,20 @@ namespace ReportedIP\Hive\Tests\Unit {
 			$this->assertSame( 'fake', $this->verifier()->classify( $bot, '203.0.113.7' ) );
 		}
 
+		/**
+		 * A fetch a person starts (Claude-User and the like) from outside the
+		 * vendor ranges counts as an ordinary visitor, not a spoofer; a crawler
+		 * claim from the same address stays fake.
+		 */
+		public function test_classify_user_initiated_outside_range_is_unknown(): void {
+			$ranges = array( '160.79.104.0/21' );
+			$this->assertSame( 'verified', $this->verifier()->classify( array( 'ua' => 'claude-user', 'domains' => array(), 'ranges' => $ranges ), '160.79.104.10' ) );
+			$this->assertSame( 'unknown', $this->verifier()->classify( array( 'ua' => 'claude-user', 'domains' => array(), 'ranges' => $ranges ), '203.0.113.7', null, null, $reason ) );
+			$this->assertSame( 'user_initiated_out_of_range', $reason );
+			$this->assertSame( 'unknown', $this->verifier()->classify( array( 'ua' => 'example-fetcher', 'user_initiated' => true, 'domains' => array(), 'ranges' => $ranges ), '203.0.113.7' ) );
+			$this->assertSame( 'fake', $this->verifier()->classify( array( 'ua' => 'gptbot', 'domains' => array(), 'ranges' => $ranges ), '203.0.113.7' ) );
+		}
+
 		public function test_classify_reports_reason_for_log_diagnostics(): void {
 			$reason = '';
 
