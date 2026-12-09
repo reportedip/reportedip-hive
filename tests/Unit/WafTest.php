@@ -181,6 +181,21 @@ namespace ReportedIP\Hive\Tests\Unit {
 		}
 
 		/**
+		 * Scanners probe the folder of the PHPUnit eval-stdin backdoor before or
+		 * instead of the file itself. That probe is recon as well; no visitor
+		 * ever asks for a PHPUnit source folder.
+		 */
+		public function test_baseline_phpunit_rule_covers_the_folder_probe(): void {
+			$baseline = include dirname( __DIR__, 2 ) . '/data/rulesets/waf-baseline.php';
+			$rules    = array_values( array_filter( $baseline['rules'], static fn( $r ) => 'waf_phpunit_evalstdin' === $r['id'] ) );
+
+			foreach ( array( '/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php', '/vendor/phpunit/phpunit/src/Util/PHP', '/lib/vendor/phpunit/phpunit/src/Util/PHP/' ) as $uri ) {
+				$this->assertIsArray( $this->waf()->evaluate( $rules, array( 'REQUEST_URI' => $uri ), array(), null ), "$uri must trip the phpunit rule" );
+			}
+			$this->assertNull( $this->waf()->evaluate( $rules, array( 'REQUEST_URI' => '/blog/phpunit/phpunit-tips/' ), array(), null ), 'A post about PHPUnit must pass' );
+		}
+
+		/**
 		 * The baseline traversal rule must see every encoding an attacker can put
 		 * on the wire, the double-encoded one included: PHP decodes the query
 		 * once and WordPress decoded `pagename` a second time (CVE-2026-87902),

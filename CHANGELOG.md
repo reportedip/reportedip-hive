@@ -2,6 +2,11 @@
 
 All changes to ReportedIP Hive are documented here.
 
+## [Unreleased]
+
+### Fixed
+- The WAF baseline now also blocks scanners that probe the PHPUnit source folder (`/vendor/phpunit/phpunit/src/Util/PHP`) without naming the `eval-stdin.php` backdoor. Such single probes stayed below the 404 threshold and went unlogged.
+
 ## [3.0.15] - 2026-12-09
 
 ### Fixed

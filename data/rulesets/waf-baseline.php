@@ -149,7 +149,7 @@ return array(
 		array(
 			'id'       => 'waf_phpunit_evalstdin',
 			'group'    => 'file_probe',
-			'pattern'  => '(?i)/phpunit/[\s\S]{0,80}?eval-stdin\.php',
+			'pattern'  => '(?i)/phpunit/(?:[\s\S]{0,80}?eval-stdin\.php|phpunit/src/Util/PHP\b)',
 			'paranoia' => 1,
 			'severity' => 'high',
 			'target'   => 'uri',
