@@ -70,13 +70,6 @@ class ReportedIP_Hive_Logger {
 	private function __clone() {}
 
 	/**
-	 * Prevent unserialization
-	 */
-	public function __wakeup() {
-		throw new \Exception( 'Cannot unserialize singleton' );
-	}
-
-	/**
 	 * Log security event.
 	 *
 	 * @param string      $event_type Event type key.
