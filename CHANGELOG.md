@@ -5,6 +5,7 @@ All changes to ReportedIP Hive are documented here.
 ## [Unreleased]
 
 ### Added
+- Filter `reportedip_hive_scanner_install_url` for the target of the "Add the Malware Scanner" link in the page header.
 - Dashboard tile with the number of known vulnerabilities per level, shown while the vulnerability alerts of the ReportedIP Malware Scanner are on. Hive only reads the counts the scanner offers and sends nothing itself. The tile says when the last check failed, is older than a day or never ran. Hive offers its Community Access Key to the scanner as a suggestion; the scanner uses it only after a click and the consent of the site owner.
 
 ### Fixed

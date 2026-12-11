@@ -150,7 +150,17 @@ class ReportedIP_Hive_Dashboard_Next_Steps {
 	 * @since  3.0.13
 	 */
 	public static function scanner_install_url() {
-		return self_admin_url( 'plugin-install.php?tab=plugin-information&plugin=reportedip-malware-scanner' );
+		$url = self_admin_url( 'plugin-install.php?tab=plugin-information&plugin=reportedip-malware-scanner' );
+
+		/**
+		 * Filters where the "Add the Malware Scanner" link in the page header
+		 * leads while the scanner is not active.
+		 *
+		 * @param string $url Plugin installer with the details of the free scanner.
+		 * @since 3.0.16
+		 */
+		$filtered = apply_filters( 'reportedip_hive_scanner_install_url', $url );
+		return is_string( $filtered ) && '' !== $filtered ? $filtered : $url;
 	}
 
 	/**
