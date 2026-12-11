@@ -3115,6 +3115,8 @@ class ReportedIP_Hive_Admin_Settings {
 
 				<?php ReportedIP_Hive_Dashboard_Next_Steps::render(); ?>
 
+				<?php ReportedIP_Hive_Vuln_Tile::render(); ?>
+
 				<?php
 				if ( ! has_action( 'reportedip_hive_dashboard_after_next_steps' ) && $mode_manager->is_community_mode() && ReportedIP_Hive_Defaults::recommendation_rank( $mode_manager->get_current_tier() ) > 0 ) {
 					$this->render_domains_section( $mode_manager );

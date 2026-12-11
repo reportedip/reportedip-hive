@@ -482,6 +482,8 @@ class ReportedIP_Hive {
 			require_once REPORTEDIP_HIVE_PLUGIN_DIR . 'admin/class-tools-page.php';
 			require_once REPORTEDIP_HIVE_PLUGIN_DIR . 'admin/class-dashboard-next-steps.php';
 			new ReportedIP_Hive_Dashboard_Next_Steps();
+			require_once REPORTEDIP_HIVE_PLUGIN_DIR . 'admin/class-vuln-tile.php';
+			ReportedIP_Hive_Vuln_Tile::register();
 			require_once REPORTEDIP_HIVE_PLUGIN_DIR . 'admin/class-admin-aliases.php';
 			ReportedIP_Hive_Admin_Aliases::init();
 		}
