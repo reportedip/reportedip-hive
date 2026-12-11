@@ -17,6 +17,12 @@ declare(strict_types=1);
 namespace {
 	require_once dirname( __DIR__, 2 ) . '/includes/class-option-routing.php';
 	require_once dirname( __DIR__, 2 ) . '/admin/class-vuln-tile.php';
+
+	if ( ! function_exists( 'human_time_diff' ) ) {
+		function human_time_diff( $from, $to = 0 ) {
+			return ( $to - $from ) . ' seconds';
+		}
+	}
 }
 
 namespace ReportedIP\Hive\Tests\Unit {
@@ -116,6 +122,93 @@ namespace ReportedIP\Hive\Tests\Unit {
 
 			$this->assertStringContainsString( 'No known vulnerabilities in the software the register could check.', $html );
 			$this->assertStringNotContainsString( 'safe', strtolower( $html ) );
+		}
+
+		/**
+		 * Every state of the check that is no good answer has its own sentence and never reads as "nothing found".
+		 *
+		 * @dataProvider check_states
+		 * @param array<string, mixed> $state    State the scanner adds to the counts.
+		 * @param string[]             $expected Sentences on the tile.
+		 */
+		public function test_a_check_without_a_good_answer_is_named( array $state, array $expected ): void {
+			$this->scanner_answers( array( 'total' => 0 ) + $state );
+			$html = ReportedIP_Hive_Vuln_Tile::markup( ReportedIP_Hive_Vuln_Tile::counts(), '' );
+
+			foreach ( $expected as $text ) {
+				$this->assertStringContainsString( $text, $html );
+			}
+			$this->assertStringNotContainsString( 'No known vulnerabilities', $html );
+
+			$this->scanner_answers(
+				array(
+					'total' => 2,
+					'high'  => 2,
+				) + $state
+			);
+			$html = ReportedIP_Hive_Vuln_Tile::markup( ReportedIP_Hive_Vuln_Tile::counts(), '' );
+			$this->assertStringContainsString( '2 known vulnerabilities', $html );
+			$this->assertStringContainsString( $expected[0], $html );
+		}
+
+		/**
+		 * States of the last check.
+		 *
+		 * @return array<string, array{0: array<string, mixed>, 1: string[]}>
+		 */
+		public static function check_states(): array {
+			$state = static fn( int $checked, string $error, bool $stale ): array => array(
+				'checked_at' => $checked,
+				'error'      => $error,
+				'stale'      => $stale,
+			);
+
+			return array(
+				'never checked'         => array( $state( 0, '', true ), array( 'Not checked yet.' ) ),
+				'failed, never checked' => array( $state( 0, 'invalid_key', true ), array( 'The last check failed.' ) ),
+				'failed'                => array( $state( time() - 3600, 'invalid_key', false ), array( 'The last check failed.', 'The last successful check was' ) ),
+				'old'                   => array( $state( time() - 259200, '', true ), array( 'The last successful check was' ) ),
+			);
+		}
+
+		/**
+		 * A fresh check without a finding says so; software without a known source is named next to it.
+		 */
+		public function test_a_fresh_check_and_unknown_software(): void {
+			$this->scanner_answers(
+				array(
+					'total'      => 0,
+					'checked_at' => time() - 60,
+					'error'      => '',
+					'stale'      => false,
+					'none'       => 3,
+				)
+			);
+			$html = ReportedIP_Hive_Vuln_Tile::markup( ReportedIP_Hive_Vuln_Tile::counts(), '' );
+
+			$this->assertStringContainsString( 'No known vulnerabilities in the software the register could check.', $html );
+			$this->assertStringContainsString( '3 plugins or themes have no known source. That does not mean they are safe.', $html );
+			$this->assertStringNotContainsString( 'The last', $html );
+		}
+
+		/**
+		 * The link needs the right to open the scanner page, and a scanner that can say where the page is.
+		 */
+		public function test_link_only_for_users_who_can_open_the_page(): void {
+			$scanner = new class() {
+				public static function page_url( string $slug ): string {
+					return 'https://example.test/?page=' . $slug;
+				}
+			};
+
+			$this->assertSame( 'https://example.test/?page=reportedip-malware-scanner-vulns', ReportedIP_Hive_Vuln_Tile::page_link( get_class( $scanner ) ) );
+			$this->assertSame( '', ReportedIP_Hive_Vuln_Tile::page_link( 'stdClass' ), 'a scanner without page_url()' );
+			$this->assertSame( '', ReportedIP_Hive_Vuln_Tile::page_link( 'No_Such_Class' ) );
+
+			$GLOBALS['wp_current_user_can'] = false;
+			$link                           = ReportedIP_Hive_Vuln_Tile::page_link( get_class( $scanner ) );
+			unset( $GLOBALS['wp_current_user_can'] );
+			$this->assertSame( '', $link );
 		}
 
 		/**

@@ -69,7 +69,9 @@ class ReportedIP_Hive_Vuln_Tile {
 	/**
 	 * Counts of the scanner, null while its alerts are off, the scanner is missing or the answer is not a list.
 	 *
-	 * @return array<string, int>|null
+	 * The state of the last check is in the list only when the scanner sends it, older ones do not.
+	 *
+	 * @return array<string, int|string|bool>|null
 	 */
 	public static function counts() {
 		$counts = apply_filters( 'reportedip_scanner_vuln_counts', null );
@@ -78,8 +80,14 @@ class ReportedIP_Hive_Vuln_Tile {
 		}
 
 		$clean = array( 'total' => 0 );
-		foreach ( array_merge( array_keys( self::levels() ), array( 'total', 'exploited' ) ) as $name ) {
+		foreach ( array_merge( array_keys( self::levels() ), array( 'total', 'exploited', 'none' ) ) as $name ) {
 			$clean[ $name ] = isset( $counts[ $name ] ) && is_numeric( $counts[ $name ] ) ? max( 0, (int) $counts[ $name ] ) : 0;
+		}
+
+		if ( isset( $counts['checked_at'] ) && is_numeric( $counts['checked_at'] ) ) {
+			$clean['checked_at'] = max( 0, (int) $counts['checked_at'] );
+			$clean['error']      = ! empty( $counts['error'] );
+			$clean['stale']      = ! empty( $counts['stale'] );
 		}
 
 		return $clean;
@@ -91,16 +99,56 @@ class ReportedIP_Hive_Vuln_Tile {
 	 * @return void
 	 */
 	public static function render() {
-		$url = class_exists( 'ReportedIP_Scanner_Admin' ) ? ReportedIP_Scanner_Admin::page_url( self::SCANNER_PAGE ) : '';
-
-		echo self::markup( self::counts(), $url ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- markup() escapes.
+		echo self::markup( self::counts(), self::page_link() ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- markup() escapes.
 	}
 
 	/**
-	 * The tile. Empty for null. No finding is not "safe": the sentence says what was checked.
+	 * Address of the scanner page for a user who may open it: an administrator, on a network a network administrator.
 	 *
-	 * @param array<string, int>|null $counts Counts.
-	 * @param string                  $url    Address of the scanner page, empty for none.
+	 * @param string $scanner Class of the scanner that knows its pages.
+	 * @return string Empty without the right or without a scanner that answers.
+	 */
+	public static function page_link( $scanner = 'ReportedIP_Scanner_Admin' ) {
+		if ( ! ReportedIP_Hive_Option_Routing::current_user_can_manage() || ! method_exists( $scanner, 'page_url' ) ) {
+			return '';
+		}
+
+		return (string) call_user_func( array( $scanner, 'page_url' ), self::SCANNER_PAGE );
+	}
+
+	/**
+	 * What is wrong with the last check: it failed, there was none, or it is older than a day. Empty after a good one, and
+	 * for a scanner that does not say.
+	 *
+	 * @param array<string, int|string|bool> $counts Counts.
+	 * @return string
+	 */
+	private static function check_text( $counts ) {
+		if ( ! isset( $counts['checked_at'] ) ) {
+			return '';
+		}
+
+		$checked = (int) $counts['checked_at'];
+		$text    = array();
+		if ( ! empty( $counts['error'] ) ) {
+			$text[] = __( 'The last check failed.', 'reportedip-hive' );
+		} elseif ( 0 === $checked ) {
+			$text[] = __( 'Not checked yet.', 'reportedip-hive' );
+		}
+		if ( $checked > 0 && ( ! empty( $counts['error'] ) || ! empty( $counts['stale'] ) ) ) {
+			/* translators: %s: time span, for example 3 days */
+			$text[] = sprintf( __( 'The last successful check was %s ago.', 'reportedip-hive' ), human_time_diff( $checked, time() ) );
+		}
+
+		return implode( ' ', $text );
+	}
+
+	/**
+	 * The tile. Empty for null. No finding is not "safe": the sentence says what was checked, or that the last check gave
+	 * no answer.
+	 *
+	 * @param array<string, int|string|bool>|null $counts Counts.
+	 * @param string                              $url    Address of the scanner page, empty for none.
 	 * @return string HTML.
 	 */
 	public static function markup( $counts, $url ) {
@@ -109,11 +157,16 @@ class ReportedIP_Hive_Vuln_Tile {
 		}
 
 		$total = (int) ( $counts['total'] ?? 0 );
+		$check = self::check_text( $counts );
+		$none  = (int) ( $counts['none'] ?? 0 );
 		$html  = '<div class="rip-card rip-vuln-tile" id="rip-vuln-tile"><h3 class="rip-vuln-tile__title">' . esc_html__( 'Known vulnerabilities', 'reportedip-hive' ) . '</h3>';
 
-		if ( 0 === $total ) {
+		if ( '' !== $check ) {
+			$html .= '<p class="rip-vuln-tile__check">' . esc_html( $check ) . '</p>';
+		}
+		if ( 0 === $total && '' === $check ) {
 			$html .= '<p class="rip-vuln-tile__summary">' . esc_html__( 'No known vulnerabilities in the software the register could check.', 'reportedip-hive' ) . '</p>';
-		} else {
+		} elseif ( $total > 0 ) {
 			/* translators: %s: number of known vulnerabilities */
 			$html .= '<p class="rip-vuln-tile__summary">' . esc_html( sprintf( _n( '%s known vulnerability', '%s known vulnerabilities', $total, 'reportedip-hive' ), number_format_i18n( $total ) ) ) . '</p><ul class="rip-vuln-tile__levels">';
 			foreach ( self::levels() as $level => $label ) {
@@ -126,6 +179,11 @@ class ReportedIP_Hive_Vuln_Tile {
 				/* translators: %s: number of vulnerabilities that attackers already use */
 				$html .= '<p class="rip-vuln-tile__exploited">' . esc_html( sprintf( __( '%s known to be exploited', 'reportedip-hive' ), number_format_i18n( (int) $counts['exploited'] ) ) ) . '</p>';
 			}
+		}
+
+		if ( $none > 0 ) {
+			/* translators: %s: number of plugins or themes */
+			$html .= '<p class="rip-vuln-tile__unknown">' . esc_html( sprintf( _n( '%s plugin or theme has no known source. That does not mean it is safe.', '%s plugins or themes have no known source. That does not mean they are safe.', $none, 'reportedip-hive' ), number_format_i18n( $none ) ) ) . '</p>';
 		}
 
 		if ( '' !== $url ) {
