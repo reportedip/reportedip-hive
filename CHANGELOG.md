@@ -5,7 +5,7 @@ All changes to ReportedIP Hive are documented here.
 ## [Unreleased]
 
 ### Added
-- Dashboard tile with the number of known vulnerabilities per level, shown while the vulnerability alerts of the ReportedIP Malware Scanner are on. Hive only reads the counts the scanner offers and sends nothing itself. Hive offers its Community Access Key to the scanner as a suggestion; the scanner uses it only after a click and the consent of the site owner.
+- Dashboard tile with the number of known vulnerabilities per level, shown while the vulnerability alerts of the ReportedIP Malware Scanner are on. Hive only reads the counts the scanner offers and sends nothing itself. The tile says when the last check failed, is older than a day or never ran. Hive offers its Community Access Key to the scanner as a suggestion; the scanner uses it only after a click and the consent of the site owner.
 
 ### Fixed
 - The WAF baseline now also blocks scanners that probe the PHPUnit source folder (`/vendor/phpunit/phpunit/src/Util/PHP`) without naming the `eval-stdin.php` backdoor. Such single probes stayed below the 404 threshold and went unlogged.
