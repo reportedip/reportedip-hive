@@ -1235,6 +1235,10 @@ a.rip-button--ghost:hover {
     color: var(--rip-info-dark);
 }
 
+.rip-alert a:not(.rip-button) {
+    color: inherit;
+}
+
 .rip-alert--banner {
     margin: var(--rip-space-3) 0;
 }
