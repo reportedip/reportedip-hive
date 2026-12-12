@@ -2,7 +2,7 @@
 
 All changes to ReportedIP Hive are documented here.
 
-## [Unreleased]
+## [3.0.16] - 2026-12-12
 
 ### Added
 - Filter `reportedip_hive_scanner_install_url` for the target of the "Add the Malware Scanner" link in the page header.

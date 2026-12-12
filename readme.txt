@@ -4,7 +4,7 @@ Tags: security, firewall, brute-force, 2fa, anti-spam
 Requires at least: 5.9
 Tested up to: 7.2
 Requires PHP: 8.1
-Stable tag: 3.0.15
+Stable tag: 3.0.16
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -227,6 +227,12 @@ Use a recovery code, or run `wp reportedip 2fa reset <user_id>` and `wp reported
 9. Site view on a multisite network: local activity, protection managed centrally by the network admin.
 
 == Changelog ==
+
+= 3.0.16 =
+* New: dashboard tile with the known vulnerabilities per level, shown while the vulnerability alerts of the ReportedIP Malware Scanner are on. Hive only reads the counts the scanner offers and sends nothing itself.
+* Fixed: the WAF baseline also blocks scanners that probe the PHPUnit source folder without naming the eval-stdin.php backdoor.
+* Fixed: a stored copy of the logger in another plugin's option no longer turns a failed login into a fatal error page.
+* Fixed: links inside notices have enough contrast on the coloured backgrounds.
 
 = 3.0.15 =
 * Fixed: a page a person asks an assistant to open (Claude-User, ChatGPT-User, Perplexity-User, MistralAI-User) is no longer blocked as a fake bot when the fetch comes from outside the vendor ranges. It counts as an ordinary visitor; the firewall and rate limits still apply.
