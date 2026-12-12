@@ -1,7 +1,7 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: ReportedIP Hive readme 3.0.12\n"
+"Project-Id-Version: ReportedIP Hive readme 3.0.16\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/reportedip-hive\n"
 "POT-Creation-Date: 2026-10-16T09:32:19+00:00\n"
 "PO-Revision-Date: 2026-10-16T09:32:19+00:00\n"
@@ -706,10 +706,6 @@ msgstr "Oui. L’extension déclare son script de protection des formulaires et 
 msgid "Does it work with caching and optimization plugins?"
 msgstr "Fonctionne-t-elle avec les extensions de cache et d’optimisation ?"
 
-#. Found in description list item.
-msgid "<strong>Spam protection for further form plugins:</strong> WPForms, Gravity Forms, Elementor Forms, Divi, Formidable Forms, Forminator, Ultimate Member and the withdrawal form of EU Order Withdrawal Button (also bundled in Germanized)."
-msgstr "<strong>Protection antispam pour d’autres extensions de formulaires :</strong> WPForms, Gravity Forms, Elementor Forms, Divi, Formidable Forms, Forminator, Ultimate Member et le formulaire de rétractation d’EU Order Withdrawal Button (également intégré à Germanized)."
-
 #. Found in changelog list item.
 msgid "Page headers name the open tab; next steps cards name the page and section their button opens."
 msgstr "Les en-têtes de page indiquent l’onglet ouvert ; les cartes Prochaines étapes indiquent la page et la section qu’ouvre leur bouton."
@@ -833,3 +829,71 @@ msgstr "Nouveau : le journal de sécurité affiche une ligne pour chaque signale
 #. Found in changelog list item.
 msgid "Fix: the log export downloads every row the filtered table shows instead of stopping at 1000 rows."
 msgstr "Correctif : l’export du journal télécharge chaque ligne affichée par le tableau filtré au lieu de s’arrêter à 1000 lignes."
+
+#. Found in description list item.
+msgid "<strong>Spam protection for further form plugins:</strong> WPForms, Gravity Forms, Elementor Forms, Divi, Bricks, Formidable Forms, Forminator, Ultimate Member and the withdrawal form of EU Order Withdrawal Button (also bundled in Germanized)."
+msgstr "<strong>Protection antispam pour d’autres extensions de formulaires :</strong> WPForms, Gravity Forms, Elementor Forms, Divi, Bricks, Formidable Forms, Forminator, Ultimate Member et le formulaire de rétractation d’EU Order Withdrawal Button (également intégré à Germanized)."
+
+#. Found in changelog list item.
+msgid "Fixed: links inside notices have enough contrast on the coloured backgrounds."
+msgstr "Correctif : les liens dans les notices ont assez de contraste sur les fonds colorés."
+
+#. Found in changelog list item.
+msgid "Fixed: a stored copy of the logger in another plugin's option no longer turns a failed login into a fatal error page."
+msgstr "Correctif : une copie enregistrée du journaliseur dans l’option d’une autre extension ne transforme plus un échec de connexion en page d’erreur fatale."
+
+#. Found in changelog list item.
+msgid "Fixed: the WAF baseline also blocks scanners that probe the PHPUnit source folder without naming the eval-stdin.php backdoor."
+msgstr "Correctif : les règles de base du WAF bloquent aussi les scanners qui sondent le dossier source de PHPUnit sans nommer la porte dérobée eval-stdin.php."
+
+#. Found in changelog list item.
+msgid "New: dashboard tile with the known vulnerabilities per level, shown while the vulnerability alerts of the ReportedIP Malware Scanner are on. Hive only reads the counts the scanner offers and sends nothing itself."
+msgstr "Nouveau : tuile du tableau de bord avec les vulnérabilités connues par niveau, affichée tant que les alertes de vulnérabilité de ReportedIP Malware Scanner sont activées. Hive lit seulement les nombres que le scanner fournit et n’envoie rien lui-même."
+
+#. Found in changelog list item.
+msgid "Fixed: a page a person asks an assistant to open (Claude-User, ChatGPT-User, Perplexity-User, MistralAI-User) is no longer blocked as a fake bot when the fetch comes from outside the vendor ranges. It counts as an ordinary visitor; the firewall and rate limits still apply."
+msgstr "Correctif : une page qu’une personne demande à un assistant d’ouvrir (Claude-User, ChatGPT-User, Perplexity-User, MistralAI-User) n’est plus bloquée comme faux bot lorsque la requête vient de l’extérieur des plages de l’éditeur. Elle compte comme un visiteur ordinaire ; le pare-feu et les limites de débit s’appliquent toujours."
+
+#. Found in changelog list item.
+msgid "Fixed: the two-factor reminder no longer appears while two-factor authentication is switched off for the site. Its Set up now button led to a page that does not exist in that state."
+msgstr "Correctif : le rappel de double authentification n’apparaît plus tant que l’authentification à deux facteurs est désactivée pour le site. Son bouton « Configurer maintenant » menait à une page qui n’existe pas dans cet état."
+
+#. Found in changelog list item.
+msgid "Changed: Bricks is listed among the form plugins the Business plan protects."
+msgstr "Modifié : Bricks figure parmi les extensions de formulaires que protège l’offre Business."
+
+#. Found in changelog list item.
+msgid "Changed: next steps show an active form plugin without its protection first."
+msgstr "Modifié : les prochaines étapes affichent d’abord une extension de formulaires active dont la protection manque."
+
+#. Found in changelog list item.
+msgid "New: next steps on the dashboard suggest the free ReportedIP Malware Scanner while it is not active, and the page header links to it."
+msgstr "Nouveau : les prochaines étapes du tableau de bord suggèrent le ReportedIP Malware Scanner gratuit tant qu’il n’est pas actif, et l’en-tête de la page renvoie vers lui."
+
+#. Found in changelog list item.
+msgid "Fix: a lockout in another plugin no longer shows up as a successful login of the attacking address."
+msgstr "Correctif : un verrouillage par une autre extension n’apparaît plus comme une connexion réussie de l’adresse attaquante."
+
+#. Found in changelog list item.
+msgid "Fix: an address above a threshold that is not blocked fires one detection per window instead of one per request."
+msgstr "Correctif : une adresse au-dessus d’un seuil qui n’est pas bloquée déclenche une détection par fenêtre de temps au lieu d’une par requête."
+
+#. Found in changelog list item.
+msgid "Fix: the ruleset sync keeps working when a persistent object cache hides the API endpoint option; \"Last Rule Sync\" only moves when the service answered."
+msgstr "Correctif : la synchronisation des règles continue de fonctionner lorsqu’un cache d’objets persistant masque l’option du point de terminaison de l’API ; \"Dernière synchronisation des règles\" ne change que lorsque le service a répondu."
+
+#. Found in changelog list item.
+msgid "Fix: higher text contrast, larger click targets and accessible names on the plugin pages (WCAG 2.2 AA)."
+msgstr "Correctif : contraste du texte plus élevé, zones cliquables plus grandes et noms accessibles sur les pages de l’extension (WCAG 2.2 AA)."
+
+#. Found in changelog list item.
+msgid "Fix: the Expert mode tooltip closes with Escape."
+msgstr "Correctif : l’infobulle du mode expert se ferme avec Échap."
+
+#. Found in changelog list item.
+msgid "New: with a key in Local Shield, the plugin pages offer the Community Network: what it sends and when, a consent box and one button. The consent is kept with time and user. The mode never changes on its own; each user can hide the card."
+msgstr "Nouveau : avec une clé en mode Local Shield, les pages de l’extension proposent le Community Network : ce qu’il envoie et quand, une case de consentement et un bouton. Le consentement est conservé avec l’heure et l’utilisateur. Le mode ne change jamais tout seul ; chaque utilisateur peut masquer la carte."
+
+#. Found in changelog list item.
+msgid "New: a Community Access Key taken over from the ReportedIP Malware Scanner is named as such on the Access Key tab and in the quickstart, with its last four characters and the plan."
+msgstr "Nouveau : une Community Access Key reprise de ReportedIP Malware Scanner est signalée comme telle dans l’onglet Clé d’accès et dans le démarrage rapide, avec ses quatre derniers caractères et l’offre."

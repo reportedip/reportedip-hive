@@ -1,7 +1,7 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: ReportedIP Hive readme 3.0.12\n"
+"Project-Id-Version: ReportedIP Hive readme 3.0.16\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -52,7 +52,7 @@ msgid "Does it work with caching and optimization plugins?"
 msgstr ""
 
 #. Found in description list item.
-msgid "<strong>Spam protection for further form plugins:</strong> WPForms, Gravity Forms, Elementor Forms, Divi, Formidable Forms, Forminator, Ultimate Member and the withdrawal form of EU Order Withdrawal Button (also bundled in Germanized)."
+msgid "<strong>Spam protection for further form plugins:</strong> WPForms, Gravity Forms, Elementor Forms, Divi, Bricks, Formidable Forms, Forminator, Ultimate Member and the withdrawal form of EU Order Withdrawal Button (also bundled in Germanized)."
 msgstr ""
 
 #. Found in description list item.
@@ -601,6 +601,70 @@ msgstr ""
 
 #. Found in description header.
 msgid "External Services"
+msgstr ""
+
+#. Found in changelog list item.
+msgid "Fixed: links inside notices have enough contrast on the coloured backgrounds."
+msgstr ""
+
+#. Found in changelog list item.
+msgid "Fixed: a stored copy of the logger in another plugin's option no longer turns a failed login into a fatal error page."
+msgstr ""
+
+#. Found in changelog list item.
+msgid "Fixed: the WAF baseline also blocks scanners that probe the PHPUnit source folder without naming the eval-stdin.php backdoor."
+msgstr ""
+
+#. Found in changelog list item.
+msgid "New: dashboard tile with the known vulnerabilities per level, shown while the vulnerability alerts of the ReportedIP Malware Scanner are on. Hive only reads the counts the scanner offers and sends nothing itself."
+msgstr ""
+
+#. Found in changelog list item.
+msgid "Fixed: a page a person asks an assistant to open (Claude-User, ChatGPT-User, Perplexity-User, MistralAI-User) is no longer blocked as a fake bot when the fetch comes from outside the vendor ranges. It counts as an ordinary visitor; the firewall and rate limits still apply."
+msgstr ""
+
+#. Found in changelog list item.
+msgid "Fixed: the two-factor reminder no longer appears while two-factor authentication is switched off for the site. Its Set up now button led to a page that does not exist in that state."
+msgstr ""
+
+#. Found in changelog list item.
+msgid "Changed: Bricks is listed among the form plugins the Business plan protects."
+msgstr ""
+
+#. Found in changelog list item.
+msgid "Changed: next steps show an active form plugin without its protection first."
+msgstr ""
+
+#. Found in changelog list item.
+msgid "New: next steps on the dashboard suggest the free ReportedIP Malware Scanner while it is not active, and the page header links to it."
+msgstr ""
+
+#. Found in changelog list item.
+msgid "Fix: a lockout in another plugin no longer shows up as a successful login of the attacking address."
+msgstr ""
+
+#. Found in changelog list item.
+msgid "Fix: an address above a threshold that is not blocked fires one detection per window instead of one per request."
+msgstr ""
+
+#. Found in changelog list item.
+msgid "Fix: the ruleset sync keeps working when a persistent object cache hides the API endpoint option; \"Last Rule Sync\" only moves when the service answered."
+msgstr ""
+
+#. Found in changelog list item.
+msgid "Fix: higher text contrast, larger click targets and accessible names on the plugin pages (WCAG 2.2 AA)."
+msgstr ""
+
+#. Found in changelog list item.
+msgid "Fix: the Expert mode tooltip closes with Escape."
+msgstr ""
+
+#. Found in changelog list item.
+msgid "New: with a key in Local Shield, the plugin pages offer the Community Network: what it sends and when, a consent box and one button. The consent is kept with time and user. The mode never changes on its own; each user can hide the card."
+msgstr ""
+
+#. Found in changelog list item.
+msgid "New: a Community Access Key taken over from the ReportedIP Malware Scanner is named as such on the Access Key tab and in the quickstart, with its last four characters and the plan."
 msgstr ""
 
 #. Found in changelog list item.

@@ -1,7 +1,7 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: ReportedIP Hive readme 3.0.12\n"
+"Project-Id-Version: ReportedIP Hive readme 3.0.16\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/reportedip-hive\n"
 "POT-Creation-Date: 2026-10-16T10:11:15+00:00\n"
 "PO-Revision-Date: 2026-10-16T10:11:15+00:00\n"
@@ -706,10 +706,6 @@ msgstr "Ja. Das Plugin meldet sein Skript für den Formularschutz und die Regel,
 msgid "Does it work with caching and optimization plugins?"
 msgstr "Funktioniert es mit Caching- und Optimierungs-Plugins?"
 
-#. Found in description list item.
-msgid "<strong>Spam protection for further form plugins:</strong> WPForms, Gravity Forms, Elementor Forms, Divi, Formidable Forms, Forminator, Ultimate Member and the withdrawal form of EU Order Withdrawal Button (also bundled in Germanized)."
-msgstr "<strong>Spamschutz für weitere Formular-Plugins:</strong> WPForms, Gravity Forms, Elementor Forms, Divi, Formidable Forms, Forminator, Ultimate Member und das Widerrufsformular von EU Order Withdrawal Button (auch in Germanized enthalten)."
-
 #. Found in changelog list item.
 msgid "Page headers name the open tab; next steps cards name the page and section their button opens."
 msgstr "Seitenköpfe nennen den geöffneten Tab; Karten unter Nächste Schritte nennen Seite und Abschnitt, die ihr Button öffnet."
@@ -833,3 +829,71 @@ msgstr "Neu: Das Sicherheitsprotokoll zeigt eine Zeile für jede Meldung, die di
 #. Found in changelog list item.
 msgid "Fix: the log export downloads every row the filtered table shows instead of stopping at 1000 rows."
 msgstr "Fix: Der Protokoll-Export lädt jede Zeile herunter, die die gefilterte Tabelle zeigt, statt bei 1000 Zeilen aufzuhören."
+
+#. Found in description list item.
+msgid "<strong>Spam protection for further form plugins:</strong> WPForms, Gravity Forms, Elementor Forms, Divi, Bricks, Formidable Forms, Forminator, Ultimate Member and the withdrawal form of EU Order Withdrawal Button (also bundled in Germanized)."
+msgstr "<strong>Spamschutz für weitere Formular-Plugins:</strong> WPForms, Gravity Forms, Elementor Forms, Divi, Bricks, Formidable Forms, Forminator, Ultimate Member und das Widerrufsformular von EU Order Withdrawal Button (auch in Germanized enthalten)."
+
+#. Found in changelog list item.
+msgid "Fixed: links inside notices have enough contrast on the coloured backgrounds."
+msgstr "Fix: Links in Hinweisen haben auf den farbigen Hintergründen genug Kontrast."
+
+#. Found in changelog list item.
+msgid "Fixed: a stored copy of the logger in another plugin's option no longer turns a failed login into a fatal error page."
+msgstr "Fix: Eine gespeicherte Kopie des Loggers in der Option eines anderen Plugins macht aus einer fehlgeschlagenen Anmeldung keine Seite mit fatalem Fehler mehr."
+
+#. Found in changelog list item.
+msgid "Fixed: the WAF baseline also blocks scanners that probe the PHPUnit source folder without naming the eval-stdin.php backdoor."
+msgstr "Fix: Die WAF-Grundregeln sperren auch Scanner, die den Quellordner von PHPUnit abtasten, ohne die Hintertür eval-stdin.php zu nennen."
+
+#. Found in changelog list item.
+msgid "New: dashboard tile with the known vulnerabilities per level, shown while the vulnerability alerts of the ReportedIP Malware Scanner are on. Hive only reads the counts the scanner offers and sends nothing itself."
+msgstr "Neu: Kachel im Dashboard mit den bekannten Schwachstellen je Stufe, sichtbar, solange die Schwachstellen-Warnungen des ReportedIP Malware Scanner eingeschaltet sind. Hive liest nur die Zahlen, die der Scanner anbietet, und sendet selbst nichts."
+
+#. Found in changelog list item.
+msgid "Fixed: a page a person asks an assistant to open (Claude-User, ChatGPT-User, Perplexity-User, MistralAI-User) is no longer blocked as a fake bot when the fetch comes from outside the vendor ranges. It counts as an ordinary visitor; the firewall and rate limits still apply."
+msgstr "Fix: Eine Seite, die eine Person von einem Assistenten öffnen lässt (Claude-User, ChatGPT-User, Perplexity-User, MistralAI-User), wird nicht mehr als falscher Bot gesperrt, wenn der Abruf von ausserhalb der Adressbereiche des Anbieters kommt. Sie zählt als normaler Besuch; Firewall und Ratenlimits gelten weiter."
+
+#. Found in changelog list item.
+msgid "Fixed: the two-factor reminder no longer appears while two-factor authentication is switched off for the site. Its Set up now button led to a page that does not exist in that state."
+msgstr "Fix: Die Zwei-Faktor-Erinnerung erscheint nicht mehr, solange die Zwei-Faktor-Authentifizierung für die Website ausgeschaltet ist. Der Button «Jetzt einrichten» führte zu einer Seite, die es in diesem Zustand nicht gibt."
+
+#. Found in changelog list item.
+msgid "Changed: Bricks is listed among the form plugins the Business plan protects."
+msgstr "Geändert: Bricks steht in der Liste der Formular-Plugins, die der Business-Tarif schützt."
+
+#. Found in changelog list item.
+msgid "Changed: next steps show an active form plugin without its protection first."
+msgstr "Geändert: Die nächsten Schritte nennen zuerst ein aktives Formular-Plugin, dessen Schutz noch fehlt."
+
+#. Found in changelog list item.
+msgid "New: next steps on the dashboard suggest the free ReportedIP Malware Scanner while it is not active, and the page header links to it."
+msgstr "Neu: Die nächsten Schritte im Dashboard schlagen den kostenlosen ReportedIP Malware Scanner vor, solange er nicht aktiv ist, und der Seitenkopf verlinkt ihn."
+
+#. Found in changelog list item.
+msgid "Fix: a lockout in another plugin no longer shows up as a successful login of the attacking address."
+msgstr "Fix: Eine Sperre durch ein anderes Plugin erscheint nicht mehr als erfolgreiche Anmeldung der angreifenden Adresse."
+
+#. Found in changelog list item.
+msgid "Fix: an address above a threshold that is not blocked fires one detection per window instead of one per request."
+msgstr "Fix: Eine Adresse über einem Schwellenwert, die nicht gesperrt wird, löst eine Erkennung je Zeitfenster aus statt einer je Anfrage."
+
+#. Found in changelog list item.
+msgid "Fix: the ruleset sync keeps working when a persistent object cache hides the API endpoint option; \"Last Rule Sync\" only moves when the service answered."
+msgstr "Fix: Der Regel-Sync läuft weiter, wenn ein persistenter Objekt-Cache die Option des API-Endpunkts verbirgt; \"Letzter Regel-Sync\" ändert sich nur, wenn der Dienst geantwortet hat."
+
+#. Found in changelog list item.
+msgid "Fix: higher text contrast, larger click targets and accessible names on the plugin pages (WCAG 2.2 AA)."
+msgstr "Fix: Höherer Textkontrast, grössere Klickflächen und zugängliche Namen auf den Plugin-Seiten (WCAG 2.2 AA)."
+
+#. Found in changelog list item.
+msgid "Fix: the Expert mode tooltip closes with Escape."
+msgstr "Fix: Der Tooltip des Expertenmodus schliesst sich mit Escape."
+
+#. Found in changelog list item.
+msgid "New: with a key in Local Shield, the plugin pages offer the Community Network: what it sends and when, a consent box and one button. The consent is kept with time and user. The mode never changes on its own; each user can hide the card."
+msgstr "Neu: Mit einem Schlüssel im Modus Lokaler Schutz bieten die Plugin-Seiten das Community-Netzwerk an: was es wann sendet, ein Feld für die Einwilligung und ein Button. Die Einwilligung wird mit Zeit und Nutzer gespeichert. Der Modus wechselt nie von selbst; jeder Nutzer kann die Karte ausblenden."
+
+#. Found in changelog list item.
+msgid "New: a Community Access Key taken over from the ReportedIP Malware Scanner is named as such on the Access Key tab and in the quickstart, with its last four characters and the plan."
+msgstr "Neu: Ein vom ReportedIP Malware Scanner übernommener Community-Zugangsschlüssel wird im Tab Zugangsschlüssel und im Schnellstart als solcher genannt, mit seinen letzten vier Zeichen und dem Tarif."
