@@ -1,7 +1,7 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: ReportedIP Hive 3.0.15\n"
+"Project-Id-Version: ReportedIP Hive 3.0.16\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/reportedip-hive\n"
 "POT-Creation-Date: 2026-10-16T09:32:19+00:00\n"
 "PO-Revision-Date: 2026-12-07T21:16:07+00:00\n"
@@ -547,7 +547,7 @@ msgstr "Malware-Scanner"
 msgid "Add the Malware Scanner"
 msgstr "Malware-Scanner hinzufügen"
 
-#: admin/class-admin-settings.php:402 admin/class-dashboard-next-steps.php:309
+#: admin/class-admin-settings.php:402 admin/class-dashboard-next-steps.php:319
 msgid "Open the Community & Key page"
 msgstr "Seite Community & Schlüssel öffnen"
 
@@ -805,7 +805,7 @@ msgstr "DSGVO-konform"
 msgid "Made in Germany"
 msgstr "Made in Germany"
 
-#: admin/class-admin-settings.php:1270 admin/class-community-offer.php:157 admin/class-dashboard-next-steps.php:560 admin/class-protection-page.php:1843 admin/class-protection-page.php:1904 admin/class-protection-page.php:1967 includes/class-readiness.php:740 includes/class-two-factor-recommend.php:360 includes/class-two-factor-recommend.php:387
+#: admin/class-admin-settings.php:1270 admin/class-community-offer.php:157 admin/class-dashboard-next-steps.php:570 admin/class-protection-page.php:1843 admin/class-protection-page.php:1904 admin/class-protection-page.php:1967 includes/class-readiness.php:740 includes/class-two-factor-recommend.php:360 includes/class-two-factor-recommend.php:387
 msgid "Permission denied."
 msgstr "Zugriff verweigert."
 
@@ -1135,7 +1135,7 @@ msgstr "%d Pkt."
 
 #. translators: %d: points of a feature that is not available on this site
 #. translators: %d: score points the area adds once switched on
-#: admin/class-admin-settings.php:3011 admin/class-dashboard-next-steps.php:533
+#: admin/class-admin-settings.php:3011 admin/class-dashboard-next-steps.php:543
 #, php-format
 msgid "+%d pts"
 msgstr "+%d Pkt."
@@ -2920,109 +2920,109 @@ msgstr "Der Modus konnte nicht geändert werden. Bitte versuche es erneut."
 msgid "Mode changed to %s"
 msgstr "Modus geändert zu %s"
 
-#: admin/class-dashboard-next-steps.php:164 admin/class-dashboard-next-steps.php:169 admin/class-dashboard-next-steps.php:201 admin/class-protection-page.php:1514
+#: admin/class-dashboard-next-steps.php:174 admin/class-dashboard-next-steps.php:179 admin/class-dashboard-next-steps.php:211 admin/class-protection-page.php:1514
 msgid "Switch on"
 msgstr "Einschalten"
 
-#: admin/class-dashboard-next-steps.php:173
+#: admin/class-dashboard-next-steps.php:183
 msgid "Enter a key"
 msgstr "Key eintragen"
 
-#: admin/class-dashboard-next-steps.php:177 includes/class-two-factor-recommend.php:333
+#: admin/class-dashboard-next-steps.php:187 includes/class-two-factor-recommend.php:333
 msgid "Set up now"
 msgstr "Jetzt einrichten"
 
-#: admin/class-dashboard-next-steps.php:181
+#: admin/class-dashboard-next-steps.php:191
 msgid "Install the scanner"
 msgstr "Scanner installieren"
 
-#: admin/class-dashboard-next-steps.php:188 admin/class-dashboard-next-steps.php:194 admin/class-protection-page.php:1514
+#: admin/class-dashboard-next-steps.php:198 admin/class-dashboard-next-steps.php:204 admin/class-protection-page.php:1514
 msgid "Open the setting"
 msgstr "Einstellung öffnen"
 
-#: admin/class-dashboard-next-steps.php:289
+#: admin/class-dashboard-next-steps.php:299
 msgid "Community protection is not connected."
 msgstr "Der Community-Schutz ist nicht verbunden."
 
-#: admin/class-dashboard-next-steps.php:290
+#: admin/class-dashboard-next-steps.php:300
 msgid "Connect now"
 msgstr "Jetzt verbinden"
 
 #. translators: %s: human-readable time span until the daily quota resets
-#: admin/class-dashboard-next-steps.php:303
+#: admin/class-dashboard-next-steps.php:313
 #, php-format
 msgid "Resets in %s."
 msgstr "Wird in %s zurückgesetzt."
 
 #. translators: 1: plan name, 2: date
-#: admin/class-dashboard-next-steps.php:320
+#: admin/class-dashboard-next-steps.php:330
 #, php-format
 msgid "Protection active since %2$s on the %1$s recommendation."
 msgstr "Schutz aktiv seit %2$s auf der %1$s-Empfehlung."
 
 #. translators: %s: plan name
-#: admin/class-dashboard-next-steps.php:323
+#: admin/class-dashboard-next-steps.php:333
 #, php-format
 msgid "Protection active on the %s recommendation."
 msgstr "Schutz aktiv auf der %s-Empfehlung."
 
-#: admin/class-dashboard-next-steps.php:326
+#: admin/class-dashboard-next-steps.php:336
 msgid "Community Network connected."
 msgstr "Community Network verbunden."
 
 #. translators: %d: number of settings that differ from the recommendation
-#: admin/class-dashboard-next-steps.php:333
+#: admin/class-dashboard-next-steps.php:343
 #, php-format
 msgid "Adjusted (%d setting)."
 msgid_plural "Adjusted (%d settings)."
 msgstr[0] "Angepasst (%d Einstellung)."
 msgstr[1] "Angepasst (%d Einstellungen)."
 
-#: admin/class-dashboard-next-steps.php:435
+#: admin/class-dashboard-next-steps.php:445
 msgid "Next steps"
 msgstr "Nächste Schritte"
 
-#: admin/class-dashboard-next-steps.php:463
+#: admin/class-dashboard-next-steps.php:473
 msgid "my-secret-door"
 msgstr "meine-geheime-tuer"
 
-#: admin/class-dashboard-next-steps.php:483
+#: admin/class-dashboard-next-steps.php:493
 msgid "Not now"
 msgstr "Jetzt nicht"
 
-#: admin/class-dashboard-next-steps.php:490
+#: admin/class-dashboard-next-steps.php:500
 msgid "The suggestions come from the protection check of this site: open points that raise the detection or hardening score the most, plus steps the setup still misses. A suggestion you hide with \"Not now\" comes back after 7 days."
 msgstr "Die Vorschläge kommen aus der Schutzprüfung dieser Website: offene Punkte, die den Erkennungs- oder Härtungs-Score am stärksten anheben, und Schritte, die der Einrichtung noch fehlen. Einen Vorschlag, den du mit „Nicht jetzt“ ausblendest, zeigen wir nach 7 Tagen wieder."
 
 #. translators: %d: number of further suggestions
-#: admin/class-dashboard-next-steps.php:495
+#: admin/class-dashboard-next-steps.php:505
 #, php-format
 msgid "%d more suggestion follows once these are done."
 msgid_plural "%d more suggestions follow once these are done."
 msgstr[0] "%d weiterer Vorschlag folgt, sobald diese erledigt sind."
 msgstr[1] "%d weitere Vorschläge folgen, sobald diese erledigt sind."
 
-#: admin/class-dashboard-next-steps.php:523 admin/class-protection-page.php:1757
+#: admin/class-dashboard-next-steps.php:533 admin/class-protection-page.php:1757
 msgid "Protection areas"
 msgstr "Schutzbereiche"
 
-#: admin/class-dashboard-next-steps.php:524
+#: admin/class-dashboard-next-steps.php:534
 msgid "Every area of the Protection Settings with its current state. The points show what the scores gain once an area is switched on."
 msgstr "Jeder Bereich der Schutz-Einstellungen mit seinem aktuellen Zustand. Die Punkte zeigen, was die Scores gewinnen, sobald ein Bereich eingeschaltet wird."
 
-#: admin/class-dashboard-next-steps.php:579
+#: admin/class-dashboard-next-steps.php:589
 msgid "Extended Protection is on. The server picks it up within five minutes."
 msgstr "Der erweiterte Schutz ist eingeschaltet. Der Server übernimmt ihn innerhalb von fünf Minuten."
 
-#: admin/class-dashboard-next-steps.php:580
+#: admin/class-dashboard-next-steps.php:590
 msgid "Extended Protection could not be switched on here. Server & Maintenance shows the manual options."
 msgstr "Der erweiterte Schutz ließ sich hier nicht einschalten. Unter Server & Wartung stehen die Wege von Hand."
 
-#: admin/class-dashboard-next-steps.php:587 admin/class-protection-page.php:1937
+#: admin/class-dashboard-next-steps.php:597 admin/class-protection-page.php:1937
 msgid "Rejected."
 msgstr "Abgelehnt."
 
-#: admin/class-dashboard-next-steps.php:592
+#: admin/class-dashboard-next-steps.php:602
 msgid "Done."
 msgstr "Erledigt."
 
