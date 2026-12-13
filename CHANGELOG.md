@@ -2,6 +2,11 @@
 
 All changes to ReportedIP Hive are documented here.
 
+## [3.0.18] - 2026-12-13
+
+### Changed
+- Code comments and tests use generic example names only.
+
 ## [3.0.17] - 2026-12-13
 
 ### Fixed

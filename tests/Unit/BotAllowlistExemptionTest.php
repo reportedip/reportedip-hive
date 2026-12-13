@@ -139,7 +139,7 @@ namespace ReportedIP\Hive\Tests\Unit {
 					'Mozilla/5.0 (compatible; Amzn-SearchBot/1.0; +https://developer.amazon.com/support/amazonbot)',
 					'34.156.13.220'
 				),
-				'The observed example.com spoofers claimed crawlers the ruleset knows nothing about.'
+				'The observed spoofers claimed crawlers the ruleset knows nothing about.'
 			);
 		}
 
