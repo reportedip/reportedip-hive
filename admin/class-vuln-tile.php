@@ -159,7 +159,7 @@ class ReportedIP_Hive_Vuln_Tile {
 		$total = (int) ( $counts['total'] ?? 0 );
 		$check = self::check_text( $counts );
 		$none  = (int) ( $counts['none'] ?? 0 );
-		$html  = '<div class="rip-card rip-vuln-tile" id="rip-vuln-tile"><h3 class="rip-vuln-tile__title">' . esc_html__( 'Known vulnerabilities', 'reportedip-hive' ) . '</h3>';
+		$html  = '<div class="rip-card rip-vuln-tile rip-mb-6" id="rip-vuln-tile"><div class="rip-card__body"><h3 class="rip-card__title rip-vuln-tile__title">' . esc_html__( 'Known vulnerabilities', 'reportedip-hive' ) . '</h3>';
 
 		if ( '' !== $check ) {
 			$html .= '<p class="rip-vuln-tile__check">' . esc_html( $check ) . '</p>';
@@ -190,6 +190,6 @@ class ReportedIP_Hive_Vuln_Tile {
 			$html .= '<p><a class="rip-button rip-button--secondary rip-button--sm" href="' . esc_url( $url ) . '">' . esc_html__( 'Open vulnerability alerts', 'reportedip-hive' ) . '</a></p>';
 		}
 
-		return $html . '</div>';
+		return $html . '</div></div>';
 	}
 }
