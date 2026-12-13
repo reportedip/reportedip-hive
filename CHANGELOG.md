@@ -4106,7 +4106,7 @@ hardware security-key (YubiKey) support and the rebuilt profile 2FA section.
   code in the cooldown payload, parses HTTP-date `Retry-After`
   headers correctly, and caps the cooldown at `DAY_IN_SECONDS` (not
   one hour).** Each fix corrects a real observable behaviour on
-  example.com's relay-mail history: per-blog transients let three
+  a multisite customer's relay-mail history: per-blog transients let three
   subsites independently flood the per-recipient server cap; the
   prior synthetic 429 masked a 402 monthly-cap as a "too many sends"
   message and hid the upgrade prompt; HTTP-date Retry-After cast to
