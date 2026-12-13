@@ -4,7 +4,7 @@ Tags: security, firewall, brute-force, 2fa, anti-spam
 Requires at least: 5.9
 Tested up to: 7.2
 Requires PHP: 8.1
-Stable tag: 3.0.16
+Stable tag: 3.0.17
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -227,6 +227,10 @@ Use a recovery code, or run `wp reportedip 2fa reset <user_id>` and `wp reported
 9. Site view on a multisite network: local activity, protection managed centrally by the network admin.
 
 == Changelog ==
+
+= 3.0.17 =
+* Fixed: the content of the known vulnerabilities tile no longer touches the edge of the card.
+* Fixed: the badges in the page header wrap on small screens.
 
 = 3.0.16 =
 * New: dashboard tile with the known vulnerabilities per level, shown while the vulnerability alerts of the ReportedIP Malware Scanner are on. Hive only reads the counts the scanner offers and sends nothing itself.

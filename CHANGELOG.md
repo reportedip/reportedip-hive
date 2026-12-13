@@ -2,6 +2,12 @@
 
 All changes to ReportedIP Hive are documented here.
 
+## [3.0.17] - 2026-12-13
+
+### Fixed
+- Known vulnerabilities tile: the content no longer touches the edge of the card.
+- The badges in the page header wrap on small screens instead of running out of the header.
+
 ## [3.0.16] - 2026-12-12
 
 ### Added
